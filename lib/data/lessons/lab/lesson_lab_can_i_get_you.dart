@@ -264,16 +264,16 @@ const labLessonCanIGetYou = Lesson(
       'contexto_es': 'Santiago no necesita nada más',
     },
 
-    // ── EJ 18 · PRONUNCIACIÓN ─────────────────────────────────────────────
+    // ── EJ 18 · ORDENAR ───────────────────────────────────────────────────
     {
-      'tipo': 'pronunciacion',
-      'instruccion': 'Pronuncia la frase',
+      'tipo': 'ordenar',
+      'instruccion': 'Ordena la frase',
       'quien_habla': 'Tú le preguntas',
-      'frase': 'Can I get you anything else?',
-      'respuesta_correcta': 'Can I get you anything else?',
-      'fonetica': '[ kan ai GET iu EN-i-zing ELS ]',
-      'traduccion_pregunta': '¿Te traigo algo más?',
-      'contexto_es': 'Le preguntas si quiere algo más',
+      'frase': 'Can I get you a coffee?',
+      'traduccion_pregunta': '¿Te traigo un café?',
+      'palabras': ['a', 'Can', 'coffee', 'get', 'I', 'you'],
+      'respuesta_correcta': 'Can I get you a coffee',
+      'contexto_es': 'Can I get you + a coffee',
     },
 
     // ── EJ 19 · PRONUNCIACIÓN ─────────────────────────────────────────────
