@@ -1,59 +1,80 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
 
+import '../core/lab_access.dart';
+import '../providers/auth_provider.dart';
 import 'home_screen.dart';
 import 'practice_screen.dart';
 import 'profile_screen.dart';
+import 'study_screen.dart';
 
 const _kBarraFondo = Color(0xFF0D0D0D);
 const _kVerde = Color(0xFF00E676);
 const _kGris = Color(0xFF8A8A8A);
 
-/// Inicio, Práctica y Perfil con la barra inferior. Las lecciones y los
+/// Inicio, Práctica y Perfil con la barra inferior (más 'Estudio' solo para
+/// isLabUser). Las lecciones y los
 /// ejercicios se abren con Navigator.push encima de esta pantalla, así que
 /// ahí la barra no se ve.
-class MainShell extends StatefulWidget {
+class MainShell extends ConsumerStatefulWidget {
   const MainShell({super.key});
 
   @override
-  State<MainShell> createState() => _MainShellState();
+  ConsumerState<MainShell> createState() => _MainShellState();
 }
 
-class _MainShellState extends State<MainShell> {
+class _MainShellState extends ConsumerState<MainShell> {
   int _tab = 0;
 
   @override
   Widget build(BuildContext context) {
+    final estudio = isLabUser(ref.watch(currentUserProvider));
+    // Si cambia la cuenta y ya no hay pestaña Estudio, vuelve a Inicio.
+    if (!estudio && _tab > 2) _tab = 0;
     return Scaffold(
       backgroundColor: const Color(0xFF080808),
       // IndexedStack conserva el estado (y animaciones) de cada pestaña.
       body: IndexedStack(
         index: _tab,
-        children: const [
-          HomeScreen(),
-          PracticeScreen(),
-          ProfileScreen(),
+        children: [
+          const HomeScreen(),
+          const PracticeScreen(),
+          const ProfileScreen(),
+          if (estudio) const StudyScreen(),
         ],
       ),
-      bottomNavigationBar: _BarraInferior(
+      bottomNavigationBar: BarraInferior(
         actual: _tab,
+        conEstudio: estudio,
         onTap: (i) => setState(() => _tab = i),
       ),
     );
   }
 }
 
-class _BarraInferior extends StatelessWidget {
+/// Barra inferior. [conEstudio] añade la 4ª pestaña 'Estudio' (isLabUser).
+class BarraInferior extends StatelessWidget {
   final int actual;
+  final bool conEstudio;
   final ValueChanged<int> onTap;
 
-  const _BarraInferior({required this.actual, required this.onTap});
+  const BarraInferior({
+    super.key,
+    required this.actual,
+    required this.onTap,
+    this.conEstudio = false,
+  });
 
-  static const _items = [
+  static const _base = [
     (Icons.home_rounded, 'Inicio'),
     (Icons.fitness_center_rounded, 'Práctica'),
     (Icons.person_rounded, 'Perfil'),
   ];
+  static const _estudio = (Icons.menu_book_rounded, 'Estudio');
+
+  List<(IconData, String)> get _items =>
+      conEstudio ? [..._base, _estudio] : _base;
 
   @override
   Widget build(BuildContext context) {

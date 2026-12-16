@@ -2,6 +2,7 @@ import 'dart:async' show StreamSubscription;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../services/progress_service.dart';
 import '../services/speech_service.dart';
+import '../core/lab_access.dart';
 import 'auth_provider.dart';
 
 // ── Progress state ──────────────────────────────────────────────────────────
@@ -95,3 +96,21 @@ final progressProvider =
   final service = ref.read(progressServiceProvider);
   return ProgressNotifier(service, user?.uid);
 });
+
+// ── Mi estudio (lab) ────────────────────────────────────────────────────────
+// Va aparte de ProgressNotifier a propósito: no suma a 'lecciones dominadas',
+// a la mascota ni a las tarjetas de Barber Zone / Street English.
+
+final labProgressProvider = StreamProvider<Set<int>>((ref) {
+  final user = ref.watch(currentUserProvider);
+  return ref.read(progressServiceProvider).watchProgress(user?.uid, kLabSectionId);
+});
+
+/// Marca una lección de lab como completada en users/{uid}/progress/lab.
+Future<void> completeLabLesson(WidgetRef ref, int lessonId) {
+  final user = ref.read(currentUserProvider);
+  final actual = {...?ref.read(labProgressProvider).valueOrNull, lessonId};
+  return ref
+      .read(progressServiceProvider)
+      .saveProgress(user?.uid, kLabSectionId, actual);
+}

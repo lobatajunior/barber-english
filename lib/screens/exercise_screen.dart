@@ -8,6 +8,7 @@ import '../core/app_theme.dart';
 import '../core/screen_size.dart';
 import '../models/lesson.dart';
 import '../providers/progress_provider.dart';
+import '../core/lab_access.dart';
 import '../providers/gamification_provider.dart';
 import '../services/account_service.dart';
 import '../services/stats_service.dart';
@@ -109,6 +110,10 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   }
 
   List<Map<String, dynamic>> get _exercises => widget.lesson.exercises;
+
+  /// Mi estudio: sin XP, sin racha y sin resumen; el progreso va a
+  /// users/{uid}/progress/lab. Las estadísticas se guardan igual.
+  bool get _esLab => widget.sectionId == kLabSectionId;
   Map<String, dynamic> get _current => _exercises[_index];
 
   String get _poseActual {
@@ -165,7 +170,7 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
         _nivelAlEmpezar = ref.read(gamificationProvider).nivel;
       }
       // Solo pronunciación da XP y su animación; el resto solo avanza.
-      final daXp = _current['tipo'] == 'pronunciacion';
+      final daXp = _current['tipo'] == 'pronunciacion' && !_esLab;
       setState(() {
         _resolved = true;
         _reaccion = _Reaccion.acierto;
@@ -206,6 +211,7 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   }
 
   void _onPerfecto() {
+    if (_esLab) return;
     setState(() => _xpPronunciacionTotal += 50);
     ref.read(gamificationProvider.notifier).addXP(50);
   }
@@ -236,6 +242,17 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
     _completing = true;
 
     if (widget.repaso) {
+      if (mounted) Navigator.of(context).pop();
+      return;
+    }
+
+    if (_esLab) {
+      try {
+        await completeLabLesson(ref, widget.lesson.id)
+            .timeout(const Duration(seconds: 5));
+      } catch (e) {
+        debugPrint('completeLabLesson falló: $e');
+      }
       if (mounted) Navigator.of(context).pop();
       return;
     }
