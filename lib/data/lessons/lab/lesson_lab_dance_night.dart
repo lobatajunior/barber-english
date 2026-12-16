@@ -1,26 +1,32 @@
 import '../../../models/lesson.dart';
 
-// MI ESTUDIO · Dance Night (A2 · calle / social)
-// Formato copiado de BARBER ZONE · L14 (lesson_14_classic_cut.dart).
+// MI ESTUDIO · Dance Night (A2 · calle / social · cliente: Ana)
+// Estructura de BARBER ZONE A1 · L13 (la más reciente con palabras nuevas):
+// pronunciación de frase completa + opciones (3, en inglés), ordenar,
+// completar (3 opciones), parejas y diálogo final de un intercambio.
+// Sin 'escuchar' ni 'traducir' (A1 no los usa).
 //
 // Frases NUEVAS (5):
-//   1. I'm more into salsa                [ aim MOR IN-tu SAL-sa ]
-//   2. I also enjoy bachata               [ ai OL-sou en-YOI ba-CHA-ta ]
-//   3. What about you?                    [ uat a-BAUT iu ]
-//   4. Do you prefer salsa or bachata?    [ du iu pri-FER SAL-sa or ba-CHA-ta ]
-//   5. I haven't been here before         [ ai JAV-ent BIN JIER bi-FOR ]
+//   1. I'm more into salsa               [ aim MOR IN-tu SAL-sa ]
+//   2. I also enjoy bachata              [ ai OL-sou en-YOI ba-CHA-ta ]
+//   3. What about you?                   [ uat a-BAUT iu ]
+//   4. Do you prefer salsa or bachata?   [ du iu pri-FER SAL-sa or ba-CHA-ta ]
+//   5. I haven't been here before        [ ai JAV-ent BIN JIER bi-FOR ]
 //
-// Repaso (fonéticas reutilizadas de lib/CLAUDE.md y Barber Zone):
-//   Nice to meet you [ nais tu miit IU ] · Good morning [ gud MOR-ning ]
-//   My name is [ mai NEIM is ] · Of course [ of KORS ] · Welcome [ WEL-kom ]
-//   What's your name? [ wots ior NEIM ]
+// Repaso (fonéticas existentes): Nice to meet you [ nais tu miit IU ] ·
+// What's your name? [ wots ior NEIM ] (tabla de lib/CLAUDE.md) ·
+// Welcome [ WEL-kom ] · Of course [ of KORS ] · My name is [ mai NEIM is ]
+// (lecciones A1). "Ana" es nombre propio.
 //
-// Diálogo completo de la escena (EJ 20 practica el primer intercambio):
-//   Ana: Hi! Do you prefer salsa or bachata?
-//   You: I'm more into salsa. I also enjoy bachata. What about you?
-//   Ana: I'm more into bachata.
-//   You: Nice! I haven't been here before.
-//   Ana: Welcome!
+// Diálogo de la escena (EJ 20 practica el intercambio 3, formato A1):
+//   Ana: I haven't been here before.        — No había estado aquí antes.
+//   You: Welcome! What's your name?         — ¡Bienvenida! ¿Cómo te llamas?
+//   Ana: My name is Ana.                    — Me llamo Ana.
+//   You: Nice to meet you! Do you prefer salsa or bachata?
+//                                           — ¡Mucho gusto! ¿Prefieres salsa o bachata?
+//   Ana: I'm more into salsa. What about you?
+//                                           — Me gusta más la salsa. ¿Y tú?
+//   You: I also enjoy bachata.              — Yo también disfruto la bachata.
 
 const labLessonDanceNight = Lesson(
   id: 2,
@@ -29,21 +35,23 @@ const labLessonDanceNight = Lesson(
   emoji: '💃',
   level: Level.A2,
   descripcionEs:
-      'Estás en una noche de baile. Aprenderás a decir qué música prefieres, '
-      'a devolver la pregunta y a contar que es tu primera vez en el lugar.',
+      'Estás en una noche de baile y conoces a Ana. Aprenderás a decir qué '
+      'música prefieres, a devolver la pregunta y a contar que es tu primera '
+      'vez en el lugar.',
   motivacionEs:
       '¡Con estas 5 frases ya puedes conversar en la pista de baile! 💃',
   exercises: [
 
-    // ── EJ 01 · ESCUCHAR (repaso) ─────────────────────────────────────────
+    // ── EJ 01 · OPCIONES (repaso) ─────────────────────────────────────────
     {
-      'tipo': 'escuchar',
-      'instruccion': 'Repaso — escucha la frase',
-      'quien_habla': 'Escucha',
-      'frase': 'Nice to meet you',
-      'fonetica': '[ nais tu miit IU ]',
-      'traduccion_pregunta': 'Mucho gusto',
-      'contexto_es': 'Lo dices al conocer a alguien',
+      'tipo': 'opciones',
+      'instruccion': 'Repaso — elige cómo se dice en inglés',
+      'quien_habla': 'Practica',
+      'pregunta': '¿Cómo se dice "Mucho gusto"?',
+      'traduccion_pregunta': 'Nice to meet you = Mucho gusto',
+      'respuesta_correcta': 'Nice to meet you',
+      'opciones': ['Nice to meet you', 'Welcome', 'Of course'],
+      'contexto_es': 'Nice to meet you [ nais tu miit IU ]',
     },
 
     // ── EJ 02 · PAREJAS (repaso) ──────────────────────────────────────────
@@ -52,16 +60,16 @@ const labLessonDanceNight = Lesson(
       'instruccion': 'Repaso — une cada expresión con su traducción',
       'quien_habla': 'Practica',
       'parejas_ingles': [
-        'Good morning',
-        'My name is',
-        'Of course',
         'Welcome',
+        'Of course',
+        'My name is',
+        "What's your name?",
       ],
       'parejas_espanol': [
-        'Buenos días',
-        'Mi nombre es',
-        'Claro',
         'Bienvenido',
+        'Claro',
+        'Me llamo',
+        '¿Cómo te llamas?',
       ],
       'contexto_es': 'Toca cada expresión en inglés para escucharla',
     },
@@ -69,136 +77,82 @@ const labLessonDanceNight = Lesson(
     // ── EJ 03 · OPCIONES (repaso) ─────────────────────────────────────────
     {
       'tipo': 'opciones',
-      'instruccion': 'Elige cómo se dice en inglés',
+      'instruccion': 'Repaso — elige cómo se dice en inglés',
       'quien_habla': 'Practica',
       'pregunta': '¿Cómo se dice "¿Cómo te llamas?"?',
       'traduccion_pregunta': "What's your name? = ¿Cómo te llamas?",
       'respuesta_correcta': "What's your name?",
-      'opciones': ["What's your name?", 'My name is', 'Good morning'],
+      'opciones': ["What's your name?", 'My name is', 'Nice to meet you'],
       'contexto_es': "What's your name? [ wots ior NEIM ]",
     },
 
-    // ── EJ 04 · ESCUCHAR 🆕 frase 1 ───────────────────────────────────────
+    // ── EJ 04 · PRONUNCIACIÓN 🆕 frase 1 ──────────────────────────────────
     {
-      'tipo': 'escuchar',
-      'instruccion': 'Escucha la frase nueva',
-      'quien_habla': 'Escucha',
-      'frase': "I'm more into salsa",
-      'fonetica': '[ aim MOR IN-tu SAL-sa ]',
-      'traduccion_pregunta': 'Me gusta más la salsa',
+      'tipo': 'pronunciacion',
+      'instruccion': 'Pronuncia la frase',
+      'quien_habla': 'Ana dice',
+      'frase': "My name is Ana. I'm more into salsa.",
+      'respuesta_correcta': "My name is Ana. I'm more into salsa.",
+      'fonetica': '[ mai NEIM is A-na · aim MOR IN-tu SAL-sa ]',
+      'traduccion_pregunta': 'Me llamo Ana. Me gusta más la salsa.',
       'es_palabra_nueva': true,
+      'contexto_es': "Nueva: I'm more into salsa = Me gusta más la salsa",
+    },
+
+    // ── EJ 05 · OPCIONES ──────────────────────────────────────────────────
+    {
+      'tipo': 'opciones',
+      'instruccion': 'Elige cómo se dice en inglés',
+      'quien_habla': 'Practica',
+      'pregunta': '¿Cómo se dice "Me gusta más la salsa"?',
+      'traduccion_pregunta': "I'm more into salsa = Me gusta más la salsa",
+      'respuesta_correcta': "I'm more into salsa",
+      'opciones': ["I'm more into salsa", 'Nice to meet you', 'Of course'],
       'contexto_es': 'More into = te gusta más',
     },
 
-    // ── EJ 05 · PRONUNCIACIÓN ─────────────────────────────────────────────
+    // ── EJ 06 · PRONUNCIACIÓN 🆕 frase 2 ──────────────────────────────────
     {
       'tipo': 'pronunciacion',
       'instruccion': 'Pronuncia la frase',
       'quien_habla': 'Tú dices',
-      'frase': "I'm more into salsa.",
-      'respuesta_correcta': "I'm more into salsa.",
-      'fonetica': '[ aim MOR IN-tu SAL-sa ]',
-      'traduccion_pregunta': 'Me gusta más la salsa.',
-      'contexto_es': 'Dices qué música te gusta más',
+      'frase': "I'm more into salsa. I also enjoy bachata.",
+      'respuesta_correcta': "I'm more into salsa. I also enjoy bachata.",
+      'fonetica': '[ aim MOR IN-tu SAL-sa · ai OL-sou en-YOI ba-CHA-ta ]',
+      'traduccion_pregunta':
+          'Me gusta más la salsa. Yo también disfruto la bachata.',
+      'es_palabra_nueva': true,
+      'contexto_es':
+          'Nueva: I also enjoy bachata = Yo también disfruto la bachata',
     },
 
-    // ── EJ 06 · ESCUCHAR 🆕 frase 2 ───────────────────────────────────────
+    // ── EJ 07 · OPCIONES ──────────────────────────────────────────────────
     {
-      'tipo': 'escuchar',
-      'instruccion': 'Escucha la frase nueva',
-      'quien_habla': 'Escucha',
-      'frase': 'I also enjoy bachata',
-      'fonetica': '[ ai OL-sou en-YOI ba-CHA-ta ]',
-      'traduccion_pregunta': 'También disfruto la bachata',
-      'es_palabra_nueva': true,
+      'tipo': 'opciones',
+      'instruccion': 'Elige cómo se dice en inglés',
+      'quien_habla': 'Practica',
+      'pregunta': '¿Cómo se dice "Yo también disfruto la bachata"?',
+      'traduccion_pregunta':
+          'I also enjoy bachata = Yo también disfruto la bachata',
+      'respuesta_correcta': 'I also enjoy bachata',
+      'opciones': ['I also enjoy bachata', "I'm more into salsa", 'Welcome'],
       'contexto_es': 'Also = también · Enjoy = disfrutar',
     },
 
-    // ── EJ 07 · PRONUNCIACIÓN ─────────────────────────────────────────────
+    // ── EJ 08 · PRONUNCIACIÓN 🆕 frase 3 ──────────────────────────────────
     {
       'tipo': 'pronunciacion',
       'instruccion': 'Pronuncia la frase',
       'quien_habla': 'Tú dices',
-      'frase': 'I also enjoy bachata.',
-      'respuesta_correcta': 'I also enjoy bachata.',
-      'fonetica': '[ ai OL-sou en-YOI ba-CHA-ta ]',
-      'traduccion_pregunta': 'También disfruto la bachata.',
-      'contexto_es': 'Añades otra música que te gusta',
-    },
-
-    // ── EJ 08 · ESCUCHAR 🆕 frase 3 ───────────────────────────────────────
-    {
-      'tipo': 'escuchar',
-      'instruccion': 'Escucha la frase nueva',
-      'quien_habla': 'Escucha',
-      'frase': 'What about you?',
-      'fonetica': '[ uat a-BAUT iu ]',
-      'traduccion_pregunta': '¿Y tú?',
+      'frase': 'I also enjoy bachata. What about you?',
+      'respuesta_correcta': 'I also enjoy bachata. What about you?',
+      'fonetica': '[ ai OL-sou en-YOI ba-CHA-ta · uat a-BAUT iu ]',
+      'traduccion_pregunta': 'Yo también disfruto la bachata. ¿Y tú?',
       'es_palabra_nueva': true,
-      'contexto_es': 'Para devolver la pregunta',
+      'contexto_es': 'Nueva: What about you? = ¿Y tú?',
     },
 
-    // ── EJ 09 · PRONUNCIACIÓN ─────────────────────────────────────────────
-    {
-      'tipo': 'pronunciacion',
-      'instruccion': 'Pronuncia la frase',
-      'quien_habla': 'Tú dices',
-      'frase': 'What about you?',
-      'respuesta_correcta': 'What about you?',
-      'fonetica': '[ uat a-BAUT iu ]',
-      'traduccion_pregunta': '¿Y tú?',
-      'contexto_es': 'Le devuelves la pregunta a Ana',
-    },
-
-    // ── EJ 10 · ESCUCHAR 🆕 frase 4 ───────────────────────────────────────
-    {
-      'tipo': 'escuchar',
-      'instruccion': 'Escucha la frase nueva',
-      'quien_habla': 'Escucha',
-      'frase': 'Do you prefer salsa or bachata?',
-      'fonetica': '[ du iu pri-FER SAL-sa or ba-CHA-ta ]',
-      'traduccion_pregunta': '¿Prefieres salsa o bachata?',
-      'es_palabra_nueva': true,
-      'contexto_es': 'Prefer = preferir · Or = o',
-    },
-
-    // ── EJ 11 · PRONUNCIACIÓN ─────────────────────────────────────────────
-    {
-      'tipo': 'pronunciacion',
-      'instruccion': 'Pronuncia la frase',
-      'quien_habla': 'Tú le preguntas',
-      'frase': 'Do you prefer salsa or bachata?',
-      'respuesta_correcta': 'Do you prefer salsa or bachata?',
-      'fonetica': '[ du iu pri-FER SAL-sa or ba-CHA-ta ]',
-      'traduccion_pregunta': '¿Prefieres salsa o bachata?',
-      'contexto_es': 'Preguntas qué música prefiere',
-    },
-
-    // ── EJ 12 · ESCUCHAR 🆕 frase 5 ───────────────────────────────────────
-    {
-      'tipo': 'escuchar',
-      'instruccion': 'Escucha la frase nueva',
-      'quien_habla': 'Escucha',
-      'frase': "I haven't been here before",
-      'fonetica': '[ ai JAV-ent BIN JIER bi-FOR ]',
-      'traduccion_pregunta': 'No había venido aquí antes',
-      'es_palabra_nueva': true,
-      'contexto_es': 'Before = antes · Here = aquí',
-    },
-
-    // ── EJ 13 · PRONUNCIACIÓN ─────────────────────────────────────────────
-    {
-      'tipo': 'pronunciacion',
-      'instruccion': 'Pronuncia la frase',
-      'quien_habla': 'Tú dices',
-      'frase': "I haven't been here before.",
-      'respuesta_correcta': "I haven't been here before.",
-      'fonetica': '[ ai JAV-ent BIN JIER bi-FOR ]',
-      'traduccion_pregunta': 'No había venido aquí antes.',
-      'contexto_es': 'Cuentas que es tu primera vez en el lugar',
-    },
-
-    // ── EJ 14 · OPCIONES ──────────────────────────────────────────────────
+    // ── EJ 09 · OPCIONES ──────────────────────────────────────────────────
     {
       'tipo': 'opciones',
       'instruccion': 'Elige cómo se dice en inglés',
@@ -206,13 +160,87 @@ const labLessonDanceNight = Lesson(
       'pregunta': '¿Cómo se dice "¿Y tú?"?',
       'traduccion_pregunta': 'What about you? = ¿Y tú?',
       'respuesta_correcta': 'What about you?',
+      'opciones': ['What about you?', "What's your name?", 'My name is'],
+      'contexto_es': 'Para devolver la pregunta',
+    },
+
+    // ── EJ 10 · PRONUNCIACIÓN 🆕 frase 4 ──────────────────────────────────
+    {
+      'tipo': 'pronunciacion',
+      'instruccion': 'Pronuncia la frase',
+      'quien_habla': 'Tú le preguntas',
+      'frase': 'Nice to meet you! Do you prefer salsa or bachata?',
+      'respuesta_correcta': 'Nice to meet you! Do you prefer salsa or bachata?',
+      'fonetica':
+          '[ nais tu miit IU · du iu pri-FER SAL-sa or ba-CHA-ta ]',
+      'traduccion_pregunta': '¡Mucho gusto! ¿Prefieres salsa o bachata?',
+      'es_palabra_nueva': true,
+      'contexto_es':
+          'Nueva: Do you prefer salsa or bachata? = ¿Prefieres salsa o bachata?',
+    },
+
+    // ── EJ 11 · OPCIONES ──────────────────────────────────────────────────
+    {
+      'tipo': 'opciones',
+      'instruccion': 'Elige cómo se dice en inglés',
+      'quien_habla': 'Practica',
+      'pregunta': '¿Cómo se dice "¿Prefieres salsa o bachata?"?',
+      'traduccion_pregunta':
+          'Do you prefer salsa or bachata? = ¿Prefieres salsa o bachata?',
+      'respuesta_correcta': 'Do you prefer salsa or bachata?',
+      'opciones': [
+        'Do you prefer salsa or bachata?',
+        'What about you?',
+        'I also enjoy bachata',
+      ],
+      'contexto_es': 'Prefer = preferir · Or = o',
+    },
+
+    // ── EJ 12 · PRONUNCIACIÓN 🆕 frase 5 ──────────────────────────────────
+    {
+      'tipo': 'pronunciacion',
+      'instruccion': 'Pronuncia la frase',
+      'quien_habla': 'Ana dice',
+      'frase': "I haven't been here before.",
+      'respuesta_correcta': "I haven't been here before.",
+      'fonetica': '[ ai JAV-ent BIN JIER bi-FOR ]',
+      'traduccion_pregunta': 'No había estado aquí antes.',
+      'es_palabra_nueva': true,
+      'contexto_es': 'Nueva: Ana cuenta que es su primera vez en el lugar',
+    },
+
+    // ── EJ 13 · OPCIONES ──────────────────────────────────────────────────
+    {
+      'tipo': 'opciones',
+      'instruccion': 'Elige la respuesta',
+      'quien_habla': 'Practica',
+      'pregunta':
+          'Ana: "I haven\'t been here before." ¿Qué le respondes?',
+      'traduccion_pregunta':
+          'No había estado aquí antes. — ¡Bienvenida! ¿Cómo te llamas?',
+      'respuesta_correcta': "Welcome! What's your name?",
+      'opciones': [
+        "Welcome! What's your name?",
+        "I'm more into salsa.",
+        'Of course.',
+      ],
+      'contexto_es': 'Recibes a Ana en la pista',
+    },
+
+    // ── EJ 14 · OPCIONES ──────────────────────────────────────────────────
+    {
+      'tipo': 'opciones',
+      'instruccion': 'Elige cómo se dice en inglés',
+      'quien_habla': 'Practica',
+      'pregunta': '¿Cómo se dice "Me gusta más la salsa"?',
+      'traduccion_pregunta': "I'm more into salsa = Me gusta más la salsa",
+      'respuesta_correcta': "I'm more into salsa",
       'opciones': [
         "I'm more into salsa",
         'I also enjoy bachata',
         'What about you?',
-        'Do you prefer salsa or bachata?',
       ],
-      'contexto_es': 'What about you? = ¿y tú?',
+      'contexto_es': "I'm more into = me gusta más",
     },
 
     // ── EJ 15 · ORDENAR ───────────────────────────────────────────────────
@@ -220,36 +248,35 @@ const labLessonDanceNight = Lesson(
       'tipo': 'ordenar',
       'instruccion': 'Ordena la frase',
       'quien_habla': 'Tú dices',
-      'frase': "I'm more into salsa.",
-      'traduccion_pregunta': 'Me gusta más la salsa.',
-      'palabras': ['salsa', 'into', 'more', "I'm"],
-      'respuesta_correcta': "I'm more into salsa",
-      'contexto_es': "I'm more into + la música",
+      'frase': 'What about you?',
+      'traduccion_pregunta': '¿Y tú?',
+      'palabras': ['you', 'about', 'What'],
+      'respuesta_correcta': 'What about you',
+      'contexto_es': 'What about + you',
     },
 
     // ── EJ 16 · COMPLETAR ─────────────────────────────────────────────────
     {
       'tipo': 'completar',
       'instruccion': 'Completa la frase',
-      'quien_habla': 'Tú dices',
-      'frase': "I'm more ___ salsa.",
-      'traduccion_pregunta': 'Me gusta más la salsa.',
-      'respuesta_correcta': 'into',
-      'opciones': ['into', 'enjoy', 'prefer', 'before'],
-      'contexto_es': 'More into = te gusta más',
+      'quien_habla': 'Tú le preguntas',
+      'frase': 'Do you ___ salsa or bachata?',
+      'traduccion_pregunta': '¿Prefieres salsa o bachata?',
+      'respuesta_correcta': 'prefer',
+      'opciones': ['prefer', 'enjoy', 'into'],
+      'contexto_es': 'Prefer = preferir',
     },
 
-    // ── EJ 17 · TRADUCIR ──────────────────────────────────────────────────
+    // ── EJ 17 · ORDENAR (traduce al inglés) ───────────────────────────────
     {
-      'tipo': 'traducir',
-      'instruccion': 'Traduce al inglés',
-      'quien_habla': 'Tú le preguntas',
-      'frase': 'Do you prefer salsa or bachata?',
-      'frase_espanol': '¿Prefieres salsa o bachata?',
-      'traduccion_pregunta': '¿Prefieres salsa o bachata?',
-      'respuesta_correcta': 'Do you prefer salsa or bachata?',
-      'fonetica': '[ du iu pri-FER SAL-sa or ba-CHA-ta ]',
-      'contexto_es': 'Do you prefer + A + or + B?',
+      'tipo': 'ordenar',
+      'instruccion': 'Traduce al inglés ordenando las palabras',
+      'quien_habla': 'Tú dices',
+      'frase': 'I also enjoy bachata.',
+      'traduccion_pregunta': 'Yo también disfruto la bachata.',
+      'palabras': ['bachata', 'enjoy', 'also', 'I'],
+      'respuesta_correcta': 'I also enjoy bachata',
+      'contexto_es': 'I + also + enjoy + bachata',
     },
 
     // ── EJ 18 · PAREJAS (las 5 frases nuevas) ─────────────────────────────
@@ -266,10 +293,10 @@ const labLessonDanceNight = Lesson(
       ],
       'parejas_espanol': [
         'Me gusta más la salsa',
-        'También disfruto la bachata',
+        'Yo también disfruto la bachata',
         '¿Y tú?',
         '¿Prefieres salsa o bachata?',
-        'No había venido aquí antes',
+        'No había estado aquí antes',
       ],
       'contexto_es': 'Toca cada frase en inglés para escucharla',
     },
@@ -278,36 +305,31 @@ const labLessonDanceNight = Lesson(
     {
       'tipo': 'ordenar',
       'instruccion': 'Ordena la frase',
-      'quien_habla': 'Tú le preguntas',
-      'frase': 'Do you prefer salsa or bachata?',
-      'traduccion_pregunta': '¿Prefieres salsa o bachata?',
-      'palabras': ['bachata', 'or', 'salsa', 'prefer', 'you', 'Do'],
-      'respuesta_correcta': 'Do you prefer salsa or bachata',
-      'contexto_es': 'Do you prefer + salsa + or + bachata',
+      'quien_habla': 'Ana dice',
+      'frase': "I haven't been here before.",
+      'traduccion_pregunta': 'No había estado aquí antes.',
+      'palabras': ['before', 'here', 'been', "haven't", 'I'],
+      'respuesta_correcta': "I haven't been here before",
+      'contexto_es': "I haven't been + here + before",
     },
 
     // ── EJ 20 · DIÁLOGO FINAL ─────────────────────────────────────────────
     {
       'tipo': 'dialogo',
-      'instruccion': 'Ana te pregunta en la pista — ¿qué le respondes?',
-      'quien_habla': '¡Tu noche de baile! 🏆',
-      'frase': 'Hi! Do you prefer salsa or bachata?',
-      'traduccion_pregunta': '¡Hola! ¿Prefieres salsa o bachata?',
-      'cliente_dice': 'Hi! Do you prefer salsa or bachata?',
-      'traduccion_cliente': '¡Hola! ¿Prefieres salsa o bachata?',
-      'respuesta_correcta':
-          "I'm more into salsa. I also enjoy bachata. What about you?",
-      'traduccion_respuesta':
-          'Me gusta más la salsa. También disfruto la bachata. ¿Y tú?',
+      'instruccion': 'Ana te devuelve la pregunta — ¿qué le respondes?',
+      'quien_habla': '¡Tu noche de baile con Ana! 🏆',
+      'frase': "I'm more into salsa. What about you?",
+      'traduccion_pregunta': 'Me gusta más la salsa. ¿Y tú?',
+      'cliente_dice': "I'm more into salsa. What about you?",
+      'traduccion_cliente': 'Me gusta más la salsa. ¿Y tú?',
+      'respuesta_correcta': 'I also enjoy bachata.',
+      'traduccion_respuesta': 'Yo también disfruto la bachata.',
       'opciones_barbero': [
-        "I'm more into salsa. I also enjoy bachata. What about you?",
+        'I also enjoy bachata.',
         "I haven't been here before.",
-        'Of course. Welcome!',
+        'Do you prefer salsa or bachata?',
       ],
-      'contexto_es':
-          'Ana: "I\'m more into bachata." (Me gusta más la bachata.) · '
-          'Tú: "Nice! I haven\'t been here before." (¡Qué bien! No había '
-          'venido aquí antes.) · Ana: "Welcome!" (¡Bienvenido!)',
+      'contexto_es': 'Ana y tú hablan de la música que les gusta',
     },
 
   ],
