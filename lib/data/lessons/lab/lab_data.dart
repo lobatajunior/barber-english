@@ -1,4 +1,5 @@
 import '../../../models/lesson.dart';
+import 'lesson_lab_can_i_get_you.dart';
 import 'lesson_lab_dance_night.dart';
 import 'lesson_lab_running_late.dart';
 
@@ -8,4 +9,5 @@ import 'lesson_lab_running_late.dart';
 final labLessons = <Lesson>[
   labLessonDanceNight,
   labLessonRunningLate,
+  labLessonCanIGetYou,
 ];
