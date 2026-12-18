@@ -42,6 +42,9 @@ class Lesson {
   final List<Map<String, dynamic>> exercises;
   final String? descripcionEs;
   final String? motivacionEs;
+  /// Idioma que enseña la lección (código: 'en', 'pt', 'it', 'fr'). Solo lo
+  /// usa 'Mi estudio'; por defecto inglés.
+  final String idioma;
 
   const Lesson({
     required this.id,
@@ -52,6 +55,7 @@ class Lesson {
     this.exercises = const [],
     this.descripcionEs,
     this.motivacionEs,
+    this.idioma = 'en',
   });
 
   bool get isFree => level == Level.A1;
