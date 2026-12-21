@@ -1,4 +1,6 @@
 import '../../../models/lesson.dart';
+import 'lesson_lab_about_me_1.dart';
+import 'lesson_lab_about_me_2.dart';
 import 'lesson_lab_can_i_get_you.dart';
 import 'lesson_lab_dance_night.dart';
 import 'lesson_lab_running_late.dart';
@@ -13,6 +15,8 @@ import 'lesson_lab_up_for_it.dart';
 /// progreso es un solo conjunto de ids en users/{uid}/progress/lab.
 /// (El 1 fue 'Lab Test'.)
 final labLessons = <Lesson>[
+  labLessonAboutMe1,
+  labLessonAboutMe2,
   labLessonDanceNight,
   labLessonRunningLate,
   labLessonCanIGetYou,

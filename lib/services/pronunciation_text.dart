@@ -40,8 +40,40 @@ String normalizePronunciation(String text) => text
     .replaceAll(RegExp(r'\s+'), ' ')
     .trim();
 
+const _units = [
+  'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight',
+  'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen',
+  'sixteen', 'seventeen', 'eighteen', 'nineteen',
+];
+const _tens = [
+  '', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty',
+  'ninety',
+];
+
+/// 0–999 en palabras inglesas separadas por espacios ("36" → "thirty six").
+/// Fuera de ese rango deja los dígitos tal cual.
+String _numberToWords(int n) {
+  if (n < 20) return _units[n];
+  if (n < 100) return n % 10 == 0 ? _tens[n ~/ 10] : '${_tens[n ~/ 10]} ${_units[n % 10]}';
+  final rest = n % 100;
+  return '${_units[n ~/ 100]} hundred${rest == 0 ? '' : ' ${_numberToWords(rest)}'}';
+}
+
+/// Solo para comparar: guiones → espacios y dígitos → palabras, para que
+/// "36", "thirty six" y "thirty-six" (Whisper devuelve cualquiera) sean
+/// iguales.
+String _numbersAndHyphens(String text) => text
+    .replaceAll(RegExp(r'[-‐‑–—]'), ' ')
+    .replaceAllMapped(RegExp(r'\d+'), (m) {
+      final n = int.parse(m[0]!);
+      return n < 1000 ? ' ${_numberToWords(n)} ' : m[0]!;
+    });
+
 List<String> _words(String text) =>
-    normalizePronunciation(text).split(' ').where((w) => w.isNotEmpty).toList();
+    normalizePronunciation(_numbersAndHyphens(text))
+        .split(' ')
+        .where((w) => w.isNotEmpty)
+        .toList();
 
 /// Une dos palabras dichas seguidas cuando juntas forman EXACTAMENTE una
 /// palabra del objetivo ("side burns" → "sideburns"), porque Whisper a
