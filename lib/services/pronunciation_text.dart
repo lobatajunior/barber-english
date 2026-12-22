@@ -188,7 +188,36 @@ List<(int, int)> _orderedExactMatches(
 (List<String> target, List<String> spoken) comparableWords(
     String spoken, String target, {String idioma = kIdiomaPorDefecto}) {
   final t = _words(target, idioma);
-  return (t, _joinSplitWords(_words(spoken, idioma), t));
+  final dicho = _horaEnCifras(spoken, target, idioma);
+  return (t, _joinSplitWords(_words(dicho, idioma), t));
+}
+
+/// 'Ocho y cuarto' en palabras, tal como lo escriben las lecciones de rutina
+/// (frase R1), y 'ocho' suelto, por idioma (ya normalizados).
+const _ochoYCuarto = {
+  'en': ('eight fifteen', 'eight'),
+  'it': ('otto e un quarto', 'otto'),
+  'fr': ('huit heures et quart', 'huit'),
+  'pt': ('oito e quinze', 'oito'),
+  'de': ('viertel nach acht', 'acht'),
+};
+
+/// Whisper puede escribir la hora en cifras. SOLO si el objetivo contiene
+/// 'ocho y cuarto' en palabras en su idioma (la frase R1 y su lectura), lo
+/// dicho "8:15", "8h15", "8.15" u "8 15" cuenta como esas palabras y un "8"
+/// suelto como 'ocho' ("8 heures et quart" = "huit heures et quart"). En
+/// cualquier otra frase no cambia nada (la regla de "36" sigue igual).
+String _horaEnCifras(String spoken, String target, String idioma) {
+  final hora = _ochoYCuarto[idioma];
+  if (hora == null) return spoken;
+  final (cuarto, ocho) = hora;
+  if (!' ${normalizePronunciation(target, idioma: idioma)} '
+      .contains(' $cuarto ')) {
+    return spoken;
+  }
+  return spoken
+      .replaceAll(RegExp(r'(?<!\d)8\s*[:hH.,]?\s*15(?!\d)'), ' $cuarto ')
+      .replaceAll(RegExp(r'(?<!\d)8(?!\d)'), ' $ocho ');
 }
 
 /// Returns accuracy 0–100, estricto palabra por palabra: solo cuenta una

@@ -5,6 +5,16 @@ import 'lesson_lab_about_me_1.dart';
 import 'lesson_lab_about_me_2.dart';
 import 'lesson_lab_can_i_get_you.dart';
 import 'lesson_lab_dance_night.dart';
+import 'lesson_lab_la_mia_routine_1.dart';
+import 'lesson_lab_la_mia_routine_2.dart';
+import 'lesson_lab_ma_routine_1.dart';
+import 'lesson_lab_ma_routine_2.dart';
+import 'lesson_lab_meine_routine_1.dart';
+import 'lesson_lab_meine_routine_2.dart';
+import 'lesson_lab_minha_rotina_1.dart';
+import 'lesson_lab_minha_rotina_2.dart';
+import 'lesson_lab_my_routine_1.dart';
+import 'lesson_lab_my_routine_2.dart';
 import 'lesson_lab_running_late.dart';
 import 'lesson_lab_sobre_mim_1.dart';
 import 'lesson_lab_sobre_mim_2.dart';
@@ -25,6 +35,8 @@ import 'lesson_lab_up_for_it.dart';
 final labLessons = <Lesson>[
   labLessonAboutMe1,
   labLessonAboutMe2,
+  labLessonMyRoutine1,
+  labLessonMyRoutine2,
   labLessonDanceNight,
   labLessonRunningLate,
   labLessonCanIGetYou,
@@ -34,15 +46,23 @@ final labLessons = <Lesson>[
   // Italiano
   labLessonSuDiMe1,
   labLessonSuDiMe2,
+  labLessonLaMiaRoutine1,
+  labLessonLaMiaRoutine2,
   // Francés
   labLessonAProposDeMoi1,
   labLessonAProposDeMoi2,
+  labLessonMaRoutine1,
+  labLessonMaRoutine2,
   // Portugués (Brasil)
   labLessonSobreMim1,
   labLessonSobreMim2,
+  labLessonMinhaRotina1,
+  labLessonMinhaRotina2,
   // Alemán
   labLessonUberMich1,
   labLessonUberMich2,
+  labLessonMeineRoutine1,
+  labLessonMeineRoutine2,
 ];
 
 /// Un idioma de 'Mi estudio'.
