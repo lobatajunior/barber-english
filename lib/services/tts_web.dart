@@ -31,7 +31,14 @@ void speakOnWeb(String text,
       var onEnd = function() {
         window.dispatchEvent(new CustomEvent('rvSpeechEnd'));
       };
-      if (typeof responsiveVoice !== 'undefined') {
+      // ResponsiveVoice solo si tiene la voz pedida; si no, Web Speech.
+      var rvOk = typeof responsiveVoice !== 'undefined' && (function() {
+        try {
+          var vs = responsiveVoice.getVoices();
+          return !vs || !vs.length || vs.some(function(x) { return x.name === '$v'; });
+        } catch (e) { return true; }
+      })();
+      if (rvOk) {
         responsiveVoice.speak('$escaped', '$v', {
           pitch: 1,
           rate: 0.85,
@@ -62,11 +69,9 @@ void speakOnWeb(String text,
 
 void stopSpeakingOnWeb() {
   js.context.callMethod('eval', ["""
-    if (typeof responsiveVoice !== 'undefined') {
-      responsiveVoice.cancel();
-    } else {
-      speechSynthesis.cancel();
-    }
+    if (typeof responsiveVoice !== 'undefined') responsiveVoice.cancel();
+    // También Web Speech: se usa si ResponsiveVoice no tiene la voz.
+    if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
   """]);
 }
 

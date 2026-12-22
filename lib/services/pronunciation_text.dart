@@ -6,8 +6,9 @@
 // SpeechService.calculateScore, movido sin cambios.
 //
 // [idioma] (código de la lección, 'en' por defecto; ver language_config.dart):
-// las contracciones y los números a palabras solo se aplican en inglés. En
-// todos los idiomas se ignoran mayúsculas, acentos (è = e) y apóstrofos.
+// las contracciones solo se aplican en inglés y los números a palabras en
+// inglés y alemán. En todos los idiomas se ignoran mayúsculas, acentos
+// (è = e, ü = u) y apóstrofos, y ß cuenta como ss.
 
 import 'language_config.dart';
 
@@ -45,6 +46,7 @@ const _sinAcento = {
   'ò': 'o', 'ó': 'o', 'ô': 'o', 'õ': 'o', 'ö': 'o',
   'ù': 'u', 'ú': 'u', 'û': 'u', 'ü': 'u',
   'ç': 'c', 'ñ': 'n', 'ý': 'y', 'ÿ': 'y', 'œ': 'oe', 'æ': 'ae',
+  'ß': 'ss',
 };
 final _acentoRe = RegExp('[${_sinAcento.keys.join()}]');
 
@@ -83,14 +85,35 @@ String _numberToWords(int n) {
   return '${_units[n ~/ 100]} hundred${rest == 0 ? '' : ' ${_numberToWords(rest)}'}';
 }
 
-/// Solo para comparar: guiones → espacios y, en inglés, dígitos → palabras,
-/// para que "36", "thirty six" y "thirty-six" (Whisper devuelve cualquiera)
-/// sean iguales.
+const _unidadesDe = [
+  'null', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht',
+  'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn', 'fünfzehn',
+  'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn',
+];
+const _decenasDe = [
+  '', '', 'zwanzig', 'dreißig', 'vierzig', 'fünfzig', 'sechzig', 'siebzig',
+  'achtzig', 'neunzig',
+];
+
+/// 0–99 en alemán, en una sola palabra ("36" → "sechsunddreißig").
+String _numberToWordsDe(int n) {
+  if (n < 20) return _unidadesDe[n];
+  final u = n % 10;
+  final d = _decenasDe[n ~/ 10];
+  if (u == 0) return d;
+  return '${u == 1 ? 'ein' : _unidadesDe[u]}und$d';
+}
+
+/// Solo para comparar: guiones → espacios y, en inglés (0-999) y alemán
+/// (0-99), dígitos → palabras, para que "36", "thirty six" y "thirty-six"
+/// (Whisper devuelve cualquiera) sean iguales.
 String _numbersAndHyphens(String text, String idioma) {
   final t = text.replaceAll(RegExp(r'[-‐‑–—]'), ' ');
   if (!languageConfig(idioma).numerosAPalabras) return t;
+  final de = idioma == 'de';
   return t.replaceAllMapped(RegExp(r'\d+'), (m) {
     final n = int.parse(m[0]!);
+    if (de) return n < 100 ? ' ${_numberToWordsDe(n)} ' : m[0]!;
     return n < 1000 ? ' ${_numberToWords(n)} ' : m[0]!;
   });
 }
@@ -101,21 +124,29 @@ List<String> _words(String text, String idioma) =>
         .where((w) => w.isNotEmpty)
         .toList();
 
-/// Une dos palabras dichas seguidas cuando juntas forman EXACTAMENTE una
-/// palabra del objetivo ("side burns" → "sideburns"), porque Whisper a
-/// veces parte palabras compuestas. No relaja nada más.
+/// Une dos (o tres) palabras dichas seguidas cuando juntas forman EXACTAMENTE
+/// una palabra del objetivo ("side burns" → "sideburns", "sechs und
+/// dreißig" → "sechsunddreißig"), porque Whisper a veces parte palabras
+/// compuestas. No relaja nada más.
 List<String> _joinSplitWords(List<String> spoken, List<String> target) {
   final targetSet = target.toSet();
   final out = <String>[];
   for (int i = 0; i < spoken.length; i++) {
-    if (i + 1 < spoken.length &&
-        !targetSet.contains(spoken[i]) &&
-        targetSet.contains(spoken[i] + spoken[i + 1])) {
-      out.add(spoken[i] + spoken[i + 1]);
-      i++;
-    } else {
-      out.add(spoken[i]);
+    if (!targetSet.contains(spoken[i])) {
+      if (i + 1 < spoken.length &&
+          targetSet.contains(spoken[i] + spoken[i + 1])) {
+        out.add(spoken[i] + spoken[i + 1]);
+        i++;
+        continue;
+      }
+      if (i + 2 < spoken.length &&
+          targetSet.contains(spoken[i] + spoken[i + 1] + spoken[i + 2])) {
+        out.add(spoken[i] + spoken[i + 1] + spoken[i + 2]);
+        i += 2;
+        continue;
+      }
     }
+    out.add(spoken[i]);
   }
   return out;
 }

@@ -22,7 +22,8 @@ class LanguageConfig {
   /// `tl` de Google Translate TTS (Android/iOS).
   final String googleTts;
 
-  /// Dígitos → palabras al comparar ("36" = "thirty six"). Solo inglés.
+  /// Dígitos → palabras al comparar: inglés "36" = "thirty six" (0-999),
+  /// alemán "36" = "sechsunddreißig" (0-99). El resto de idiomas, no.
   final bool numerosAPalabras;
 
   /// Contracciones inglesas (what's → what is) al comparar. Solo inglés.
@@ -76,6 +77,15 @@ const kIdiomas = <String, LanguageConfig>{
     webSpeech: 'fr-FR',
     webSpeechPreferidas: ['Google', 'Amelie', 'Thomas'],
     googleTts: 'fr',
+  ),
+  'de': LanguageConfig(
+    code: 'de',
+    whisper: 'de',
+    responsiveVoice: 'Deutsch Female',
+    webSpeech: 'de-DE',
+    webSpeechPreferidas: ['Google', 'Anna', 'Helena'],
+    googleTts: 'de',
+    numerosAPalabras: true,
   ),
 };
 

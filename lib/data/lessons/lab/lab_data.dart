@@ -12,6 +12,8 @@ import 'lesson_lab_su_di_me_1.dart';
 import 'lesson_lab_su_di_me_2.dart';
 import 'lesson_lab_take.dart';
 import 'lesson_lab_take_a_little_off.dart';
+import 'lesson_lab_uber_mich_1.dart';
+import 'lesson_lab_uber_mich_2.dart';
 import 'lesson_lab_up_for_it.dart';
 
 /// Lecciones de 'Mi estudio'. Mismo formato que Barber Zone. Cada lección
@@ -38,6 +40,9 @@ final labLessons = <Lesson>[
   // Portugués (Brasil)
   labLessonSobreMim1,
   labLessonSobreMim2,
+  // Alemán
+  labLessonUberMich1,
+  labLessonUberMich2,
 ];
 
 /// Un idioma de 'Mi estudio'.
@@ -92,6 +97,13 @@ const labIdiomas = <LabIdioma>[
     nombre: 'Francés',
     nombreCabecera: 'Francés',
     bandera: '🇫🇷',
+    niveles: [Level.A1, Level.A2, Level.B1, Level.B2],
+  ),
+  LabIdioma(
+    code: 'de',
+    nombre: 'Alemán',
+    nombreCabecera: 'Alemán',
+    bandera: '🇩🇪',
     niveles: [Level.A1, Level.A2, Level.B1, Level.B2],
   ),
 ];
