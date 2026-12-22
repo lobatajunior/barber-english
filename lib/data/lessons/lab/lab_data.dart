@@ -1,4 +1,6 @@
 import '../../../models/lesson.dart';
+import 'lesson_lab_a_propos_de_moi_1.dart';
+import 'lesson_lab_a_propos_de_moi_2.dart';
 import 'lesson_lab_about_me_1.dart';
 import 'lesson_lab_about_me_2.dart';
 import 'lesson_lab_can_i_get_you.dart';
@@ -28,6 +30,9 @@ final labLessons = <Lesson>[
   // Italiano
   labLessonSuDiMe1,
   labLessonSuDiMe2,
+  // Francés
+  labLessonAProposDeMoi1,
+  labLessonAProposDeMoi2,
 ];
 
 /// Un idioma de 'Mi estudio'.
