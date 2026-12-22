@@ -4,6 +4,8 @@ import 'lesson_lab_about_me_2.dart';
 import 'lesson_lab_can_i_get_you.dart';
 import 'lesson_lab_dance_night.dart';
 import 'lesson_lab_running_late.dart';
+import 'lesson_lab_su_di_me_1.dart';
+import 'lesson_lab_su_di_me_2.dart';
 import 'lesson_lab_take.dart';
 import 'lesson_lab_take_a_little_off.dart';
 import 'lesson_lab_up_for_it.dart';
@@ -23,6 +25,9 @@ final labLessons = <Lesson>[
   labLessonUpForIt,
   labLessonTake,
   labLessonTakeALittleOff,
+  // Italiano
+  labLessonSuDiMe1,
+  labLessonSuDiMe2,
 ];
 
 /// Un idioma de 'Mi estudio'.

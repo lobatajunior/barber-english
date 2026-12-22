@@ -43,14 +43,17 @@ void main() {
       }
     });
 
-    test('las lecciones actuales quedan bajo inglés y su nivel', () {
+    test('cada lección queda bajo su idioma y un nivel de ese idioma', () {
       expect(labLessons, isNotEmpty);
       for (final l in labLessons) {
-        expect(l.idioma, 'en', reason: l.title);
-        expect(_idioma('en').niveles, contains(l.level), reason: l.title);
+        expect(['en', 'it'], contains(l.idioma), reason: l.title);
+        expect(_idioma(l.idioma).niveles, contains(l.level), reason: l.title);
       }
-      expect(labLessonsFor('en'), labLessons);
+      expect(labLessonsFor('en').length + labLessonsFor('it').length,
+          labLessons.length);
+      expect(labLessonsFor('it'), isNotEmpty);
       expect(labLessonsFor('pt'), isEmpty);
+      expect(labLessonsFor('fr'), isEmpty);
       final ids = labLessons.map((l) => l.id).toList();
       expect(ids.toSet().length, ids.length, reason: 'ids únicos');
     });
@@ -91,7 +94,8 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    final total = labLessons.length;
+    final total = labLessonsFor('en').length;
+    final totalIt = labLessonsFor('it').length;
 
     testWidgets('idiomas: contadores sin nada completado', (tester) async {
       await pump(tester, const {});
@@ -101,11 +105,14 @@ void main() {
         expect(find.text(n), findsOneWidget);
       }
       expect(find.text('0/$total'), findsOneWidget);
-      expect(find.text('Próximamente'), findsNWidgets(3));
+      expect(find.text('0/$totalIt'), findsOneWidget);
+      // Solo Portugués y Francés siguen sin lecciones.
+      expect(find.text('Próximamente'), findsNWidgets(2));
     });
 
     testWidgets('Inglés → niveles → lecciones, y atrás', (tester) async {
-      final hechas = {labLessons[0].id, labLessons[1].id};
+      final en = labLessonsFor('en');
+      final hechas = {en[0].id, en[1].id};
       await pump(tester, hechas);
       expect(find.text('2/$total'), findsOneWidget);
 
@@ -139,6 +146,22 @@ void main() {
       await tester.tap(find.byTooltip('Atrás'));
       await tester.pumpAndSettle();
       expect(find.text('Mi estudio'), findsOneWidget);
+    });
+
+    testWidgets('Italiano: A1 abre Su di me 1 y 2; A2-B2 Próximamente',
+        (tester) async {
+      await pump(tester, const {});
+      await tester.tap(find.text('Italiano'));
+      await tester.pumpAndSettle();
+      final a1 = labLessonsFor('it', nivel: Level.A1);
+      expect(find.text('0/${a1.length}'), findsOneWidget);
+      expect(find.text('Próximamente'), findsNWidgets(3));
+      expect(find.text('Canciones'), findsNothing);
+
+      await tester.tap(find.text('Nivel A1'));
+      await tester.pumpAndSettle();
+      expect(find.text('Su di me 1'), findsOneWidget);
+      expect(find.text('Su di me 2'), findsOneWidget);
     });
 
     testWidgets('Portugués: A1-B2, todo Próximamente, sin Canciones',

@@ -12,6 +12,8 @@ import '../core/lab_access.dart';
 import '../providers/gamification_provider.dart';
 import '../services/account_service.dart';
 import '../services/stats_service.dart';
+import '../services/language_config.dart' show kIdiomaPorDefecto;
+import '../services/speech_service.dart' show SpeechService;
 import '../services/pronunciation_text.dart' show PronunciationFeedback;
 import 'guest_wall_screen.dart';
 import '../widgets/opciones_widget.dart';
@@ -103,9 +105,20 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   int _xpFlySeq = 0;
   bool _xpFlyVisible = false;
 
+  // Voz, Whisper y comparador en el idioma de la lección (language_config).
+  // Se guarda el servicio para devolverlo a inglés en dispose sin usar ref.
+  late final SpeechService _speech;
+
+  @override
+  void initState() {
+    super.initState();
+    _speech = ref.read(speechServiceProvider)..idioma = widget.lesson.idioma;
+  }
+
   @override
   void dispose() {
     _revealTimer?.cancel();
+    _speech.idioma = kIdiomaPorDefecto;
     super.dispose();
   }
 

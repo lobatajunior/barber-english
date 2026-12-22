@@ -10,11 +10,21 @@ void setupWebTtsComplete(StreamController<void> controller) {
   });
 }
 
-void speakOnWeb(String text) {
-  final escaped = text
-      .replaceAll('\\', '\\\\')
-      .replaceAll("'", "\\'")
-      .replaceAll('\n', ' ');
+String _js(String s) => s
+    .replaceAll('\\', '\\\\')
+    .replaceAll("'", "\\'")
+    .replaceAll('\n', ' ');
+
+/// [voice] = voz de ResponsiveVoice; [lang] y [preferidas] = Web Speech si
+/// ResponsiveVoice no está (valores en language_config.dart).
+void speakOnWeb(String text,
+    {String voice = 'US English Female',
+    String lang = 'en-US',
+    List<String> preferidas = const ['Google', 'Samantha', 'Daniel']}) {
+  final escaped = _js(text);
+  final v = _js(voice);
+  final l = _js(lang);
+  final prefs = preferidas.map((p) => "'${_js(p)}'").join(', ');
   // Usa ResponsiveVoice si está cargado; si no, cae en Web Speech API nativa
   js.context.callMethod('eval', ["""
     (function() {
@@ -22,7 +32,7 @@ void speakOnWeb(String text) {
         window.dispatchEvent(new CustomEvent('rvSpeechEnd'));
       };
       if (typeof responsiveVoice !== 'undefined') {
-        responsiveVoice.speak('$escaped', 'US English Female', {
+        responsiveVoice.speak('$escaped', '$v', {
           pitch: 1,
           rate: 0.85,
           volume: 1,
@@ -31,18 +41,18 @@ void speakOnWeb(String text) {
       } else {
         speechSynthesis.cancel();
         var u = new SpeechSynthesisUtterance('$escaped');
-        u.lang = 'en-US';
+        u.lang = '$l';
         u.rate = 0.85;
         u.pitch = 1.0;
         u.onend = onEnd;
         var voices = speechSynthesis.getVoices();
-        var preferred = voices.find(function(v) {
-          return v.lang === 'en-US' && (
-            v.name.indexOf('Google') >= 0 ||
-            v.name.indexOf('Samantha') >= 0 ||
-            v.name.indexOf('Daniel') >= 0
-          );
+        var prefs = [$prefs];
+        var sameLang = voices.filter(function(v) {
+          return v.lang.replace('_', '-') === '$l';
         });
+        var preferred = sameLang.find(function(v) {
+          return prefs.some(function(p) { return v.name.indexOf(p) >= 0; });
+        }) || sameLang[0];
         if (preferred) u.voice = preferred;
         speechSynthesis.speak(u);
       }

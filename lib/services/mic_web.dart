@@ -197,7 +197,7 @@ const kMicJs = r'''
         var fd = new FormData();
         fd.append('file', blob, 'audio.' + ext(mime));
         fd.append('model', 'whisper-1');
-        fd.append('language', 'en');
+        fd.append('language', cfg.language || 'en');
         // Temperatura 0: Whisper no inventa palabras.
         fd.append('temperature', '0');
         var tSend = now();

@@ -9,6 +9,7 @@ import 'package:record/record.dart';
 import 'tts_web.dart' if (dart.library.io) 'tts_stub.dart';
 import 'mic_web.dart' if (dart.library.io) 'mic_stub.dart';
 import 'mic_config.dart';
+import 'language_config.dart';
 import 'api_keys.dart';
 import 'pronunciation_text.dart' show scorePronunciation, WordDiff;
 import 'pronunciation_text.dart' as pt show wordDiffs;
@@ -17,6 +18,13 @@ class SpeechService {
   final AudioPlayer _player = AudioPlayer();
   final AudioRecorder _recorder = AudioRecorder();
   bool _listening = false;
+
+  /// Idioma de la lección abierta ('en' por defecto, ver language_config.dart).
+  /// Lo pone ExerciseScreen al abrir una lección y lo devuelve a 'en' al
+  /// cerrarla. Lo usan la voz, Whisper y el comparador.
+  String idioma = kIdiomaPorDefecto;
+
+  LanguageConfig get _lang => languageConfig(idioma);
 
   // Sesión nativa en curso (Android/iOS): graba con record y detecta el fin
   // del habla con un VAD propio basado en el nivel de amplitud (dBFS) que
@@ -65,14 +73,18 @@ class SpeechService {
 
   Future<void> speak(String text) async {
     if (kIsWeb) {
-      speakOnWeb(text);
+      final l = _lang;
+      speakOnWeb(text,
+          voice: l.responsiveVoice,
+          lang: l.webSpeech,
+          preferidas: l.webSpeechPreferidas);
     } else {
       await _player.stop();
       final encoded = Uri.encodeComponent(text);
       await _player.play(
         UrlSource(
           'https://translate.google.com/translate_tts'
-          '?ie=UTF-8&q=$encoded&tl=en&client=tw-ob',
+          '?ie=UTF-8&q=$encoded&tl=${_lang.googleTts}&client=tw-ob',
         ),
       );
     }
@@ -139,6 +151,7 @@ class SpeechService {
           'minRecordingMs': kMicGrabacionMinMs,
           'endpoint': 'https://api.openai.com/v1/audio/transcriptions',
           'apiKey': kWhisperApiKey,
+          'language': _lang.whisper,
         },
         onStopped: () => onStopped?.call(),
         onResult: onResult,
@@ -283,7 +296,7 @@ class SpeechService {
       final request = http.MultipartRequest('POST', uri)
         ..headers['Authorization'] = 'Bearer $kWhisperApiKey'
         ..fields['model'] = 'whisper-1'
-        ..fields['language'] = 'en'
+        ..fields['language'] = _lang.whisper
         // Temperatura 0: Whisper no inventa palabras.
         ..fields['temperature'] = '0'
         ..files.add(
@@ -327,11 +340,11 @@ class SpeechService {
   /// Puntaje 0–100 estricto palabra por palabra (ver [scorePronunciation]
   /// en pronunciation_text.dart, donde vive la normalización compartida).
   double calculateScore(String spoken, String target) =>
-      scorePronunciation(spoken, target);
+      scorePronunciation(spoken, target, idioma: idioma);
 
   /// Diferencias palabra por palabra entre lo esperado y lo escuchado.
   List<WordDiff> wordDiffs(String spoken, String target) =>
-      pt.wordDiffs(spoken, target);
+      pt.wordDiffs(spoken, target, idioma: idioma);
 
   void dispose() {
     _nativeMaxDurationTimer?.cancel();

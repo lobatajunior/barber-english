@@ -230,7 +230,9 @@ class _PronunciacionWidgetState extends ConsumerState<PronunciacionWidget>
           _unitDiffs = units == null
               ? null
               : diffsByUnit(
-                  diffs, unitWordCounts([for (final (w, _) in units) w]));
+                  diffs,
+                  unitWordCounts([for (final (w, _) in units) w],
+                      idioma: speech.idioma));
           _isListening = false;
           widget.onCorreccion?.call(feedback);
           if (score >= kScorePasa && !_resolved) {

@@ -4,6 +4,12 @@
 //
 // El puntaje (scorePronunciation) es el mismo cálculo que antes vivía en
 // SpeechService.calculateScore, movido sin cambios.
+//
+// [idioma] (código de la lección, 'en' por defecto; ver language_config.dart):
+// las contracciones y los números a palabras solo se aplican en inglés. En
+// todos los idiomas se ignoran mayúsculas, acentos (è = e) y apóstrofos.
+
+import 'language_config.dart';
 
 // Contracciones que se expanden en lo dicho y en el objetivo, para que
 // "What's your name?" puntúe igual que "What is your name?".
@@ -30,15 +36,33 @@ const _contractions = {
 final _contractionRe = RegExp(
     "\\b(${_contractions.keys.map(RegExp.escape).join('|')})(?![\\w'])");
 
-/// Minúsculas, apóstrofes unificados, contracciones expandidas, sin
-/// puntuación y con espacios simples.
-String normalizePronunciation(String text) => text
-    .toLowerCase()
-    .replaceAll(RegExp('[‘’ʼ`]'), "'")
-    .replaceAllMapped(_contractionRe, (m) => _contractions[m[1]]!)
-    .replaceAll(RegExp(r'[^\w\s]'), '')
-    .replaceAll(RegExp(r'\s+'), ' ')
-    .trim();
+// Letras con acento → letra base, para que "perché" y "perche" (o "Mì")
+// cuenten igual: Whisper no siempre pone los acentos.
+const _sinAcento = {
+  'à': 'a', 'á': 'a', 'â': 'a', 'ã': 'a', 'ä': 'a', 'å': 'a',
+  'è': 'e', 'é': 'e', 'ê': 'e', 'ë': 'e',
+  'ì': 'i', 'í': 'i', 'î': 'i', 'ï': 'i',
+  'ò': 'o', 'ó': 'o', 'ô': 'o', 'õ': 'o', 'ö': 'o',
+  'ù': 'u', 'ú': 'u', 'û': 'u', 'ü': 'u',
+  'ç': 'c', 'ñ': 'n', 'ý': 'y', 'ÿ': 'y', 'œ': 'oe', 'æ': 'ae',
+};
+final _acentoRe = RegExp('[${_sinAcento.keys.join()}]');
+
+/// Minúsculas, sin acentos, apóstrofes unificados, contracciones expandidas
+/// (solo inglés), sin puntuación y con espacios simples.
+String normalizePronunciation(String text, {String idioma = kIdiomaPorDefecto}) {
+  var t = text
+      .toLowerCase()
+      .replaceAllMapped(_acentoRe, (m) => _sinAcento[m[0]]!)
+      .replaceAll(RegExp('[‘’ʼ`]'), "'");
+  if (languageConfig(idioma).contracciones) {
+    t = t.replaceAllMapped(_contractionRe, (m) => _contractions[m[1]]!);
+  }
+  return t
+      .replaceAll(RegExp(r'[^\w\s]'), '')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+}
 
 const _units = [
   'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight',
@@ -59,18 +83,20 @@ String _numberToWords(int n) {
   return '${_units[n ~/ 100]} hundred${rest == 0 ? '' : ' ${_numberToWords(rest)}'}';
 }
 
-/// Solo para comparar: guiones → espacios y dígitos → palabras, para que
-/// "36", "thirty six" y "thirty-six" (Whisper devuelve cualquiera) sean
-/// iguales.
-String _numbersAndHyphens(String text) => text
-    .replaceAll(RegExp(r'[-‐‑–—]'), ' ')
-    .replaceAllMapped(RegExp(r'\d+'), (m) {
-      final n = int.parse(m[0]!);
-      return n < 1000 ? ' ${_numberToWords(n)} ' : m[0]!;
-    });
+/// Solo para comparar: guiones → espacios y, en inglés, dígitos → palabras,
+/// para que "36", "thirty six" y "thirty-six" (Whisper devuelve cualquiera)
+/// sean iguales.
+String _numbersAndHyphens(String text, String idioma) {
+  final t = text.replaceAll(RegExp(r'[-‐‑–—]'), ' ');
+  if (!languageConfig(idioma).numerosAPalabras) return t;
+  return t.replaceAllMapped(RegExp(r'\d+'), (m) {
+    final n = int.parse(m[0]!);
+    return n < 1000 ? ' ${_numberToWords(n)} ' : m[0]!;
+  });
+}
 
-List<String> _words(String text) =>
-    normalizePronunciation(_numbersAndHyphens(text))
+List<String> _words(String text, String idioma) =>
+    normalizePronunciation(_numbersAndHyphens(text, idioma), idioma: idioma)
         .split(' ')
         .where((w) => w.isNotEmpty)
         .toList();
@@ -129,9 +155,9 @@ List<(int, int)> _orderedExactMatches(
 /// Palabras del objetivo y de lo dicho, ya normalizadas y con las palabras
 /// partidas unidas: exactamente lo que compara el puntaje.
 (List<String> target, List<String> spoken) comparableWords(
-    String spoken, String target) {
-  final t = _words(target);
-  return (t, _joinSplitWords(_words(spoken), t));
+    String spoken, String target, {String idioma = kIdiomaPorDefecto}) {
+  final t = _words(target, idioma);
+  return (t, _joinSplitWords(_words(spoken, idioma), t));
 }
 
 /// Returns accuracy 0–100, estricto palabra por palabra: solo cuenta una
@@ -139,8 +165,10 @@ List<(int, int)> _orderedExactMatches(
 /// side ≠ sides), en el mismo orden que la frase objetivo. Ignora
 /// mayúsculas, puntuación y apóstrofes. 100 solo si coinciden todas; si
 /// falta alguna, máximo 89.
-double scorePronunciation(String spoken, String target) {
-  final (targetWords, spokenWords) = comparableWords(spoken, target);
+double scorePronunciation(String spoken, String target,
+    {String idioma = kIdiomaPorDefecto}) {
+  final (targetWords, spokenWords) =
+      comparableWords(spoken, target, idioma: idioma);
   if (targetWords.isEmpty) return 0;
   final matches = _orderedExactMatches(spokenWords, targetWords).length;
   final score = matches / targetWords.length * 100;
@@ -203,8 +231,9 @@ int _charDistance(String a, String b) {
 /// escuchadas: se emparejan como "cambiada" (eligiendo la posición que más se
 /// parece letra a letra) y lo que sobra de un lado es "faltó" o "sobró",
 /// agrupando palabras seguidas ("faltó "on top"").
-List<WordDiff> wordDiffs(String spoken, String target) {
-  final (t, s) = comparableWords(spoken, target);
+List<WordDiff> wordDiffs(String spoken, String target,
+    {String idioma = kIdiomaPorDefecto}) {
+  final (t, s) = comparableWords(spoken, target, idioma: idioma);
   final anchors = [
     (-1, -1),
     ..._orderedExactMatches(s, t),
@@ -280,8 +309,9 @@ List<WordDiff> wordDiffs(String spoken, String target) {
 
 /// Número de palabras normalizadas de cada unidad de una lista vertical
 /// ("Look down, Look to the side" → [2, 4]), para repartir diferencias.
-List<int> unitWordCounts(List<String> units) =>
-    [for (final u in units) _words(u).length];
+List<int> unitWordCounts(List<String> units,
+        {String idioma = kIdiomaPorDefecto}) =>
+    [for (final u in units) _words(u, idioma).length];
 
 /// Reparte las diferencias por unidad (índice de unidad → diferencias).
 List<List<WordDiff>> diffsByUnit(List<WordDiff> diffs, List<int> counts) {
