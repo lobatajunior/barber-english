@@ -2,7 +2,9 @@ import 'dart:js_interop';
 
 // Grabación web para Whisper (MediaRecorder + Web Audio), con:
 // - calibración del ruido de fondo y umbrales de voz/silencio calculados,
-// - parada por silencio, por tope, por toque o por falta de voz,
+// - parada por frase completa (reconocimiento en vivo del navegador, solo
+//   para decidir cuándo parar), por silencio adaptable, por tope, por toque
+//   o por falta de voz,
 // - aviso al parar (para mostrar "Procesando…" mientras responde Whisper),
 // - un solo permiso/stream por ejercicio (dueño = el widget del ejercicio),
 // - formato según MediaRecorder.isTypeSupported (webm, mp4, ogg).
@@ -20,6 +22,8 @@ external void _start(
   JSFunction onCancelled,
   JSFunction onUnsupported,
   JSFunction onDone,
+  JSFunction cubre,
+  JSFunction silencioPara,
 );
 
 @JS('__beMic.finish')
@@ -49,6 +53,8 @@ void micStart({
   required void Function() onCancelled,
   required void Function() onUnsupported,
   required void Function() onDone,
+  required bool Function(String reconocido) cubre,
+  required int Function(int habladoMs) silencioPara,
 }) {
   _instalar();
   _start(
@@ -59,6 +65,8 @@ void micStart({
     onCancelled.toJS,
     onUnsupported.toJS,
     onDone.toJS,
+    ((JSString t) => cubre(t.toDart).toJS).toJS,
+    ((JSNumber ms) => silencioPara(ms.toDartInt).toJS).toJS,
   );
 }
 
@@ -112,6 +120,20 @@ const kMicJs = r'''
     M.stream = null;
     M.owner = null;
   }
+  // Reconocimiento en vivo: solo donde no compite mal con la grabación.
+  // iPhone/iPad y navegadores dentro de apps (Instagram, Facebook, TikTok…)
+  // usan el silencio adaptable.
+  function liveCtor(cfg) {
+    if (!cfg.live) return null;
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) return null;
+    var ua = navigator.userAgent || '';
+    var ios = /iPad|iPhone|iPod/.test(ua) ||
+      (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    var inApp = /Instagram|FBAN|FBAV|FB_IAB|Line\/|TikTok|musical_ly|Snapchat|Twitter|WhatsApp|; wv\)/i.test(ua);
+    if (ios || inApp) return null;
+    return SR;
+  }
   function getStream(cfg) {
     if (cfg.reuse && live(M.stream) && M.owner === cfg.owner) {
       return Promise.resolve({ stream: M.stream, nuevo: false });
@@ -125,7 +147,7 @@ const kMicJs = r'''
       });
   }
 
-  M.start = function (cfg, onStopped, onResult, onNoVoice, onCancelled, onUnsupported, onDone) {
+  M.start = function (cfg, onStopped, onResult, onNoVoice, onCancelled, onUnsupported, onDone, cubre, silencioPara) {
     var t0 = now();
     var mime = pickMime(cfg.formatos);
     if (!mime) {
@@ -153,7 +175,9 @@ const kMicJs = r'''
         hasSpeech: false, silenceStart: null, calib: [], calibrated: false,
         calibStart: null, maxRms: 0,
         speechTh: cfg.speechMin, silenceTh: cfg.silenceMin,
-        stopped: false, mode: null, start: 0, iv: null
+        stopped: false, mode: null, start: 0, iv: null,
+        voiceStart: null, silenceNeed: cfg.silenceMs,
+        live: null, coveredAt: null, coverTimer: null
       };
 
       function rms() {
@@ -180,6 +204,8 @@ const kMicJs = r'''
         S.stopped = true;
         S.mode = mode;
         clearInterval(S.iv);
+        if (S.coverTimer) clearTimeout(S.coverTimer);
+        stopLive();
         M.cur = null;
         log(cfg, t0, 'parada (' + reason + ') tras ' + Math.round(now() - S.start) + ' ms grabados');
         if (mode === 'send') onStopped();
@@ -225,6 +251,57 @@ const kMicJs = r'''
       rec.start();
       S.start = now();
       log(cfg, t0, 'inicio de grabación');
+      startLive();
+
+      function stopLive() {
+        var r = S.live;
+        S.live = null;
+        if (!r) return;
+        r.onresult = r.onerror = r.onend = null;
+        try { r.abort(); } catch (e) {}
+      }
+      // Se arranca DESPUÉS de la grabación (si compiten por el micrófono, la
+      // grabación ya lo tiene). Cualquier error: se apaga sin avisar y sigue
+      // la grabación con el silencio adaptable.
+      function startLive() {
+        var SR = liveCtor(cfg);
+        if (!SR) { log(cfg, t0, 'en vivo: no disponible, respaldo por silencio'); return; }
+        try {
+          var r = new SR();
+          r.lang = cfg.liveLang;
+          r.interimResults = true;
+          r.continuous = true;
+          r.maxAlternatives = 1;
+          r.onresult = function (e) {
+            if (S.stopped || S.coveredAt !== null) return;
+            var txt = '';
+            for (var i = 0; i < e.results.length; i++) txt += e.results[i][0].transcript + ' ';
+            var ok = false;
+            try { ok = cubre(txt); } catch (err) { ok = false; }
+            if (!ok) return;
+            // Nunca antes de que haya empezado la voz.
+            if (!S.hasSpeech && S.maxRms < cfg.speechMin) return;
+            S.coveredAt = now();
+            // Margen para la última sílaba, y nunca por debajo del mínimo
+            // que se envía a Whisper.
+            var wait = Math.max(cfg.liveMarginMs,
+              cfg.minRecordingMs + 100 - (S.coveredAt - S.start));
+            log(cfg, t0, 'en vivo: frase completa ("' + txt.trim() + '"), parada en ' + Math.round(wait) + ' ms');
+            S.coverTimer = setTimeout(function () { stop('send', 'frase completa'); }, wait);
+          };
+          r.onerror = function (ev) {
+            log(cfg, t0, 'en vivo: error ' + (ev && ev.error) + ', respaldo por silencio');
+            stopLive();
+          };
+          r.onend = function () { S.live = null; };
+          r.start();
+          S.live = r;
+          log(cfg, t0, 'en vivo: escuchando (' + cfg.liveLang + ')');
+        } catch (err) {
+          log(cfg, t0, 'en vivo: no arrancó, respaldo por silencio');
+          S.live = null;
+        }
+      }
       M.cur = {
         finish: function () {
           // Cuenta como voz aunque la calibración no haya terminado: quien
@@ -258,14 +335,21 @@ const kMicJs = r'''
           }
         }
         if (r >= S.speechTh) {
-          if (!S.hasSpeech) log(cfg, t0, 'voz detectada (rms=' + r.toFixed(4) + ')');
+          if (!S.hasSpeech) {
+            log(cfg, t0, 'voz detectada (rms=' + r.toFixed(4) + ')');
+            S.voiceStart = t;
+          }
           S.hasSpeech = true;
           S.silenceStart = null;
         } else if (S.hasSpeech && r < S.silenceTh) {
           if (S.silenceStart === null) {
             S.silenceStart = t;
-            log(cfg, t0, 'silencio detectado');
-          } else if (t - S.silenceStart >= cfg.silenceMs && el >= cfg.minBeforeStopMs) {
+            // Silencio adaptable (mic_config.dart): según lo hablado hasta
+            // ahora frente a la duración esperada de la frase.
+            var hablado = Math.round(t - (S.voiceStart === null ? S.start : S.voiceStart));
+            try { S.silenceNeed = silencioPara(hablado); } catch (err) { S.silenceNeed = cfg.silenceMs; }
+            log(cfg, t0, 'silencio detectado tras ' + hablado + ' ms de voz: corta a los ' + S.silenceNeed + ' ms');
+          } else if (t - S.silenceStart >= S.silenceNeed && el >= cfg.minBeforeStopMs) {
             stop('send', 'silencio');
             return;
           }

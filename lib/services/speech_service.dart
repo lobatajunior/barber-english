@@ -11,7 +11,8 @@ import 'mic_web.dart' if (dart.library.io) 'mic_stub.dart';
 import 'mic_config.dart';
 import 'language_config.dart';
 import 'api_keys.dart';
-import 'pronunciation_text.dart' show scorePronunciation, WordDiff;
+import 'pronunciation_text.dart'
+    show scorePronunciation, WordDiff, fraseCubierta;
 import 'pronunciation_text.dart' as pt show wordDiffs;
 
 class SpeechService {
@@ -35,6 +36,11 @@ class SpeechService {
   bool _nativeHasSpeech = false;
   DateTime? _nativeSilenceStart;
   DateTime? _nativeRecordStart;
+  DateTime? _nativeVoiceStart;
+  // Silencio adaptable que corta la pausa en curso (mic_config.dart).
+  Duration _nativeSilenceNeed = const Duration(milliseconds: kMicSilencioFraseMs);
+  String _nativeTarget = '';
+  bool _nativeLista = false;
 
   // Callbacks de la escucha nativa en curso (para tocar y terminar).
   void Function(String words)? _nativeOnResult;
@@ -44,8 +50,6 @@ class SpeechService {
 
   // Valores en mic_config.dart.
   static const _nativeListenMax = Duration(milliseconds: kMicNativoTopeMs);
-  static const _nativeSilenceAfterSpeech =
-      Duration(milliseconds: kMicNativoSilencioMs);
   static const _nativeSilenceThresholdDb = kMicNativoUmbralDb;
 
   // Grabaciones más cortas que esto no se envían a Whisper: son un intento
@@ -149,6 +153,11 @@ class SpeechService {
           'minBeforeStopMs': kMicMinAntesDePararMs,
           'noVoiceMs': kMicSinVozMs,
           'minRecordingMs': kMicGrabacionMinMs,
+          // Corte en vivo: SpeechRecognition del navegador solo para saber
+          // cuándo se dijo la frase completa (nunca para el puntaje).
+          'live': kMicCorteEnVivo && target.trim().isNotEmpty,
+          'liveLang': _lang.webSpeech,
+          'liveMarginMs': kMicMargenFinMs,
           'endpoint': 'https://api.openai.com/v1/audio/transcriptions',
           'apiKey': kWhisperApiKey,
           'language': _lang.whisper,
@@ -162,6 +171,13 @@ class SpeechService {
           _listening = false;
           onDone();
         },
+        cubre: (reconocido) => fraseCubierta(reconocido, target,
+            idioma: idioma,
+            palabrasParaTolerancia: kMicVivoPalabrasParaTolerancia),
+        silencioPara: (habladoMs) => micSilencioAdaptableMs(
+            habladoMs: habladoMs,
+            objetivo: target,
+            listaDePalabras: listaDePalabras),
       );
       return true;
     }
@@ -172,6 +188,8 @@ class SpeechService {
       onSoundLevel: onSoundLevel,
       onStopped: onStopped,
       onCancelled: onCancelled,
+      target: target,
+      listaDePalabras: listaDePalabras,
     );
   }
 
@@ -211,6 +229,8 @@ class SpeechService {
     void Function(double level)? onSoundLevel,
     void Function()? onStopped,
     void Function()? onCancelled,
+    String target = '',
+    bool listaDePalabras = false,
   }) async {
     final hasPermission = await _recorder.hasPermission();
     if (!hasPermission) return false;
@@ -223,6 +243,9 @@ class SpeechService {
     _nativeStopped = false;
     _nativeHasSpeech = false;
     _nativeSilenceStart = null;
+    _nativeVoiceStart = null;
+    _nativeTarget = target;
+    _nativeLista = listaDePalabras;
     _nativeOnResult = onResult;
     _nativeOnDone = onDone;
     _nativeOnStopped = onStopped;
@@ -238,14 +261,27 @@ class SpeechService {
         .listen((amp) {
       onSoundLevel?.call(amp.current);
       if (amp.current > _nativeSilenceThresholdDb) {
-        if (!_nativeHasSpeech) _log('voz detectada (${amp.current} dB)');
+        if (!_nativeHasSpeech) {
+          _log('voz detectada (${amp.current} dB)');
+          _nativeVoiceStart = DateTime.now();
+        }
         _nativeHasSpeech = true;
         _nativeSilenceStart = null;
       } else if (_nativeHasSpeech) {
-        if (_nativeSilenceStart == null) _log('silencio detectado');
+        if (_nativeSilenceStart == null) {
+          // Silencio adaptable: según lo hablado frente a lo esperado.
+          final now = DateTime.now();
+          final hablado = now.difference(_nativeVoiceStart ?? now);
+          _nativeSilenceNeed = Duration(
+              milliseconds: micSilencioAdaptableMs(
+                  habladoMs: hablado.inMilliseconds,
+                  objetivo: _nativeTarget,
+                  listaDePalabras: _nativeLista));
+          _log('silencio detectado tras ${hablado.inMilliseconds} ms de voz: '
+              'corta a los ${_nativeSilenceNeed.inMilliseconds} ms');
+        }
         final silenceStart = _nativeSilenceStart ??= DateTime.now();
-        if (DateTime.now().difference(silenceStart) >=
-            _nativeSilenceAfterSpeech) {
+        if (DateTime.now().difference(silenceStart) >= _nativeSilenceNeed) {
           _finishNativeRecording(onResult, onDone);
         }
       }

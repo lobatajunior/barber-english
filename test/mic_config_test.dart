@@ -23,9 +23,10 @@ void main() {
     expect(micTopeMs(''), 5000);
   });
 
-  test('silencio: 650 ms en frases, 1000 ms en listas de palabras', () {
-    expect(micSilencioMs(listaDePalabras: false), 650);
-    expect(micSilencioMs(listaDePalabras: true), 1000);
+  test('silencio base: 1200 ms en frases, 1600 ms en listas (antes 650/1000)',
+      () {
+    expect(micSilencioMs(listaDePalabras: false), 1200);
+    expect(micSilencioMs(listaDePalabras: true), 1600);
   });
 
   test('formatos en el orden pedido (Safari/iOS usa mp4)', () {

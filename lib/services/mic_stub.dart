@@ -8,6 +8,8 @@ void micStart({
   required void Function() onCancelled,
   required void Function() onUnsupported,
   required void Function() onDone,
+  required bool Function(String reconocido) cubre,
+  required int Function(int habladoMs) silencioPara,
 }) {}
 
 void micFinish() {}

@@ -220,6 +220,24 @@ String _horaEnCifras(String spoken, String target, String idioma) {
       .replaceAll(RegExp(r'(?<!\d)8(?!\d)'), ' $ocho ');
 }
 
+/// ¿Lo reconocido en vivo (SpeechRecognition del navegador) ya cubre la
+/// frase [target]? Solo decide cuándo parar la grabación, nunca el puntaje.
+/// Misma normalización que el puntaje (mayúsculas, acentos, signos,
+/// apóstrofos, guiones, números y hora). Cubre si coinciden en orden todas
+/// las palabras, o todas menos una cuando la frase tiene
+/// [palabrasParaTolerancia] o más, y la última palabra está entre las
+/// coincidentes.
+bool fraseCubierta(String recognized, String target,
+    {String idioma = kIdiomaPorDefecto, int palabrasParaTolerancia = 6}) {
+  final (t, s) = comparableWords(recognized, target, idioma: idioma);
+  if (t.isEmpty || s.isEmpty) return false;
+  final pairs = _orderedExactMatches(s, t);
+  final requeridas =
+      t.length >= palabrasParaTolerancia ? t.length - 1 : t.length;
+  if (pairs.length < requeridas) return false;
+  return pairs.any((p) => p.$1 == t.length - 1);
+}
+
 /// Returns accuracy 0–100, estricto palabra por palabra: solo cuenta una
 /// palabra si coincide EXACTA (sin tolerar terminaciones: want ≠ wanted,
 /// side ≠ sides), en el mismo orden que la frase objetivo. Ignora
