@@ -14,6 +14,8 @@ import '../providers/progress_provider.dart';
 
 const _kVerde = Color(0xFF00E676);
 const _kFondo = Color(0xFF080808);
+const _kTarjeta = Color(0xFF111111);
+const _kGris = Color(0xFF888888);
 
 /// Pausa entre frase y frase.
 const kEscuchaPausaEntreFrases = Duration(milliseconds: 600);
@@ -25,6 +27,8 @@ Duration escuchaTopeFrase(String frase) =>
 
 class EscuchaPreviaView extends ConsumerStatefulWidget {
   final String titulo;
+  /// Texto gris pequeño bajo el botón de play.
+  final String subtitulo;
   final String boton;
   final List<String> frases;
   final VoidCallback onContinuar;
@@ -40,6 +44,7 @@ class EscuchaPreviaView extends ConsumerStatefulWidget {
   const EscuchaPreviaView({
     super.key,
     required this.titulo,
+    required this.subtitulo,
     required this.boton,
     required this.frases,
     required this.onContinuar,
@@ -168,29 +173,60 @@ class _EscuchaPreviaViewState extends ConsumerState<EscuchaPreviaView>
                       ),
               ),
               const Spacer(flex: 2),
-              Text(
-                widget.titulo,
-                textAlign: TextAlign.center,
-                style: GoogleFonts.outfit(
-                  color: const Color(0xFFF5F5F5),
-                  fontSize: 26,
-                  fontWeight: FontWeight.w800,
+              // Una sola tarjeta: título, botón de play y texto gris. Aparece
+              // con un fundido corto; el botón responde desde el primer
+              // instante (el fundido no bloquea los toques).
+              TweenAnimationBuilder<double>(
+                tween: Tween(begin: 0, end: 1),
+                duration: const Duration(milliseconds: 280),
+                curve: Curves.easeOut,
+                builder: (context, t, child) =>
+                    Opacity(opacity: t, child: child),
+                child: Container(
+                  key: const ValueKey('escucha-tarjeta'),
+                  width: double.infinity,
+                  constraints: const BoxConstraints(maxWidth: 420),
+                  padding: const EdgeInsets.fromLTRB(24, 32, 24, 28),
+                  decoration: BoxDecoration(
+                    color: _kTarjeta,
+                    borderRadius: BorderRadius.circular(20),
+                    border: Border.all(
+                      color: _kVerde.withValues(alpha: 0.35),
+                      width: 1,
+                    ),
+                  ),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        widget.titulo,
+                        textAlign: TextAlign.center,
+                        style: GoogleFonts.outfit(
+                          color: const Color(0xFFF5F5F5),
+                          fontSize: 24,
+                          fontWeight: FontWeight.w800,
+                          height: 1.2,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      _BotonEscuchar(
+                        sonando: _sonando,
+                        aro: _aro,
+                        onTap: widget.frases.isEmpty ? null : _reproducir,
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        widget.subtitulo,
+                        textAlign: TextAlign.center,
+                        style: GoogleFonts.outfit(
+                          color: _kGris,
+                          fontSize: 14,
+                          height: 1.3,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
-              ),
-              const SizedBox(height: 8),
-              Text(
-                'Solo escucha, sin leer',
-                textAlign: TextAlign.center,
-                style: GoogleFonts.outfit(
-                  color: const Color(0xFF888888),
-                  fontSize: 14,
-                ),
-              ),
-              const Spacer(flex: 2),
-              _BotonEscuchar(
-                sonando: _sonando,
-                aro: _aro,
-                onTap: widget.frases.isEmpty ? null : _reproducir,
               ),
               const Spacer(flex: 3),
               SizedBox(
@@ -234,7 +270,7 @@ class _BotonEscuchar extends StatelessWidget {
     required this.onTap,
   });
 
-  static const _tam = 132.0;
+  static const _tam = 124.0;
 
   @override
   Widget build(BuildContext context) {
@@ -242,8 +278,8 @@ class _BotonEscuchar extends StatelessWidget {
       button: true,
       label: sonando ? 'Parar' : 'Escuchar',
       child: SizedBox(
-        width: _tam * 1.7,
-        height: _tam * 1.7,
+        width: _tam * 1.62,
+        height: _tam * 1.62,
         child: Stack(
           alignment: Alignment.center,
           children: [
@@ -269,8 +305,8 @@ class _BotonEscuchar extends StatelessWidget {
             Material(
               color: _kVerde,
               shape: const CircleBorder(),
-              elevation: 10,
-              shadowColor: _kVerde.withValues(alpha: 0.45),
+              elevation: 4,
+              shadowColor: _kVerde.withValues(alpha: 0.25),
               child: InkWell(
                 key: const ValueKey('escucha-play'),
                 customBorder: const CircleBorder(),

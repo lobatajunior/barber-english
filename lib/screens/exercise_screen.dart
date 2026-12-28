@@ -584,7 +584,12 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
         backgroundColor: const Color(0xFF080808),
         body: EscuchaPreviaView(
           key: ValueKey(alFinal ? 'escucha-final' : 'escucha-inicial'),
-          titulo: alFinal ? 'Ahora escucha todo junto' : 'Escucha primero',
+          titulo: alFinal
+              ? 'Ahora escucha todo junto'
+              : 'Escucha este audio primero',
+          subtitulo: alFinal
+              ? 'Mira cuánto ya entiendes.'
+              : 'Esto es lo que aprenderás hoy.',
           boton: alFinal ? 'Terminar' : 'Empezar',
           frases: widget.lesson.frasesNuevas,
           onContinuar: alFinal

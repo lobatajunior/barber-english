@@ -91,7 +91,8 @@ void main() {
 
     Future<({List<String> dichas, List<String> eventos})> pump(
         WidgetTester tester,
-        {String titulo = 'Escucha primero',
+        {String titulo = 'Escucha este audio primero',
+        String subtitulo = 'Esto es lo que aprenderás hoy.',
         String boton = 'Empezar',
         Completer<void> Function()? bloqueo}) async {
       final dichas = <String>[];
@@ -101,6 +102,7 @@ void main() {
           home: Scaffold(
             body: EscuchaPreviaView(
               titulo: titulo,
+              subtitulo: subtitulo,
               boton: boton,
               frases: frases,
               onContinuar: () => eventos.add('continuar'),
@@ -119,8 +121,23 @@ void main() {
     testWidgets('solo título, subtítulo y botones: sin el texto de las frases',
         (tester) async {
       await pump(tester);
-      expect(find.text('Escucha primero'), findsOneWidget);
-      expect(find.text('Solo escucha, sin leer'), findsOneWidget);
+      expect(find.text('Escucha este audio primero'), findsOneWidget);
+      expect(find.text('Esto es lo que aprenderás hoy.'), findsOneWidget);
+      // Título, play y texto gris dentro de una sola tarjeta; Empezar fuera.
+      final tarjeta = find.byKey(const ValueKey('escucha-tarjeta'));
+      expect(tarjeta, findsOneWidget);
+      for (final dentro in [
+        find.text('Escucha este audio primero'),
+        find.text('Esto es lo que aprenderás hoy.'),
+        find.byKey(const ValueKey('escucha-play')),
+      ]) {
+        expect(find.descendant(of: tarjeta, matching: dentro), findsOneWidget);
+      }
+      expect(
+          find.descendant(
+              of: tarjeta,
+              matching: find.byKey(const ValueKey('escucha-continuar'))),
+          findsNothing);
       expect(find.text('Empezar'), findsOneWidget);
       expect(find.byIcon(Icons.play_arrow_rounded), findsOneWidget);
       for (final f in frases) {
@@ -128,10 +145,25 @@ void main() {
       }
     });
 
+    testWidgets('cabe en una pantalla baja (360 x 560) sin desbordarse',
+        (tester) async {
+      tester.view.physicalSize = const Size(360, 560);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await pump(tester);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(find.byKey(const ValueKey('escucha-tarjeta')), findsOneWidget);
+    });
+
     testWidgets('al terminar: Ahora escucha todo junto + Terminar',
         (tester) async {
-      await pump(tester, titulo: 'Ahora escucha todo junto', boton: 'Terminar');
+      await pump(tester,
+          titulo: 'Ahora escucha todo junto',
+          subtitulo: 'Mira cuánto ya entiendes.',
+          boton: 'Terminar');
       expect(find.text('Ahora escucha todo junto'), findsOneWidget);
+      expect(find.text('Mira cuánto ya entiendes.'), findsOneWidget);
       expect(find.text('Terminar'), findsOneWidget);
       expect(find.text('Empezar'), findsNothing);
     });
@@ -192,7 +224,8 @@ void main() {
         child: MaterialApp(
           home: Scaffold(
             body: EscuchaPreviaView(
-              titulo: 'Escucha primero',
+              titulo: 'Escucha este audio primero',
+              subtitulo: 'Esto es lo que aprenderás hoy.',
               boton: 'Empezar',
               frases: frases,
               onContinuar: () {},
