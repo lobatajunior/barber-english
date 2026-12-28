@@ -57,9 +57,16 @@ void speakOnWeb(String text,
         var sameLang = voices.filter(function(v) {
           return v.lang.replace('_', '-') === '$l';
         });
+        // Sin voz exacta (p. ej. solo en-GB): otra del mismo idioma antes que
+        // la voz por defecto del navegador, que puede ser la del sistema
+        // (española en un móvil en español).
+        var base = '$l'.split('-')[0].toLowerCase();
+        var sameBase = voices.filter(function(v) {
+          return v.lang.replace('_', '-').toLowerCase().split('-')[0] === base;
+        });
         var preferred = sameLang.find(function(v) {
           return prefs.some(function(p) { return v.name.indexOf(p) >= 0; });
-        }) || sameLang[0];
+        }) || sameLang[0] || sameBase[0];
         if (preferred) u.voice = preferred;
         speechSynthesis.speak(u);
       }

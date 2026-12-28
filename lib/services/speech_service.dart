@@ -76,6 +76,9 @@ class SpeechService {
       kIsWeb ? _webCompleteController.stream : _player.onPlayerComplete;
 
   Future<void> speak(String text) async {
+    // Solo el sonido: palabras sueltas que la voz lee mal ('I' → 'eye' en
+    // inglés). Lo que se ve y se compara no cambia.
+    text = textoParaVoz(text, idioma);
     if (kIsWeb) {
       final l = _lang;
       speakOnWeb(text,
