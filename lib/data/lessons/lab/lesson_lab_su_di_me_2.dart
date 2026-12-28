@@ -21,6 +21,7 @@ const labLessonSuDiMe2 = Lesson(
   description: 'Cuenta en italiano qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'it',
   descripcionEs:
       'Aprenderás a hablar en italiano de lo que te gusta: bailar, conocer '

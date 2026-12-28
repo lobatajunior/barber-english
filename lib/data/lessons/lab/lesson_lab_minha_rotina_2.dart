@@ -22,6 +22,7 @@ const labLessonMinhaRotina2 = Lesson(
   description: 'Cuenta en portugués qué haces al terminar el día',
   emoji: '🌙',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'pt',
   descripcionEs:
       'Aprenderás a contar en portugués qué haces después: música, clase de '

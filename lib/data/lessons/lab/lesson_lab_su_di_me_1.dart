@@ -21,6 +21,7 @@ const labLessonSuDiMe1 = Lesson(
   description: 'Preséntate en italiano: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'it',
   descripcionEs:
       'Aprenderás a presentarte en italiano: tu nombre, tu edad, de dónde '

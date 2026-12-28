@@ -22,6 +22,7 @@ const labLessonAProposDeMoi2 = Lesson(
   description: 'Cuenta en francés qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'fr',
   descripcionEs:
       'Aprenderás a hablar en francés de lo que te gusta: bailar, conocer '

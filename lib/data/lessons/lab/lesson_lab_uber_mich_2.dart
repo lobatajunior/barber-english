@@ -22,6 +22,7 @@ const labLessonUberMich2 = Lesson(
   description: 'Cuenta en alemán qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'de',
   descripcionEs:
       'Aprenderás a hablar en alemán de lo que te gusta: bailar, conocer '

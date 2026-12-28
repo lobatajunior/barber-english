@@ -22,6 +22,7 @@ const labLessonLaMiaRoutine2 = Lesson(
   description: 'Cuenta en italiano qué haces al terminar el día',
   emoji: '🌙',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'it',
   descripcionEs:
       'Aprenderás a contar en italiano qué haces después: música, clase de '

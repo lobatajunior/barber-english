@@ -21,6 +21,7 @@ const labLessonAboutMe2 = Lesson(
   description: 'Cuenta qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A2,
+  escuchaPrevia: true,
   descripcionEs:
       'Aprenderás a hablar de lo que te gusta: bailar, conocer gente, entrenar, '
       'tu fe, ayudar a otros y compartir.',

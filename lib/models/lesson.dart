@@ -45,6 +45,10 @@ class Lesson {
   /// Idioma que enseña la lección (código: 'en', 'pt', 'it', 'fr'). Solo lo
   /// usa 'Mi estudio'; por defecto inglés.
   final String idioma;
+  /// Solo 'Mi estudio': pantalla de escucha (solo audio) al abrir la lección
+  /// y al terminarla, con sus frases nuevas ([frasesNuevas]). No es un
+  /// ejercicio: no cuenta en los ejercicios, ni da XP, ni progreso.
+  final bool escuchaPrevia;
 
   const Lesson({
     required this.id,
@@ -56,9 +60,20 @@ class Lesson {
     this.descripcionEs,
     this.motivacionEs,
     this.idioma = 'en',
+    this.escuchaPrevia = false,
   });
 
   bool get isFree => level == Level.A1;
   bool get isPremiumLocked => !isFree;
   int get exerciseCount => exercises.length;
+
+  /// Frases nuevas de la lección, en orden y tal como están en los datos: la
+  /// 'frase' de cada ejercicio con es_palabra_nueva. Es lo que suena en la
+  /// pantalla de escucha.
+  List<String> get frasesNuevas => [
+        for (final e in exercises)
+          if (e['es_palabra_nueva'] == true &&
+              (e['frase']?.toString().trim().isNotEmpty ?? false))
+            e['frase'].toString(),
+      ];
 }

@@ -22,6 +22,7 @@ const labLessonMaRoutine1 = Lesson(
   description: 'Cuenta en francés cómo empieza tu día',
   emoji: '⏰',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'fr',
   descripcionEs:
       'Aprenderás a contar en francés cómo empiezas el día: la hora, la '

@@ -22,6 +22,7 @@ const labLessonMeineRoutine2 = Lesson(
   description: 'Cuenta en alemán qué haces al terminar el día',
   emoji: '🌙',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'de',
   descripcionEs:
       'Aprenderás a contar en alemán qué haces después: música, clase de '

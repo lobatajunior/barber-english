@@ -21,6 +21,7 @@ const labLessonUberMich1 = Lesson(
   description: 'Preséntate en alemán: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'de',
   descripcionEs:
       'Aprenderás a presentarte en alemán: tu nombre, tu edad, de dónde '

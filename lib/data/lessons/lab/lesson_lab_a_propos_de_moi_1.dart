@@ -21,6 +21,7 @@ const labLessonAProposDeMoi1 = Lesson(
   description: 'Preséntate en francés: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'fr',
   descripcionEs:
       'Aprenderás a presentarte en francés: tu nombre, tu edad, de dónde '

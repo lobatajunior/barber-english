@@ -25,6 +25,8 @@ import '../widgets/traducir_widget.dart';
 import '../widgets/dialogo_widget.dart';
 import '../widgets/escuchar_widget.dart';
 import '../widgets/dialogo_completo_widget.dart';
+import '../widgets/escucha_previa_view.dart';
+import '../providers/auth_provider.dart';
 
 const _kGreen = Color(0xFF00FF87);
 const _kAmber = Color(0xFFFFB300);
@@ -83,6 +85,10 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   bool _showIntro = true;
   bool _showCompletion = false;
   bool _completing = false;
+  // Pantalla de escucha de Mi estudio (Lesson.escuchaPrevia): al abrir,
+  // hasta tocar 'Empezar'; al terminar, tras guardar el progreso.
+  bool _escuchaInicialHecha = false;
+  bool _escuchaFinal = false;
 
   // XP tracking for completion screen
   int _nivelAlEmpezar = -1; // -1 = not yet captured
@@ -127,6 +133,15 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   /// Mi estudio: sin XP, sin racha y sin resumen; el progreso va a
   /// users/{uid}/progress/lab. Las estadísticas se guardan igual.
   bool get _esLab => widget.sectionId == kLabSectionId;
+
+  /// Escucha previa y final: solo en Mi estudio, para isLabUser, en las
+  /// lecciones con escuchaPrevia y con frases nuevas. No es un ejercicio.
+  bool get _conEscucha =>
+      _esLab &&
+      !widget.repaso &&
+      widget.lesson.escuchaPrevia &&
+      widget.lesson.frasesNuevas.isNotEmpty &&
+      isLabUser(ref.read(currentUserProvider));
   Map<String, dynamic> get _current => _exercises[_index];
 
   String get _poseActual {
@@ -266,7 +281,14 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
       } catch (e) {
         debugPrint('completeLabLesson falló: $e');
       }
-      if (mounted) Navigator.of(context).pop();
+      if (!mounted) return;
+      // Progreso ya guardado (igual que antes); la escucha final es solo
+      // audio antes de salir.
+      if (_conEscucha) {
+        setState(() => _escuchaFinal = true);
+        return;
+      }
+      Navigator.of(context).pop();
       return;
     }
 
@@ -556,8 +578,24 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
             _reaccion == _Reaccion.fallo,
       );
 
+  Widget _escucha({required bool alFinal}) => Scaffold(
+        backgroundColor: const Color(0xFF080808),
+        body: EscuchaPreviaView(
+          key: ValueKey(alFinal ? 'escucha-final' : 'escucha-inicial'),
+          titulo: alFinal ? 'Ahora escucha todo junto' : 'Escucha primero',
+          boton: alFinal ? 'Terminar' : 'Empezar',
+          frases: widget.lesson.frasesNuevas,
+          onContinuar: alFinal
+              ? () => Navigator.of(context).pop()
+              : () => setState(() => _escuchaInicialHecha = true),
+          onCerrar: () => Navigator.of(context).pop(),
+        ),
+      );
+
   @override
   Widget build(BuildContext context) {
+    if (_escuchaFinal) return _escucha(alFinal: true);
+
     if (_showCompletion) {
       return _CompletionView(
         lessonTitle: widget.lesson.title,
@@ -603,6 +641,10 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
 
     if (_showIntro && _hasIntro) {
       return Scaffold(body: _buildIntroScreen());
+    }
+
+    if (!_escuchaInicialHecha && _conEscucha) {
+      return _escucha(alFinal: false);
     }
 
     final progress = (_index + 1) / _exercises.length;

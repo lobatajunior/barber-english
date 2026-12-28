@@ -21,6 +21,7 @@ const labLessonSobreMim1 = Lesson(
   description: 'Preséntate en portugués: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A1,
+  escuchaPrevia: true,
   idioma: 'pt',
   descripcionEs:
       'Aprenderás a presentarte en portugués: tu nombre, tu edad, de dónde '

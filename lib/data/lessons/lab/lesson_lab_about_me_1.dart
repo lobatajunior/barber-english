@@ -22,6 +22,7 @@ const labLessonAboutMe1 = Lesson(
   description: 'Preséntate: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A2,
+  escuchaPrevia: true,
   descripcionEs:
       'Aprenderás a presentarte en inglés: tu nombre, tu edad, de dónde eres, '
       'dónde vives y en qué trabajas.',
