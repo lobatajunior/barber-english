@@ -56,3 +56,6 @@ android/key.properties
 # Backup of Firebase config
 android/app/google-services.json.bak
 
+
+# Voice comparator audios (published via hosting, not committed)
+web/voice-test/*.mp3
