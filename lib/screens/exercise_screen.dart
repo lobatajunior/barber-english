@@ -535,6 +535,8 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
           ejercicio: _current,
           onResuelto: _onResolved,
           onFallo: _onFallo,
+          // Mi estudio: cada ficha suena al tocarla (no en el repaso).
+          sonarFichas: _esLab && !widget.repaso,
         );
       case 'traducir':
         return TraducirWidget(

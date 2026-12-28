@@ -10,11 +10,26 @@ class OrdenarWidget extends ConsumerStatefulWidget {
   final VoidCallback onResuelto;
   final VoidCallback? onFallo;
 
+  /// Mi estudio: cada ficha suena al ponerla en la respuesta (tal cual está
+  /// escrita, con la voz del idioma de la lección). La ficha que completa
+  /// una frase correcta no suena sola: suena la frase completa, como hoy.
+  /// Por defecto false: Barber Zone, Street English y el repaso, sin cambios.
+  final bool sonarFichas;
+
+  /// Para tests: voz falsa. Por defecto SpeechService.speak / stopSpeaking.
+  @visibleForTesting
+  final Future<void> Function(String texto)? hablar;
+  @visibleForTesting
+  final Future<void> Function()? callar;
+
   const OrdenarWidget({
     super.key,
     required this.ejercicio,
     required this.onResuelto,
     this.onFallo,
+    this.sonarFichas = false,
+    this.hablar,
+    this.callar,
   });
 
   @override
@@ -26,6 +41,11 @@ class _OrdenarWidgetState extends ConsumerState<OrdenarWidget> {
   final List<String> _placed = [];
   bool _resolved = false;
   bool _wrongFlash = false;
+  // Lo último que sonó fue una ficha (no la frase completa): al salir del
+  // ejercicio se corta. La frase completa sigue sonando como hoy.
+  bool _sonandoFicha = false;
+  late final Future<void> Function(String) _hablar;
+  late final Future<void> Function() _callar;
 
   String get _correcta => widget.ejercicio['respuesta_correcta'].toString();
   String? get _traduccion => widget.ejercicio['traduccion_pregunta']?.toString();
@@ -34,6 +54,36 @@ class _OrdenarWidgetState extends ConsumerState<OrdenarWidget> {
   void initState() {
     super.initState();
     _bank = List<String>.from(widget.ejercicio['palabras'])..shuffle();
+    if (widget.hablar != null) {
+      _hablar = widget.hablar!;
+      _callar = widget.callar ?? () async {};
+    } else {
+      final speech = ref.read(speechServiceProvider);
+      _hablar = speech.speak;
+      _callar = speech.stopSpeaking;
+    }
+  }
+
+  @override
+  void dispose() {
+    if (_sonandoFicha) _sinError(_callar);
+    super.dispose();
+  }
+
+  /// La voz nunca rompe el ejercicio ni muestra errores.
+  void _sinError(Future<void> Function() accion) {
+    try {
+      accion().catchError((_) {});
+    } catch (_) {}
+  }
+
+  /// Suena una ficha cortando la anterior (no se solapan ni se acumulan).
+  void _sonarFicha(String ficha) {
+    _sonandoFicha = true;
+    _sinError(() async {
+      await _callar();
+      await _hablar(ficha);
+    });
   }
 
   void _placeWord(String word) {
@@ -43,7 +93,16 @@ class _OrdenarWidgetState extends ConsumerState<OrdenarWidget> {
       _bank.removeAt(idx);
       _placed.add(word);
     });
-    if (_bank.isEmpty) _checkAnswer();
+    if (_bank.isEmpty) {
+      // Frase correcta: suena la frase completa (en _checkAnswer, como hoy).
+      // Incorrecta: suena solo la ficha.
+      if (widget.sonarFichas && _placed.join(' ') != _correcta) {
+        _sonarFicha(word);
+      }
+      _checkAnswer();
+    } else if (widget.sonarFichas) {
+      _sonarFicha(word);
+    }
   }
 
   void _returnWord(int idx) {
@@ -58,7 +117,8 @@ class _OrdenarWidgetState extends ConsumerState<OrdenarWidget> {
   void _checkAnswer() {
     if (_placed.join(' ') == _correcta) {
       setState(() => _resolved = true);
-      ref.read(speechServiceProvider).speak(_correcta);
+      _sonandoFicha = false;
+      _sinError(() => _hablar(_correcta));
       widget.onResuelto();
     } else {
       setState(() => _wrongFlash = true);
