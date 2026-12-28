@@ -1,4 +1,6 @@
-// Voice comparator generator (private, not part of the app).
+// Voice comparator generator (private, not part of the app). Kept to compare
+// voices for other languages; the page it creates (web/voice-test/) was
+// removed from the site, so delete that folder again after listening.
 // Generates mp3s in web/voice-test/ with Google Cloud Text-to-Speech
 // (Chirp 3 HD, en-US) and writes web/voice-test/index.html.
 //

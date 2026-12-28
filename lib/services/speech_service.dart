@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart' show kIsWeb, debugPrint;
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 import 'package:record/record.dart';
@@ -10,6 +11,8 @@ import 'tts_web.dart' if (dart.library.io) 'tts_stub.dart';
 import 'mic_web.dart' if (dart.library.io) 'mic_stub.dart';
 import 'mic_config.dart';
 import 'language_config.dart';
+import 'audios_grabados.dart';
+import '../models/lesson.dart';
 import 'api_keys.dart';
 import 'pronunciation_text.dart'
     show scorePronunciation, WordDiff, fraseCubierta;
@@ -75,10 +78,62 @@ class SpeechService {
   Stream<void> get onPlayComplete =>
       kIsWeb ? _webCompleteController.stream : _player.onPlayerComplete;
 
+  /// Audios grabados de 'Mi estudio' en inglés (audios_grabados.dart).
+  final AudiosGrabados audios = AudiosGrabados();
+  static Future<String>? _manifiesto;
+
+  /// Al abrir una lección (ExerciseScreen). Solo con [lab] y en inglés se
+  /// usan los mp3 grabados; precarga los de la lección sin bloquear.
+  void abrirLeccion(Lesson lesson, {required bool lab}) {
+    audios.abrirLeccion(lab: lab, idioma: lesson.idioma);
+    if (!audios.activo) return;
+    final cargar = _manifiesto ??= rootBundle.loadString(kManifestAsset);
+    cargar.then((json) {
+      if (!audios.cargado) audios.cargar(json);
+      if (kIsWeb && audios.activo) {
+        preloadAssetsOnWeb(audios.assetsDeLeccion(lesson));
+      }
+    }).catchError((Object _) {
+      _manifiesto = null; // sin manifiesto: la voz de siempre
+    });
+  }
+
+  /// Al cerrar la lección: todo vuelve a la voz de siempre.
+  void cerrarLeccion() => audios.cerrarLeccion();
+
+  /// Ejercicio en pantalla (null fuera): elige la voz de los diálogos.
+  set ejercicioActual(Map<String, dynamic>? e) => audios.ejercicioActual = e;
+
   Future<void> speak(String text) async {
-    // Solo el sonido: palabras sueltas que la voz lee mal ('I' → 'eye' en
-    // inglés). Lo que se ve y se compara no cambia.
-    text = textoParaVoz(text, idioma);
+    if (audios.assetPara(text, idioma) != null) {
+      // Mi estudio en inglés: el mp3 grabado; si falla, la voz de siempre.
+      // Sin await antes de reproducir (Safari en iPhone).
+      audios.decir(text, idioma,
+          mp3: kIsWeb ? playAssetOnWeb : _reproducirAssetNativo,
+          tts: (t) => _hablarTts(t).catchError((Object _) {}));
+      return;
+    }
+    // Sin audio grabado: exactamente como siempre.
+    audios.parar();
+    if (audios.activo && kIsWeb) stopAssetOnWeb();
+    await _hablarTts(textoParaVoz(text, idioma));
+  }
+
+  void _reproducirAssetNativo(String asset, void Function() alFallar) {
+    () async {
+      try {
+        await _player.stop();
+        await _player.play(AssetSource(asset.replaceFirst('assets/', '')));
+      } catch (_) {
+        alFallar();
+      }
+    }();
+  }
+
+  /// La voz de siempre. [text] ya pasó por textoParaVoz (solo el sonido:
+  /// palabras sueltas que la voz lee mal, 'I' → 'eye' en inglés; lo que se
+  /// ve y se compara no cambia).
+  Future<void> _hablarTts(String text) async {
     if (kIsWeb) {
       final l = _lang;
       speakOnWeb(text,
@@ -98,7 +153,9 @@ class SpeechService {
   }
 
   Future<void> stopSpeaking() async {
+    audios.parar();
     if (kIsWeb) {
+      stopAssetOnWeb();
       stopSpeakingOnWeb();
     } else {
       await _player.stop();

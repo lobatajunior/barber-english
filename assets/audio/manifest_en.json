@@ -1,0 +1,1798 @@
+{
+  "idioma": "en",
+  "speakingRate": 0.9,
+  "voces": {
+    "leda": "en-US-Chirp3-HD-Leda",
+    "puck": "en-US-Chirp3-HD-Puck"
+  },
+  "audios": [
+    {
+      "id": "f60c49734d8cb02c",
+      "texto": "My name is Junior.",
+      "voz": "leda",
+      "textoVoz": "My name is Junior."
+    },
+    {
+      "id": "8e90e2629c73e4a2",
+      "texto": "I'm thirty-six years old.",
+      "voz": "leda",
+      "textoVoz": "I'm thirty-six years old."
+    },
+    {
+      "id": "9349d37b37d103bd",
+      "texto": "I'm Venezuelan.",
+      "voz": "leda",
+      "textoVoz": "I'm Venezuelan."
+    },
+    {
+      "id": "31c1832c9b093fe3",
+      "texto": "I live in Barcelona.",
+      "voz": "leda",
+      "textoVoz": "I live in Barcelona."
+    },
+    {
+      "id": "a22d5a00806f3d13",
+      "texto": "I work as a barber.",
+      "voz": "leda",
+      "textoVoz": "I work as a barber."
+    },
+    {
+      "id": "09abd56ddff3dbfe",
+      "texto": "Nice to meet you",
+      "voz": "leda",
+      "textoVoz": "Nice to meet you"
+    },
+    {
+      "id": "bde3d382c0f12e67",
+      "texto": "Welcome",
+      "voz": "leda",
+      "textoVoz": "Welcome"
+    },
+    {
+      "id": "0dd8d65c5969a2cd",
+      "texto": "Of course",
+      "voz": "leda",
+      "textoVoz": "Of course"
+    },
+    {
+      "id": "2acf93e210118bbb",
+      "texto": "Please wait",
+      "voz": "leda",
+      "textoVoz": "Please wait"
+    },
+    {
+      "id": "c4204516d1d2d596",
+      "texto": "My name is",
+      "voz": "leda",
+      "textoVoz": "My name is"
+    },
+    {
+      "id": "eab6b5868ba3a9e2",
+      "texto": "What's your name?",
+      "voz": "leda",
+      "textoVoz": "What's your name?"
+    },
+    {
+      "id": "ef63f763e4e0d71a",
+      "texto": "Nice to meet you.",
+      "voz": "leda",
+      "textoVoz": "Nice to meet you."
+    },
+    {
+      "id": "6ce17eb4ca9156bf",
+      "texto": "Junior",
+      "voz": "leda",
+      "textoVoz": "Junior"
+    },
+    {
+      "id": "c38157a15897913d",
+      "texto": "is",
+      "voz": "leda",
+      "textoVoz": "is"
+    },
+    {
+      "id": "5c639d5f52ce3442",
+      "texto": "name",
+      "voz": "leda",
+      "textoVoz": "name"
+    },
+    {
+      "id": "2e7e54348530be74",
+      "texto": "My",
+      "voz": "leda",
+      "textoVoz": "My"
+    },
+    {
+      "id": "3d2b865c1c2e5cf4",
+      "texto": "My name is Junior",
+      "voz": "leda",
+      "textoVoz": "My name is Junior"
+    },
+    {
+      "id": "917bebeb4681dfee",
+      "texto": "old",
+      "voz": "leda",
+      "textoVoz": "old"
+    },
+    {
+      "id": "87a81bcd70869866",
+      "texto": "years",
+      "voz": "leda",
+      "textoVoz": "years"
+    },
+    {
+      "id": "6f134097ff187197",
+      "texto": "thirty-six",
+      "voz": "leda",
+      "textoVoz": "thirty-six"
+    },
+    {
+      "id": "c914edaa20747c03",
+      "texto": "I'm",
+      "voz": "leda",
+      "textoVoz": "I'm"
+    },
+    {
+      "id": "3c6ef0837c4ca95d",
+      "texto": "I'm thirty-six years old",
+      "voz": "leda",
+      "textoVoz": "I'm thirty-six years old"
+    },
+    {
+      "id": "fc02ece3df1ac523",
+      "texto": "Venezuelan",
+      "voz": "leda",
+      "textoVoz": "Venezuelan"
+    },
+    {
+      "id": "5fcf7b813d91ea43",
+      "texto": "I'm Venezuelan",
+      "voz": "leda",
+      "textoVoz": "I'm Venezuelan"
+    },
+    {
+      "id": "4effd8c9e7dc1c77",
+      "texto": "Barcelona",
+      "voz": "leda",
+      "textoVoz": "Barcelona"
+    },
+    {
+      "id": "ddc330c801cfa87b",
+      "texto": "in",
+      "voz": "leda",
+      "textoVoz": "in"
+    },
+    {
+      "id": "870ce35f3a9f3672",
+      "texto": "live",
+      "voz": "leda",
+      "textoVoz": "live"
+    },
+    {
+      "id": "b2ea3142323b78d6",
+      "texto": "I",
+      "voz": "leda",
+      "textoVoz": "eye"
+    },
+    {
+      "id": "86691fe4d044511e",
+      "texto": "I live in Barcelona",
+      "voz": "leda",
+      "textoVoz": "I live in Barcelona"
+    },
+    {
+      "id": "7809e6c4926826d7",
+      "texto": "barber",
+      "voz": "leda",
+      "textoVoz": "barber"
+    },
+    {
+      "id": "c1845e5405f41bd7",
+      "texto": "a",
+      "voz": "leda",
+      "textoVoz": "a"
+    },
+    {
+      "id": "e72dcb3cc3817c96",
+      "texto": "as",
+      "voz": "leda",
+      "textoVoz": "as"
+    },
+    {
+      "id": "1a43cf8f4c353119",
+      "texto": "work",
+      "voz": "leda",
+      "textoVoz": "work"
+    },
+    {
+      "id": "b598762f8b881e18",
+      "texto": "I work as a barber",
+      "voz": "leda",
+      "textoVoz": "I work as a barber"
+    },
+    {
+      "id": "9b2c88cb76f6a55d",
+      "texto": "My name is Junior, I'm thirty-six years old, I'm Venezuelan and I live in Barcelona.",
+      "voz": "leda",
+      "textoVoz": "My name is Junior, I'm thirty-six years old, I'm Venezuelan and I live in Barcelona."
+    },
+    {
+      "id": "60f9f592c05a0dda",
+      "texto": "I'm Venezuelan and I live in Barcelona. I work as a barber.",
+      "voz": "leda",
+      "textoVoz": "I'm Venezuelan and I live in Barcelona. I work as a barber."
+    },
+    {
+      "id": "b05689524ffa38cb",
+      "texto": "I love dancing salsa and bachata.",
+      "voz": "leda",
+      "textoVoz": "I love dancing salsa and bachata."
+    },
+    {
+      "id": "1c301c3ef117caf4",
+      "texto": "I enjoy meeting new people.",
+      "voz": "leda",
+      "textoVoz": "I enjoy meeting new people."
+    },
+    {
+      "id": "00d3f56aaadb004c",
+      "texto": "Every day I train my body and mind.",
+      "voz": "leda",
+      "textoVoz": "Every day I train my body and mind."
+    },
+    {
+      "id": "09af90e8207d80c0",
+      "texto": "I talk to God.",
+      "voz": "leda",
+      "textoVoz": "I talk to God."
+    },
+    {
+      "id": "9b92b2f902d69da2",
+      "texto": "I try to improve myself by helping others.",
+      "voz": "leda",
+      "textoVoz": "I try to improve myself by helping others."
+    },
+    {
+      "id": "8d007430f77a5091",
+      "texto": "I love eating good food and sharing smiles.",
+      "voz": "leda",
+      "textoVoz": "I love eating good food and sharing smiles."
+    },
+    {
+      "id": "91ec8c64e04b93dd",
+      "texto": "bachata",
+      "voz": "leda",
+      "textoVoz": "bachata"
+    },
+    {
+      "id": "69564e7dba0620c9",
+      "texto": "and",
+      "voz": "leda",
+      "textoVoz": "and"
+    },
+    {
+      "id": "24cf18300b4917ef",
+      "texto": "salsa",
+      "voz": "leda",
+      "textoVoz": "salsa"
+    },
+    {
+      "id": "92e635bf4826b52d",
+      "texto": "dancing",
+      "voz": "leda",
+      "textoVoz": "dancing"
+    },
+    {
+      "id": "f31708f4a348d45f",
+      "texto": "love",
+      "voz": "leda",
+      "textoVoz": "love"
+    },
+    {
+      "id": "21a4a4e282d3f8b5",
+      "texto": "I love dancing salsa and bachata",
+      "voz": "leda",
+      "textoVoz": "I love dancing salsa and bachata"
+    },
+    {
+      "id": "a6a4fb6e29f05bb0",
+      "texto": "people",
+      "voz": "leda",
+      "textoVoz": "people"
+    },
+    {
+      "id": "629de75769d6af0f",
+      "texto": "new",
+      "voz": "leda",
+      "textoVoz": "new"
+    },
+    {
+      "id": "efff888ad49bd12e",
+      "texto": "meeting",
+      "voz": "leda",
+      "textoVoz": "meeting"
+    },
+    {
+      "id": "57480ab27a7cd831",
+      "texto": "enjoy",
+      "voz": "leda",
+      "textoVoz": "enjoy"
+    },
+    {
+      "id": "20e3a8ab4cc184f5",
+      "texto": "I enjoy meeting new people",
+      "voz": "leda",
+      "textoVoz": "I enjoy meeting new people"
+    },
+    {
+      "id": "ecdbb123e4a66793",
+      "texto": "mind",
+      "voz": "leda",
+      "textoVoz": "mind"
+    },
+    {
+      "id": "9a57aa1ba78e20f9",
+      "texto": "body",
+      "voz": "leda",
+      "textoVoz": "body"
+    },
+    {
+      "id": "8da7c7446f81386e",
+      "texto": "my",
+      "voz": "leda",
+      "textoVoz": "my"
+    },
+    {
+      "id": "c0ee01b069ed97e6",
+      "texto": "train",
+      "voz": "leda",
+      "textoVoz": "train"
+    },
+    {
+      "id": "af8df5b5336932b3",
+      "texto": "day",
+      "voz": "leda",
+      "textoVoz": "day"
+    },
+    {
+      "id": "925efff58c0cbb30",
+      "texto": "Every",
+      "voz": "leda",
+      "textoVoz": "Every"
+    },
+    {
+      "id": "5f1b680c7b1e4c22",
+      "texto": "Every day I train my body and mind",
+      "voz": "leda",
+      "textoVoz": "Every day I train my body and mind"
+    },
+    {
+      "id": "a05a6491b53e53c1",
+      "texto": "God",
+      "voz": "leda",
+      "textoVoz": "God"
+    },
+    {
+      "id": "2ff845a020c0a49a",
+      "texto": "to",
+      "voz": "leda",
+      "textoVoz": "to"
+    },
+    {
+      "id": "5c507679d419c602",
+      "texto": "talk",
+      "voz": "leda",
+      "textoVoz": "talk"
+    },
+    {
+      "id": "60453d7973d47d5f",
+      "texto": "I talk to God",
+      "voz": "leda",
+      "textoVoz": "I talk to God"
+    },
+    {
+      "id": "aea203f69ad80e34",
+      "texto": "others",
+      "voz": "leda",
+      "textoVoz": "others"
+    },
+    {
+      "id": "ab35b1e015dc5669",
+      "texto": "helping",
+      "voz": "leda",
+      "textoVoz": "helping"
+    },
+    {
+      "id": "bf6f06a67ccc5d55",
+      "texto": "by",
+      "voz": "leda",
+      "textoVoz": "by"
+    },
+    {
+      "id": "f7636686052e626c",
+      "texto": "myself",
+      "voz": "leda",
+      "textoVoz": "myself"
+    },
+    {
+      "id": "60d298660f558430",
+      "texto": "improve",
+      "voz": "leda",
+      "textoVoz": "improve"
+    },
+    {
+      "id": "d1eb6d3ad55a09ae",
+      "texto": "try",
+      "voz": "leda",
+      "textoVoz": "try"
+    },
+    {
+      "id": "4eec23c8d19ac048",
+      "texto": "I try to improve myself by helping others",
+      "voz": "leda",
+      "textoVoz": "I try to improve myself by helping others"
+    },
+    {
+      "id": "59c4ddee5717e8d5",
+      "texto": "smiles",
+      "voz": "leda",
+      "textoVoz": "smiles"
+    },
+    {
+      "id": "f34a401ba917c0d5",
+      "texto": "sharing",
+      "voz": "leda",
+      "textoVoz": "sharing"
+    },
+    {
+      "id": "15be7b6798742616",
+      "texto": "food",
+      "voz": "leda",
+      "textoVoz": "food"
+    },
+    {
+      "id": "b1e3cc7aaa40c4b6",
+      "texto": "good",
+      "voz": "leda",
+      "textoVoz": "good"
+    },
+    {
+      "id": "666e6473c2c24324",
+      "texto": "eating",
+      "voz": "leda",
+      "textoVoz": "eating"
+    },
+    {
+      "id": "c325e102674c5b2a",
+      "texto": "I love eating good food and sharing smiles",
+      "voz": "leda",
+      "textoVoz": "I love eating good food and sharing smiles"
+    },
+    {
+      "id": "5ed2cf085cdd96ae",
+      "texto": "I love dancing salsa and bachata, and I enjoy meeting new people.",
+      "voz": "leda",
+      "textoVoz": "I love dancing salsa and bachata, and I enjoy meeting new people."
+    },
+    {
+      "id": "ae219b51e230ae57",
+      "texto": "Every day I train my body and mind, I talk to God, and I try to improve myself by helping others.",
+      "voz": "leda",
+      "textoVoz": "Every day I train my body and mind, I talk to God, and I try to improve myself by helping others."
+    },
+    {
+      "id": "3e3342a313e6628a",
+      "texto": "I start my day at eight fifteen.",
+      "voz": "leda",
+      "textoVoz": "I start my day at eight fifteen."
+    },
+    {
+      "id": "3410cf80a0bebedd",
+      "texto": "I start my day with gratitude.",
+      "voz": "leda",
+      "textoVoz": "I start my day with gratitude."
+    },
+    {
+      "id": "ccab423e663d0562",
+      "texto": "I walk to the bus stop.",
+      "voz": "leda",
+      "textoVoz": "I walk to the bus stop."
+    },
+    {
+      "id": "091a6b6583cc0018",
+      "texto": "I enjoy the morning breeze.",
+      "voz": "leda",
+      "textoVoz": "I enjoy the morning breeze."
+    },
+    {
+      "id": "c6712f68dc165a60",
+      "texto": "I talk with my clients in English and Spanish.",
+      "voz": "leda",
+      "textoVoz": "I talk with my clients in English and Spanish."
+    },
+    {
+      "id": "9af123ab826b5d6a",
+      "texto": "On my break I meditate and pray.",
+      "voz": "leda",
+      "textoVoz": "On my break I meditate and pray."
+    },
+    {
+      "id": "ebee04b08975d456",
+      "texto": "fifteen",
+      "voz": "leda",
+      "textoVoz": "fifteen"
+    },
+    {
+      "id": "46a74d34fad582db",
+      "texto": "eight",
+      "voz": "leda",
+      "textoVoz": "eight"
+    },
+    {
+      "id": "bea4c8e074a5fd14",
+      "texto": "at",
+      "voz": "leda",
+      "textoVoz": "at"
+    },
+    {
+      "id": "28460257f6497023",
+      "texto": "start",
+      "voz": "leda",
+      "textoVoz": "start"
+    },
+    {
+      "id": "e4f28ab2f41db8d8",
+      "texto": "I start my day at eight fifteen",
+      "voz": "leda",
+      "textoVoz": "I start my day at eight fifteen"
+    },
+    {
+      "id": "3403334e3640ffff",
+      "texto": "gratitude",
+      "voz": "leda",
+      "textoVoz": "gratitude"
+    },
+    {
+      "id": "dcaa1c7a6df1274e",
+      "texto": "with",
+      "voz": "leda",
+      "textoVoz": "with"
+    },
+    {
+      "id": "7c7884f505cf3500",
+      "texto": "I start my day with gratitude",
+      "voz": "leda",
+      "textoVoz": "I start my day with gratitude"
+    },
+    {
+      "id": "f448b95975184493",
+      "texto": "stop",
+      "voz": "leda",
+      "textoVoz": "stop"
+    },
+    {
+      "id": "12a7e5cc71da8f78",
+      "texto": "bus",
+      "voz": "leda",
+      "textoVoz": "bus"
+    },
+    {
+      "id": "da515cf950a01453",
+      "texto": "the",
+      "voz": "leda",
+      "textoVoz": "the"
+    },
+    {
+      "id": "f2ce530e37876238",
+      "texto": "walk",
+      "voz": "leda",
+      "textoVoz": "walk"
+    },
+    {
+      "id": "67ba518382ec4462",
+      "texto": "I walk to the bus stop",
+      "voz": "leda",
+      "textoVoz": "I walk to the bus stop"
+    },
+    {
+      "id": "8e43139f297ece5c",
+      "texto": "breeze",
+      "voz": "leda",
+      "textoVoz": "breeze"
+    },
+    {
+      "id": "e92de03a9a8e2509",
+      "texto": "morning",
+      "voz": "leda",
+      "textoVoz": "morning"
+    },
+    {
+      "id": "02d39517034713b1",
+      "texto": "I enjoy the morning breeze",
+      "voz": "leda",
+      "textoVoz": "I enjoy the morning breeze"
+    },
+    {
+      "id": "e4c6b3be69dc4556",
+      "texto": "Spanish",
+      "voz": "leda",
+      "textoVoz": "Spanish"
+    },
+    {
+      "id": "3e225107e6c1a522",
+      "texto": "English",
+      "voz": "leda",
+      "textoVoz": "English"
+    },
+    {
+      "id": "6f3a8de868257162",
+      "texto": "clients",
+      "voz": "leda",
+      "textoVoz": "clients"
+    },
+    {
+      "id": "388a5c9e0d0a3271",
+      "texto": "I talk with my clients in English and Spanish",
+      "voz": "leda",
+      "textoVoz": "I talk with my clients in English and Spanish"
+    },
+    {
+      "id": "365392b0b958cd7b",
+      "texto": "pray",
+      "voz": "leda",
+      "textoVoz": "pray"
+    },
+    {
+      "id": "7840aca776e8d2cd",
+      "texto": "meditate",
+      "voz": "leda",
+      "textoVoz": "meditate"
+    },
+    {
+      "id": "3fed3cb83bf1f551",
+      "texto": "break",
+      "voz": "leda",
+      "textoVoz": "break"
+    },
+    {
+      "id": "6e21db516ddfd590",
+      "texto": "On",
+      "voz": "leda",
+      "textoVoz": "On"
+    },
+    {
+      "id": "5fd8c03f961737d7",
+      "texto": "On my break I meditate and pray",
+      "voz": "leda",
+      "textoVoz": "On my break I meditate and pray"
+    },
+    {
+      "id": "c2ab86cce58ac1cf",
+      "texto": "I start my day at eight fifteen. I start my day with gratitude.",
+      "voz": "leda",
+      "textoVoz": "I start my day at eight fifteen. I start my day with gratitude."
+    },
+    {
+      "id": "d4a8ef1b8bcb11b4",
+      "texto": "I walk to the bus stop. I enjoy the morning breeze.",
+      "voz": "leda",
+      "textoVoz": "I walk to the bus stop. I enjoy the morning breeze."
+    },
+    {
+      "id": "ae5e7e5d06190ea1",
+      "texto": "I talk with my clients in English and Spanish. On my break I meditate and pray.",
+      "voz": "leda",
+      "textoVoz": "I talk with my clients in English and Spanish. On my break I meditate and pray."
+    },
+    {
+      "id": "6e049e12d542c16e",
+      "texto": "I listen to good music.",
+      "voz": "leda",
+      "textoVoz": "I listen to good music."
+    },
+    {
+      "id": "7b143c13beb6ae86",
+      "texto": "I go to salsa class.",
+      "voz": "leda",
+      "textoVoz": "I go to salsa class."
+    },
+    {
+      "id": "328eac97b9854bcd",
+      "texto": "I do an intense chest and shoulder workout.",
+      "voz": "leda",
+      "textoVoz": "I do an intense chest and shoulder workout."
+    },
+    {
+      "id": "6cb62b38f4b3a381",
+      "texto": "I get home and drink a fresh juice.",
+      "voz": "leda",
+      "textoVoz": "I get home and drink a fresh juice."
+    },
+    {
+      "id": "319f3800b8f38915",
+      "texto": "I eat a tasty arepa.",
+      "voz": "leda",
+      "textoVoz": "I eat a tasty arepa."
+    },
+    {
+      "id": "fb8f0bff21a38127",
+      "texto": "Then I rest.",
+      "voz": "leda",
+      "textoVoz": "Then I rest."
+    },
+    {
+      "id": "6a0448d07dff4bfa",
+      "texto": "music",
+      "voz": "leda",
+      "textoVoz": "music"
+    },
+    {
+      "id": "4d5df28f6869a473",
+      "texto": "listen",
+      "voz": "leda",
+      "textoVoz": "listen"
+    },
+    {
+      "id": "917ec174702cab74",
+      "texto": "I listen to good music",
+      "voz": "leda",
+      "textoVoz": "I listen to good music"
+    },
+    {
+      "id": "13859650bd7a2940",
+      "texto": "class",
+      "voz": "leda",
+      "textoVoz": "class"
+    },
+    {
+      "id": "364d95aed86440b5",
+      "texto": "go",
+      "voz": "leda",
+      "textoVoz": "go"
+    },
+    {
+      "id": "a28fd3a929c28c62",
+      "texto": "I go to salsa class",
+      "voz": "leda",
+      "textoVoz": "I go to salsa class"
+    },
+    {
+      "id": "fe98fce0cb10c3bd",
+      "texto": "workout",
+      "voz": "leda",
+      "textoVoz": "workout"
+    },
+    {
+      "id": "4a59e18db92791be",
+      "texto": "shoulder",
+      "voz": "leda",
+      "textoVoz": "shoulder"
+    },
+    {
+      "id": "0a474c956a90f7fd",
+      "texto": "chest",
+      "voz": "leda",
+      "textoVoz": "chest"
+    },
+    {
+      "id": "d5bc4c9b859e85e7",
+      "texto": "intense",
+      "voz": "leda",
+      "textoVoz": "intense"
+    },
+    {
+      "id": "4b3b5fc046d89f0b",
+      "texto": "an",
+      "voz": "leda",
+      "textoVoz": "an"
+    },
+    {
+      "id": "b92678936e0468ef",
+      "texto": "do",
+      "voz": "leda",
+      "textoVoz": "do"
+    },
+    {
+      "id": "0f65654a665d6c73",
+      "texto": "I do an intense chest and shoulder workout",
+      "voz": "leda",
+      "textoVoz": "I do an intense chest and shoulder workout"
+    },
+    {
+      "id": "b42ea60f7e58b7f2",
+      "texto": "juice",
+      "voz": "leda",
+      "textoVoz": "juice"
+    },
+    {
+      "id": "f94ca9644e678179",
+      "texto": "fresh",
+      "voz": "leda",
+      "textoVoz": "fresh"
+    },
+    {
+      "id": "a3c0758eeea8c5de",
+      "texto": "drink",
+      "voz": "leda",
+      "textoVoz": "drink"
+    },
+    {
+      "id": "85576eb85f7218a2",
+      "texto": "home",
+      "voz": "leda",
+      "textoVoz": "home"
+    },
+    {
+      "id": "0afbc0b941d36d65",
+      "texto": "get",
+      "voz": "leda",
+      "textoVoz": "get"
+    },
+    {
+      "id": "998a2396664f1d05",
+      "texto": "I get home and drink a fresh juice",
+      "voz": "leda",
+      "textoVoz": "I get home and drink a fresh juice"
+    },
+    {
+      "id": "2064ccbe3b4b8a30",
+      "texto": "arepa",
+      "voz": "leda",
+      "textoVoz": "arepa"
+    },
+    {
+      "id": "d401c4f06eb50fbf",
+      "texto": "tasty",
+      "voz": "leda",
+      "textoVoz": "tasty"
+    },
+    {
+      "id": "76aaac74430fd2a1",
+      "texto": "eat",
+      "voz": "leda",
+      "textoVoz": "eat"
+    },
+    {
+      "id": "6867f8b4421bb35a",
+      "texto": "I eat a tasty arepa",
+      "voz": "leda",
+      "textoVoz": "I eat a tasty arepa"
+    },
+    {
+      "id": "f9257511a129b691",
+      "texto": "rest",
+      "voz": "leda",
+      "textoVoz": "rest"
+    },
+    {
+      "id": "87d606f37ebbc3b1",
+      "texto": "Then",
+      "voz": "leda",
+      "textoVoz": "Then"
+    },
+    {
+      "id": "ef1bd4c5a8a1251b",
+      "texto": "Then I rest",
+      "voz": "leda",
+      "textoVoz": "Then I rest"
+    },
+    {
+      "id": "2caa60c593b5e022",
+      "texto": "I listen to good music. I go to salsa class.",
+      "voz": "leda",
+      "textoVoz": "I listen to good music. I go to salsa class."
+    },
+    {
+      "id": "20f1d0b8db53119f",
+      "texto": "I do an intense chest and shoulder workout. I get home and drink a fresh juice.",
+      "voz": "leda",
+      "textoVoz": "I do an intense chest and shoulder workout. I get home and drink a fresh juice."
+    },
+    {
+      "id": "6e00f22f631d5f13",
+      "texto": "I eat a tasty arepa. Then I rest.",
+      "voz": "leda",
+      "textoVoz": "I eat a tasty arepa. Then I rest."
+    },
+    {
+      "id": "4fd4c0b82801cc51",
+      "texto": "My name is Ana. I'm more into salsa.",
+      "voz": "leda",
+      "textoVoz": "My name is Ana. I'm more into salsa."
+    },
+    {
+      "id": "5b3db0cd33e685be",
+      "texto": "I'm more into salsa. I also enjoy bachata.",
+      "voz": "leda",
+      "textoVoz": "I'm more into salsa. I also enjoy bachata."
+    },
+    {
+      "id": "9ce9a6b0d3170b36",
+      "texto": "I also enjoy bachata. What about you?",
+      "voz": "leda",
+      "textoVoz": "I also enjoy bachata. What about you?"
+    },
+    {
+      "id": "6fdee74a431fe5ca",
+      "texto": "Nice to meet you! Do you prefer salsa or bachata?",
+      "voz": "leda",
+      "textoVoz": "Nice to meet you! Do you prefer salsa or bachata?"
+    },
+    {
+      "id": "7e598b4a5eb50fe7",
+      "texto": "I haven't been here before.",
+      "voz": "leda",
+      "textoVoz": "I haven't been here before."
+    },
+    {
+      "id": "dc3a42c3b84b004d",
+      "texto": "I'm more into salsa",
+      "voz": "leda",
+      "textoVoz": "I'm more into salsa"
+    },
+    {
+      "id": "3dd4c02700b742eb",
+      "texto": "I also enjoy bachata",
+      "voz": "leda",
+      "textoVoz": "I also enjoy bachata"
+    },
+    {
+      "id": "72056557aee4bdcf",
+      "texto": "What about you?",
+      "voz": "leda",
+      "textoVoz": "What about you?"
+    },
+    {
+      "id": "95b0131f68e16b3e",
+      "texto": "Do you prefer salsa or bachata?",
+      "voz": "leda",
+      "textoVoz": "Do you prefer salsa or bachata?"
+    },
+    {
+      "id": "741e4f7b6a3b3a11",
+      "texto": "Welcome! What's your name?",
+      "voz": "leda",
+      "textoVoz": "Welcome! What's your name?"
+    },
+    {
+      "id": "51077084d12730b1",
+      "texto": "I'm more into salsa.",
+      "voz": "leda",
+      "textoVoz": "I'm more into salsa."
+    },
+    {
+      "id": "dea9f9a1b91e1d23",
+      "texto": "Of course.",
+      "voz": "leda",
+      "textoVoz": "Of course."
+    },
+    {
+      "id": "4823e75e5ef978ac",
+      "texto": "you",
+      "voz": "leda",
+      "textoVoz": "you"
+    },
+    {
+      "id": "9ea8ae82851bb2c4",
+      "texto": "about",
+      "voz": "leda",
+      "textoVoz": "about"
+    },
+    {
+      "id": "ac4c87a9f593bb7d",
+      "texto": "What",
+      "voz": "leda",
+      "textoVoz": "What"
+    },
+    {
+      "id": "4faccc36dd2d4b3e",
+      "texto": "What about you",
+      "voz": "leda",
+      "textoVoz": "What about you"
+    },
+    {
+      "id": "f2adb3a7bff4efe5",
+      "texto": "also",
+      "voz": "leda",
+      "textoVoz": "also"
+    },
+    {
+      "id": "2d83b6eafeaaa61e",
+      "texto": "I haven't been here before",
+      "voz": "leda",
+      "textoVoz": "I haven't been here before"
+    },
+    {
+      "id": "2c43d1590277ccb4",
+      "texto": "before",
+      "voz": "leda",
+      "textoVoz": "before"
+    },
+    {
+      "id": "7ad74bf6ac3f6d49",
+      "texto": "here",
+      "voz": "leda",
+      "textoVoz": "here"
+    },
+    {
+      "id": "dd52fc1f9e244422",
+      "texto": "been",
+      "voz": "leda",
+      "textoVoz": "been"
+    },
+    {
+      "id": "00237e28b4f9917f",
+      "texto": "haven't",
+      "voz": "leda",
+      "textoVoz": "haven't"
+    },
+    {
+      "id": "29aa79d3798c01cf",
+      "texto": "I also enjoy bachata.",
+      "voz": "leda",
+      "textoVoz": "I also enjoy bachata."
+    },
+    {
+      "id": "aa632a3c24580dd1",
+      "texto": "Good morning! I'm running late.",
+      "voz": "leda",
+      "textoVoz": "Good morning! I'm running late."
+    },
+    {
+      "id": "3cd2c84772f6bb39",
+      "texto": "Please wait. I'm running ten minutes late.",
+      "voz": "leda",
+      "textoVoz": "Please wait. I'm running ten minutes late."
+    },
+    {
+      "id": "7230ad2b0e1e02fc",
+      "texto": "No worries. Thank you!",
+      "voz": "leda",
+      "textoVoz": "No worries. Thank you!"
+    },
+    {
+      "id": "9520fd786a3a3280",
+      "texto": "No worries. I'll be there soon.",
+      "voz": "leda",
+      "textoVoz": "No worries. I'll be there soon."
+    },
+    {
+      "id": "62ce5ad88615acc5",
+      "texto": "I'll be there soon. I'll text you.",
+      "voz": "leda",
+      "textoVoz": "I'll be there soon. I'll text you."
+    },
+    {
+      "id": "abfca87d82fb3dc1",
+      "texto": "Minutes",
+      "voz": "leda",
+      "textoVoz": "Minutes"
+    },
+    {
+      "id": "7168decda66fcb87",
+      "texto": "Wait",
+      "voz": "leda",
+      "textoVoz": "Wait"
+    },
+    {
+      "id": "dc72fdfee2d425eb",
+      "texto": "No problem",
+      "voz": "leda",
+      "textoVoz": "No problem"
+    },
+    {
+      "id": "afa75640b029ee77",
+      "texto": "I'm running late",
+      "voz": "leda",
+      "textoVoz": "I'm running late"
+    },
+    {
+      "id": "6170e20c692e0d0e",
+      "texto": "I'm running ten minutes late",
+      "voz": "leda",
+      "textoVoz": "I'm running ten minutes late"
+    },
+    {
+      "id": "2fecd46f4e6f7a4a",
+      "texto": "No worries.",
+      "voz": "leda",
+      "textoVoz": "No worries."
+    },
+    {
+      "id": "ccece25cb6a952b3",
+      "texto": "Minutes.",
+      "voz": "leda",
+      "textoVoz": "Minutes."
+    },
+    {
+      "id": "889132d5c15e3868",
+      "texto": "I'm running late.",
+      "voz": "leda",
+      "textoVoz": "I'm running late."
+    },
+    {
+      "id": "16cda5b980af1da0",
+      "texto": "I'll be there soon",
+      "voz": "leda",
+      "textoVoz": "I'll be there soon"
+    },
+    {
+      "id": "d2c340d22c715ac6",
+      "texto": "No worries",
+      "voz": "leda",
+      "textoVoz": "No worries"
+    },
+    {
+      "id": "6991af69612bc009",
+      "texto": "I'll text you",
+      "voz": "leda",
+      "textoVoz": "I'll text you"
+    },
+    {
+      "id": "5eba028f136a3feb",
+      "texto": "Thank you",
+      "voz": "leda",
+      "textoVoz": "Thank you"
+    },
+    {
+      "id": "148437b4617088a7",
+      "texto": "late",
+      "voz": "leda",
+      "textoVoz": "late"
+    },
+    {
+      "id": "ff4fa9f3b53bdc8b",
+      "texto": "running",
+      "voz": "leda",
+      "textoVoz": "running"
+    },
+    {
+      "id": "fa09b1103225b0c8",
+      "texto": "I'll be there soon.",
+      "voz": "leda",
+      "textoVoz": "I'll be there soon."
+    },
+    {
+      "id": "1aeeb484f66aa844",
+      "texto": "text",
+      "voz": "leda",
+      "textoVoz": "text"
+    },
+    {
+      "id": "dbc9470702d5cfa7",
+      "texto": "I'll",
+      "voz": "leda",
+      "textoVoz": "I'll"
+    },
+    {
+      "id": "21e673db287d0527",
+      "texto": "minutes",
+      "voz": "leda",
+      "textoVoz": "minutes"
+    },
+    {
+      "id": "efcb6f9df19a1276",
+      "texto": "ten",
+      "voz": "leda",
+      "textoVoz": "ten"
+    },
+    {
+      "id": "da9fc72b7b874f9e",
+      "texto": "I'm running ten minutes late. I'll be there soon. I'll text you.",
+      "voz": "puck",
+      "textoVoz": "I'm running ten minutes late. I'll be there soon. I'll text you."
+    },
+    {
+      "id": "e1726bdaea7d1b51",
+      "texto": "Can I get you a coffee?",
+      "voz": "leda",
+      "textoVoz": "Can I get you a coffee?"
+    },
+    {
+      "id": "e0be48807178e791",
+      "texto": "Would you like some water?",
+      "voz": "leda",
+      "textoVoz": "Would you like some water?"
+    },
+    {
+      "id": "8dfd02d801115781",
+      "texto": "That would be great.",
+      "voz": "leda",
+      "textoVoz": "That would be great."
+    },
+    {
+      "id": "a6d775fec0a6f09c",
+      "texto": "I'm good, thanks.",
+      "voz": "leda",
+      "textoVoz": "I'm good, thanks."
+    },
+    {
+      "id": "beae39f6d928397c",
+      "texto": "Can I get you anything else?",
+      "voz": "leda",
+      "textoVoz": "Can I get you anything else?"
+    },
+    {
+      "id": "7ea0b0137b54d8c0",
+      "texto": "Please wait.",
+      "voz": "leda",
+      "textoVoz": "Please wait."
+    },
+    {
+      "id": "2783bb6caffb1283",
+      "texto": "coffee",
+      "voz": "leda",
+      "textoVoz": "coffee"
+    },
+    {
+      "id": "e79fb0eec644010a",
+      "texto": "Can",
+      "voz": "leda",
+      "textoVoz": "Can"
+    },
+    {
+      "id": "4936edf92afdb2ce",
+      "texto": "Can I get you a coffee",
+      "voz": "leda",
+      "textoVoz": "Can I get you a coffee"
+    },
+    {
+      "id": "a27817f830901632",
+      "texto": "water",
+      "voz": "leda",
+      "textoVoz": "water"
+    },
+    {
+      "id": "e5c21c7476012eed",
+      "texto": "some",
+      "voz": "leda",
+      "textoVoz": "some"
+    },
+    {
+      "id": "47e093c4e0af6add",
+      "texto": "like",
+      "voz": "leda",
+      "textoVoz": "like"
+    },
+    {
+      "id": "49328510e51406e5",
+      "texto": "Would",
+      "voz": "leda",
+      "textoVoz": "Would"
+    },
+    {
+      "id": "9ff790890247a474",
+      "texto": "Would you like some water",
+      "voz": "leda",
+      "textoVoz": "Would you like some water"
+    },
+    {
+      "id": "7337fd03a831e101",
+      "texto": "great",
+      "voz": "leda",
+      "textoVoz": "great"
+    },
+    {
+      "id": "a72bcfe735b18ab0",
+      "texto": "be",
+      "voz": "leda",
+      "textoVoz": "be"
+    },
+    {
+      "id": "0e041449ff1c6c87",
+      "texto": "would",
+      "voz": "leda",
+      "textoVoz": "would"
+    },
+    {
+      "id": "358cd46dcefff2b7",
+      "texto": "That",
+      "voz": "leda",
+      "textoVoz": "That"
+    },
+    {
+      "id": "8d199f73bfba44a1",
+      "texto": "That would be great",
+      "voz": "leda",
+      "textoVoz": "That would be great"
+    },
+    {
+      "id": "58f757e51af9d9c9",
+      "texto": "thanks",
+      "voz": "leda",
+      "textoVoz": "thanks"
+    },
+    {
+      "id": "e6ae4d657341c101",
+      "texto": "good,",
+      "voz": "leda",
+      "textoVoz": "good,"
+    },
+    {
+      "id": "1afb144008a04851",
+      "texto": "I'm good, thanks",
+      "voz": "leda",
+      "textoVoz": "I'm good, thanks"
+    },
+    {
+      "id": "23de9b8768a768f1",
+      "texto": "else",
+      "voz": "leda",
+      "textoVoz": "else"
+    },
+    {
+      "id": "c77314fdf880031e",
+      "texto": "anything",
+      "voz": "leda",
+      "textoVoz": "anything"
+    },
+    {
+      "id": "0864fcb69814086d",
+      "texto": "Can I get you anything else",
+      "voz": "leda",
+      "textoVoz": "Can I get you anything else"
+    },
+    {
+      "id": "ca99994e861d03e0",
+      "texto": "I'm good, thanks.",
+      "voz": "puck",
+      "textoVoz": "I'm good, thanks."
+    },
+    {
+      "id": "9e816fe69ac0bdd1",
+      "texto": "Do you feel like going out?",
+      "voz": "leda",
+      "textoVoz": "Do you feel like going out?"
+    },
+    {
+      "id": "7f58430d197c87a6",
+      "texto": "Are you up for it?",
+      "voz": "leda",
+      "textoVoz": "Are you up for it?"
+    },
+    {
+      "id": "62037c6137a236ed",
+      "texto": "I'm down.",
+      "voz": "leda",
+      "textoVoz": "I'm down."
+    },
+    {
+      "id": "15b702f7bf2f1f46",
+      "texto": "Maybe another time.",
+      "voz": "leda",
+      "textoVoz": "Maybe another time."
+    },
+    {
+      "id": "a2380a5762076dcf",
+      "texto": "Sounds good.",
+      "voz": "leda",
+      "textoVoz": "Sounds good."
+    },
+    {
+      "id": "537edeb996e2761d",
+      "texto": "out",
+      "voz": "leda",
+      "textoVoz": "out"
+    },
+    {
+      "id": "eb3a5eb82d8e1c34",
+      "texto": "going",
+      "voz": "leda",
+      "textoVoz": "going"
+    },
+    {
+      "id": "32f144eae9667b07",
+      "texto": "feel",
+      "voz": "leda",
+      "textoVoz": "feel"
+    },
+    {
+      "id": "b1d17264fa671cf4",
+      "texto": "Do",
+      "voz": "leda",
+      "textoVoz": "Do"
+    },
+    {
+      "id": "a61f455f5495e583",
+      "texto": "Do you feel like going out",
+      "voz": "leda",
+      "textoVoz": "Do you feel like going out"
+    },
+    {
+      "id": "a3946a326f21d313",
+      "texto": "it",
+      "voz": "leda",
+      "textoVoz": "it"
+    },
+    {
+      "id": "a189d0b3b89d3461",
+      "texto": "for",
+      "voz": "leda",
+      "textoVoz": "for"
+    },
+    {
+      "id": "3248c20eebb6f84f",
+      "texto": "up",
+      "voz": "leda",
+      "textoVoz": "up"
+    },
+    {
+      "id": "109210de6242abbc",
+      "texto": "Are",
+      "voz": "leda",
+      "textoVoz": "Are"
+    },
+    {
+      "id": "91eedae4af4d77c4",
+      "texto": "Are you up for it",
+      "voz": "leda",
+      "textoVoz": "Are you up for it"
+    },
+    {
+      "id": "b5a319747cae3db7",
+      "texto": "down",
+      "voz": "leda",
+      "textoVoz": "down"
+    },
+    {
+      "id": "0eddc83aa118d1a7",
+      "texto": "I'm down",
+      "voz": "leda",
+      "textoVoz": "I'm down"
+    },
+    {
+      "id": "93e1dda423821315",
+      "texto": "time",
+      "voz": "leda",
+      "textoVoz": "time"
+    },
+    {
+      "id": "364257d14b358a26",
+      "texto": "another",
+      "voz": "leda",
+      "textoVoz": "another"
+    },
+    {
+      "id": "8b9c617238ecfc1b",
+      "texto": "Maybe",
+      "voz": "leda",
+      "textoVoz": "Maybe"
+    },
+    {
+      "id": "fa3ef4ea7929fd00",
+      "texto": "Maybe another time",
+      "voz": "leda",
+      "textoVoz": "Maybe another time"
+    },
+    {
+      "id": "df602bc64fa06ec4",
+      "texto": "Sounds",
+      "voz": "leda",
+      "textoVoz": "Sounds"
+    },
+    {
+      "id": "5158abe2bbaf8ddc",
+      "texto": "Sounds good",
+      "voz": "leda",
+      "textoVoz": "Sounds good"
+    },
+    {
+      "id": "a65ca75030baa7ac",
+      "texto": "It takes twenty minutes.",
+      "voz": "leda",
+      "textoVoz": "It takes twenty minutes."
+    },
+    {
+      "id": "720136709963120c",
+      "texto": "I'll take the metro.",
+      "voz": "leda",
+      "textoVoz": "I'll take the metro."
+    },
+    {
+      "id": "bf329296e055eaa8",
+      "texto": "How long does it take?",
+      "voz": "leda",
+      "textoVoz": "How long does it take?"
+    },
+    {
+      "id": "d430e6510b7ea690",
+      "texto": "I'm on my way.",
+      "voz": "leda",
+      "textoVoz": "I'm on my way."
+    },
+    {
+      "id": "d7dcf244a75e62ab",
+      "texto": "It takes ten minutes to get there.",
+      "voz": "leda",
+      "textoVoz": "It takes ten minutes to get there."
+    },
+    {
+      "id": "ef7dd6991c3c6de5",
+      "texto": "No problem.",
+      "voz": "leda",
+      "textoVoz": "No problem."
+    },
+    {
+      "id": "b6ffb10f63683677",
+      "texto": "twenty",
+      "voz": "leda",
+      "textoVoz": "twenty"
+    },
+    {
+      "id": "3d543b5a511b4755",
+      "texto": "takes",
+      "voz": "leda",
+      "textoVoz": "takes"
+    },
+    {
+      "id": "8d37017693447ad7",
+      "texto": "It",
+      "voz": "leda",
+      "textoVoz": "It"
+    },
+    {
+      "id": "473a9f7b38b56de1",
+      "texto": "It takes twenty minutes",
+      "voz": "leda",
+      "textoVoz": "It takes twenty minutes"
+    },
+    {
+      "id": "ef1e7a418f45f9f9",
+      "texto": "metro",
+      "voz": "leda",
+      "textoVoz": "metro"
+    },
+    {
+      "id": "d4a570b6ff1f3fd8",
+      "texto": "take",
+      "voz": "leda",
+      "textoVoz": "take"
+    },
+    {
+      "id": "552a3938200a12ee",
+      "texto": "I'll take the metro",
+      "voz": "leda",
+      "textoVoz": "I'll take the metro"
+    },
+    {
+      "id": "3844df9714bd9de8",
+      "texto": "does",
+      "voz": "leda",
+      "textoVoz": "does"
+    },
+    {
+      "id": "07dd08eb9dce0b92",
+      "texto": "long",
+      "voz": "leda",
+      "textoVoz": "long"
+    },
+    {
+      "id": "790fba8c6568f3c5",
+      "texto": "How",
+      "voz": "leda",
+      "textoVoz": "How"
+    },
+    {
+      "id": "409a65daef944648",
+      "texto": "How long does it take",
+      "voz": "leda",
+      "textoVoz": "How long does it take"
+    },
+    {
+      "id": "5d30792edd3a2de0",
+      "texto": "way",
+      "voz": "leda",
+      "textoVoz": "way"
+    },
+    {
+      "id": "731aa06743020e56",
+      "texto": "on",
+      "voz": "leda",
+      "textoVoz": "on"
+    },
+    {
+      "id": "26ab6fa32e4f203f",
+      "texto": "I'm on my way",
+      "voz": "leda",
+      "textoVoz": "I'm on my way"
+    },
+    {
+      "id": "9c1af6c338ba30b6",
+      "texto": "there",
+      "voz": "leda",
+      "textoVoz": "there"
+    },
+    {
+      "id": "278af5917ea68260",
+      "texto": "It takes ten minutes to get there",
+      "voz": "leda",
+      "textoVoz": "It takes ten minutes to get there"
+    },
+    {
+      "id": "59875818af365b88",
+      "texto": "Take a little off.",
+      "voz": "leda",
+      "textoVoz": "Take a little off."
+    },
+    {
+      "id": "eae047eaccd956ac",
+      "texto": "Leave it longer on top.",
+      "voz": "leda",
+      "textoVoz": "Leave it longer on top."
+    },
+    {
+      "id": "837e51a7bd77719e",
+      "texto": "Just a trim.",
+      "voz": "leda",
+      "textoVoz": "Just a trim."
+    },
+    {
+      "id": "de43433ab2cab6e7",
+      "texto": "Keep the same length.",
+      "voz": "leda",
+      "textoVoz": "Keep the same length."
+    },
+    {
+      "id": "8811b9c28c0f0ecb",
+      "texto": "Don't take too much off.",
+      "voz": "leda",
+      "textoVoz": "Don't take too much off."
+    },
+    {
+      "id": "86b8f810db10d5a2",
+      "texto": "Take a seat",
+      "voz": "leda",
+      "textoVoz": "Take a seat"
+    },
+    {
+      "id": "5aef548fabd346cf",
+      "texto": "Longer",
+      "voz": "leda",
+      "textoVoz": "Longer"
+    },
+    {
+      "id": "4f3047d81e812c56",
+      "texto": "Haircut",
+      "voz": "leda",
+      "textoVoz": "Haircut"
+    },
+    {
+      "id": "3586f774f576b6e9",
+      "texto": "Sides",
+      "voz": "leda",
+      "textoVoz": "Sides"
+    },
+    {
+      "id": "47e305924eee2378",
+      "texto": "Top",
+      "voz": "leda",
+      "textoVoz": "Top"
+    },
+    {
+      "id": "9e2a4c9e2de23275",
+      "texto": "Take a seat.",
+      "voz": "leda",
+      "textoVoz": "Take a seat."
+    },
+    {
+      "id": "14eb74d7488baa0b",
+      "texto": "off",
+      "voz": "leda",
+      "textoVoz": "off"
+    },
+    {
+      "id": "1b4005029a04c2f0",
+      "texto": "little",
+      "voz": "leda",
+      "textoVoz": "little"
+    },
+    {
+      "id": "941512af29b99e1f",
+      "texto": "Take",
+      "voz": "leda",
+      "textoVoz": "Take"
+    },
+    {
+      "id": "b15fe822ac6bd4a7",
+      "texto": "Take a little off",
+      "voz": "leda",
+      "textoVoz": "Take a little off"
+    },
+    {
+      "id": "a00083039bb60aa1",
+      "texto": "top",
+      "voz": "leda",
+      "textoVoz": "top"
+    },
+    {
+      "id": "7e588c7d685caba6",
+      "texto": "longer",
+      "voz": "leda",
+      "textoVoz": "longer"
+    },
+    {
+      "id": "af2f156662974be5",
+      "texto": "Leave",
+      "voz": "leda",
+      "textoVoz": "Leave"
+    },
+    {
+      "id": "60f72d61fc0ed019",
+      "texto": "Leave it longer on top",
+      "voz": "leda",
+      "textoVoz": "Leave it longer on top"
+    },
+    {
+      "id": "550d94154b79c2cc",
+      "texto": "trim",
+      "voz": "leda",
+      "textoVoz": "trim"
+    },
+    {
+      "id": "32bbbc4361d61bc8",
+      "texto": "Just",
+      "voz": "leda",
+      "textoVoz": "Just"
+    },
+    {
+      "id": "71805aeef054d113",
+      "texto": "Just a trim",
+      "voz": "leda",
+      "textoVoz": "Just a trim"
+    },
+    {
+      "id": "064d674dbe34f991",
+      "texto": "length",
+      "voz": "leda",
+      "textoVoz": "length"
+    },
+    {
+      "id": "d7c1af698ee58f43",
+      "texto": "same",
+      "voz": "leda",
+      "textoVoz": "same"
+    },
+    {
+      "id": "3daf063511ba8a45",
+      "texto": "Keep",
+      "voz": "leda",
+      "textoVoz": "Keep"
+    },
+    {
+      "id": "0d4c72f39e1024a6",
+      "texto": "Keep the same length",
+      "voz": "leda",
+      "textoVoz": "Keep the same length"
+    },
+    {
+      "id": "b2aeafd548768a2f",
+      "texto": "much",
+      "voz": "leda",
+      "textoVoz": "much"
+    },
+    {
+      "id": "44771b389410a5e5",
+      "texto": "too",
+      "voz": "leda",
+      "textoVoz": "too"
+    },
+    {
+      "id": "8c1c421d7332c035",
+      "texto": "Don't",
+      "voz": "leda",
+      "textoVoz": "Don't"
+    },
+    {
+      "id": "8259aea9227a381b",
+      "texto": "Don't take too much off",
+      "voz": "leda",
+      "textoVoz": "Don't take too much off"
+    },
+    {
+      "id": "946cb577e6944f22",
+      "texto": "No, take a little off.",
+      "voz": "puck",
+      "textoVoz": "No, take a little off."
+    }
+  ]
+}

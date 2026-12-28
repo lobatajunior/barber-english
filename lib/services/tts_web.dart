@@ -3,6 +3,7 @@ import 'dart:html' as html;
 // ignore: avoid_web_libraries_in_flutter
 import 'dart:js' as js;
 import 'dart:async';
+import 'dart:ui_web' as ui_web;
 
 void setupWebTtsComplete(StreamController<void> controller) {
   html.window.on['rvSpeechEnd'].listen((_) {
@@ -87,4 +88,70 @@ bool isSafariBrowser() {
   final isIOS = ua.contains('iphone') || ua.contains('ipad') || ua.contains('ipod');
   final isSafari = ua.contains('safari') && !ua.contains('chrome') && !ua.contains('crios');
   return isIOS || isSafari;
+}
+
+// ── Audios grabados (mp3 de assets) ──────────────────────────────────────
+// Un único <audio> para toda la app: Safari en iPhone solo deja sonar sin
+// toque a un elemento que ya sonó tras un toque, así que se reutiliza (se
+// cambia su src) en vez de crear uno por audio. Cada audio nuevo corta el
+// anterior. Al terminar avisa con el mismo 'rvSpeechEnd' que la voz.
+html.AudioElement? _audio;
+int _audioTurno = 0;
+
+html.AudioElement _audioUnico() => _audio ??= (html.AudioElement()
+  ..preload = 'auto'
+  ..onEnded.listen((_) {
+    html.window.dispatchEvent(html.CustomEvent('rvSpeechEnd'));
+  }));
+
+String _assetUrl(String asset) => ui_web.assetManager.getAssetUrl(asset);
+
+/// Reproduce [asset] (p. ej. 'assets/audio/en/x.mp3'). Si no carga o no
+/// puede sonar, llama a [alFallar] (sin mostrar ningún error).
+void playAssetOnWeb(String asset, void Function() alFallar) {
+  stopSpeakingOnWeb();
+  final turno = ++_audioTurno;
+  final a = _audioUnico();
+  void fallo() {
+    if (turno == _audioTurno) alFallar();
+  }
+
+  StreamSubscription<html.Event>? err;
+  err = a.onError.listen((_) {
+    err?.cancel();
+    fallo();
+  });
+  a.onPlaying.first.then((_) => err?.cancel()).catchError((_) {});
+  try {
+    a.pause();
+    a.src = _assetUrl(asset);
+    // play() se llama en el mismo toque (sin await antes): lo exige Safari.
+    a.play().catchError((Object e) {
+      // Un play() interrumpido por el siguiente audio no es un fallo.
+      if (turno == _audioTurno && !e.toString().contains('AbortError')) {
+        err?.cancel();
+        fallo();
+      }
+    });
+  } catch (_) {
+    err.cancel();
+    fallo();
+  }
+}
+
+/// Corta el audio grabado (sin avisar de fin).
+void stopAssetOnWeb() {
+  _audioTurno++;
+  try {
+    _audio?.pause();
+  } catch (_) {}
+}
+
+/// Precarga en segundo plano (caché HTTP), uno tras otro, sin bloquear.
+Future<void> preloadAssetsOnWeb(List<String> assets) async {
+  for (final asset in assets) {
+    try {
+      await html.HttpRequest.request(_assetUrl(asset), responseType: 'blob');
+    } catch (_) {}
+  }
 }

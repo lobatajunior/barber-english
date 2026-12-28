@@ -119,12 +119,15 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   void initState() {
     super.initState();
     _speech = ref.read(speechServiceProvider)..idioma = widget.lesson.idioma;
+    // Mi estudio en inglés: audios grabados (audios_grabados.dart).
+    _speech.abrirLeccion(widget.lesson, lab: _esLab);
   }
 
   @override
   void dispose() {
     _revealTimer?.cancel();
     _speech.idioma = kIdiomaPorDefecto;
+    _speech.cerrarLeccion();
     super.dispose();
   }
 
@@ -498,6 +501,8 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
 
   Widget _buildExercise() {
     final key = ValueKey('$_index-${_current['tipo']}');
+    // Para la voz de los audios grabados (diálogos con personaje masculino).
+    _speech.ejercicioActual = _current;
     switch (_current['tipo']) {
       case 'opciones':
         return OpcionesWidget(
@@ -580,7 +585,9 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
             _reaccion == _Reaccion.fallo,
       );
 
-  Widget _escucha({required bool alFinal}) => Scaffold(
+  Widget _escucha({required bool alFinal}) {
+    _speech.ejercicioActual = null; // escucha previa/final: voz por defecto
+    return Scaffold(
         backgroundColor: const Color(0xFF080808),
         body: EscuchaPreviaView(
           key: ValueKey(alFinal ? 'escucha-final' : 'escucha-inicial'),
@@ -598,6 +605,7 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
           onCerrar: () => Navigator.of(context).pop(),
         ),
       );
+  }
 
   @override
   Widget build(BuildContext context) {
