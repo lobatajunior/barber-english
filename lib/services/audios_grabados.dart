@@ -1,13 +1,15 @@
-// Audios grabados (Google Cloud TTS, Chirp 3 HD) de las lecciones de INGLÉS
-// de 'Mi estudio'. Se generan una sola vez con tools/audio/ y viven en
-// assets/audio/en/<id>.mp3; el manifiesto (assets/audio/manifest_en.json)
-// dice qué texto y qué voz tiene cada archivo.
+// Audios grabados (Google Cloud TTS, Chirp 3 HD) de las lecciones de
+// 'Mi estudio' en inglés, italiano, francés, portugués (Brasil) y alemán.
+// Se generan una sola vez con tools/audio/ y viven en
+// assets/audio/<idioma>/<id>.mp3; el manifiesto de cada idioma
+// (assets/audio/manifest_<idioma>.json) dice qué texto y qué voz tiene cada
+// archivo.
 //
 // Este archivo es la única fuente de las reglas: qué textos suenan en una
 // lección y con qué voz. Lo usan el script del manifiesto
 // (tools/audio/build_manifest_test.dart) y SpeechService al hablar.
-// Para otros idiomas, Barber Zone y Street English no hace nada: la voz
-// sigue siendo ResponsiveVoice como siempre.
+// Barber Zone y Street English no los usan: su voz sigue siendo
+// ResponsiveVoice como siempre.
 
 import 'dart:convert';
 
@@ -16,50 +18,75 @@ import 'package:crypto/crypto.dart';
 import '../models/lesson.dart';
 import 'language_config.dart';
 
-/// Idioma con audios grabados.
-const kAudiosIdioma = 'en';
-
-/// speakingRate con que se generaron (forma parte del id). Debe coincidir
+/// speakingRate con que se generan (forma parte del id). Debe coincidir
 /// con SPEAKING_RATE de tools/audio/generate_audio.js.
 const kAudiosVelocidad = 0.9;
 
-/// Voz por defecto de todo.
-const kVozLeda = 'leda';
+/// Claves de voz del manifiesto (y valores de Lesson.voz).
+const kVozMujer = 'mujer';
+const kVozHombre = 'hombre';
 
-/// Solo en los diálogos, en lo que dice un personaje masculino.
-const kVozPuck = 'puck';
+/// Voces de un idioma en la API.
+class VocesIdioma {
+  /// languageCode de la API (pt = pt-BR, nunca pt-PT).
+  final String codigoApi;
+  final String mujer;
+  final String hombre;
+  const VocesIdioma(this.codigoApi, this.mujer, this.hombre);
 
-/// Nombre de la voz en la API para cada clave.
-const kVocesApi = {
-  kVozLeda: 'en-US-Chirp3-HD-Leda',
-  kVozPuck: 'en-US-Chirp3-HD-Puck',
+  String nombre(String voz) => voz == kVozHombre ? hombre : mujer;
+}
+
+/// Idiomas con audios grabados y sus voces (todas Chirp 3 HD).
+const kVocesAudio = <String, VocesIdioma>{
+  'en': VocesIdioma('en-US', 'en-US-Chirp3-HD-Leda', 'en-US-Chirp3-HD-Puck'),
+  'it': VocesIdioma('it-IT', 'it-IT-Chirp3-HD-Aoede', 'it-IT-Chirp3-HD-Charon'),
+  'fr': VocesIdioma('fr-FR', 'fr-FR-Chirp3-HD-Leda', 'fr-FR-Chirp3-HD-Charon'),
+  'pt': VocesIdioma('pt-BR', 'pt-BR-Chirp3-HD-Kore', 'pt-BR-Chirp3-HD-Fenrir'),
+  'de': VocesIdioma('de-DE', 'de-DE-Chirp3-HD-Aoede', 'de-DE-Chirp3-HD-Charon'),
 };
 
-/// Personajes masculinos de las lecciones (se buscan en 'quien_habla').
-/// Ana es mujer (Leda). Para un personaje nuevo masculino, añadirlo aquí.
+/// Personajes de las lecciones (se buscan, como palabra, en 'quien_habla').
+/// Para un personaje nuevo, añadirlo a su lista.
 const kPersonajesMasculinos = {'Santiago'};
+const kPersonajesFemeninos = {'Ana'};
 
-/// Manifiesto dentro de los assets de la app.
-const kManifestAsset = 'assets/audio/manifest_en.json';
+/// Manifiesto de [idioma] dentro de los assets de la app.
+String manifestAsset(String idioma) => 'assets/audio/manifest_$idioma.json';
 
-/// Carpeta de los mp3 (relativa a la raíz del proyecto, como en pubspec).
-const kAudiosCarpeta = 'assets/audio/en';
+/// Carpeta de los mp3 de [idioma] (relativa a la raíz, como en pubspec).
+String audiosCarpeta(String idioma) => 'assets/audio/$idioma';
 
-/// Identificador estable: hash de texto + voz + velocidad.
-String audioId(String texto, String voz, {double velocidad = kAudiosVelocidad}) {
-  final digest = sha1.convert(utf8.encode('$voz|$velocidad|$texto'));
+/// Identificador estable: hash de texto + voz (nombre en la API) + idioma +
+/// velocidad.
+String audioId(String texto, String idioma, String vozApi,
+    {double velocidad = kAudiosVelocidad}) {
+  final digest = sha1.convert(utf8.encode('$idioma|$vozApi|$velocidad|$texto'));
   return digest.toString().substring(0, 16);
 }
 
-/// Voz con que suena [texto] dentro de [ejercicio] (null = fuera de un
-/// ejercicio, p. ej. la escucha previa): Puck solo para la respuesta del
-/// personaje en un 'dialogo' cuyo 'quien_habla' nombra a un personaje
-/// masculino; Leda en todo lo demás.
-String vozPara(Map<String, dynamic>? ejercicio, String texto) {
-  if (ejercicio == null || ejercicio['tipo'] != 'dialogo') return kVozLeda;
-  if (ejercicio['respuesta_correcta']?.toString() != texto) return kVozLeda;
-  final quien = ejercicio['quien_habla']?.toString() ?? '';
-  return kPersonajesMasculinos.any(quien.contains) ? kVozPuck : kVozLeda;
+bool _nombra(String quien, Set<String> nombres) =>
+    nombres.any((n) => RegExp('\\b${RegExp.escape(n)}\\b').hasMatch(quien));
+
+/// Voz ([kVozMujer] o [kVozHombre]) con que suena [texto] en una lección
+/// con Lesson.voz = [vozLeccion], dentro de [ejercicio] (null = fuera de
+/// los ejercicios: la escucha previa y final).
+///
+/// - Lección 'hombre': todo con voz de hombre, salvo la línea de diálogo de
+///   un personaje femenino.
+/// - Si no ('' o 'mujer'): todo con voz de mujer, salvo la línea de diálogo
+///   de un personaje masculino.
+///
+/// Línea de diálogo = la respuesta del personaje en un 'dialogo'.
+String vozPara(String vozLeccion, Map<String, dynamic>? ejercicio, String texto) {
+  final esLinea = ejercicio != null &&
+      ejercicio['tipo'] == 'dialogo' &&
+      ejercicio['respuesta_correcta']?.toString() == texto;
+  final quien = esLinea ? ejercicio['quien_habla']?.toString() ?? '' : '';
+  if (vozLeccion == kVozHombre) {
+    return esLinea && _nombra(quien, kPersonajesFemeninos) ? kVozMujer : kVozHombre;
+  }
+  return esLinea && _nombra(quien, kPersonajesMasculinos) ? kVozHombre : kVozMujer;
 }
 
 /// Un texto que suena en una lección.
@@ -95,7 +122,7 @@ List<String> textosDeEjercicio(Map<String, dynamic> e) {
         }
       }
     case 'ordenar':
-      _lista(e['palabras']).forEach(add); // cada ficha al tocarla
+      _lista(e['palabras']).forEach(add); // cada ficha al tocarla, tal cual
       add(e['respuesta_correcta']); // la frase completa
     case 'dialogo':
     case 'traducir':
@@ -117,9 +144,11 @@ List<String> textosDeEjercicio(Map<String, dynamic> e) {
 /// Todos los textos hablados de [lesson] con su voz (con repetidos).
 List<TextoHablado> textosHablados(Lesson lesson) => [
       // Escucha previa y final (fuera de los ejercicios).
-      for (final f in lesson.frasesNuevas) (texto: f, voz: vozPara(null, f)),
+      for (final f in lesson.frasesNuevas)
+        (texto: f, voz: vozPara(lesson.voz, null, f)),
       for (final e in lesson.exercises)
-        for (final t in textosDeEjercicio(e)) (texto: t, voz: vozPara(e, t)),
+        for (final t in textosDeEjercicio(e))
+          (texto: t, voz: vozPara(lesson.voz, e, t)),
     ];
 
 /// Una entrada del manifiesto.
@@ -127,7 +156,10 @@ class AudioEntrada {
   final String id;
   /// Texto original, tal como está en la lección.
   final String texto;
+  /// [kVozMujer] o [kVozHombre].
   final String voz;
+  /// Nombre de la voz en la API.
+  final String vozApi;
   /// Lo que se manda a la API (pasa por textoParaVoz: 'I' → 'eye').
   final String textoVoz;
 
@@ -135,42 +167,55 @@ class AudioEntrada {
     required this.id,
     required this.texto,
     required this.voz,
+    required this.vozApi,
     required this.textoVoz,
   });
 
-  factory AudioEntrada.de(String texto, String voz) => AudioEntrada(
-        id: audioId(texto, voz),
-        texto: texto,
-        voz: voz,
-        textoVoz: textoParaVoz(texto, kAudiosIdioma),
-      );
+  factory AudioEntrada.de(String texto, String voz, String idioma) {
+    final vozApi = kVocesAudio[idioma]!.nombre(voz);
+    return AudioEntrada(
+      id: audioId(texto, idioma, vozApi),
+      texto: texto,
+      voz: voz,
+      vozApi: vozApi,
+      textoVoz: textoParaVoz(texto, idioma),
+    );
+  }
 
-  Map<String, dynamic> toJson() =>
-      {'id': id, 'texto': texto, 'voz': voz, 'textoVoz': textoVoz};
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'texto': texto,
+        'voz': voz,
+        'vozApi': vozApi,
+        'textoVoz': textoVoz,
+      };
 }
 
-/// Entradas sin duplicados (mismo texto + voz) de [lessons] en inglés.
-List<AudioEntrada> entradasManifiesto(Iterable<Lesson> lessons) {
+/// Entradas sin duplicados (mismo texto + voz) de las lecciones de [idioma].
+List<AudioEntrada> entradasManifiesto(Iterable<Lesson> lessons, String idioma) {
   final vistos = <String>{};
   final out = <AudioEntrada>[];
   for (final l in lessons) {
-    if (l.idioma != kAudiosIdioma) continue;
+    if (l.idioma != idioma) continue;
     for (final t in textosHablados(l)) {
-      final e = AudioEntrada.de(t.texto, t.voz);
+      final e = AudioEntrada.de(t.texto, t.voz, idioma);
       if (vistos.add(e.id)) out.add(e);
     }
   }
   return out;
 }
 
-/// JSON del manifiesto.
-String manifiestoJson(List<AudioEntrada> entradas) =>
-    const JsonEncoder.withIndent('  ').convert({
-      'idioma': kAudiosIdioma,
-      'speakingRate': kAudiosVelocidad,
-      'voces': kVocesApi,
-      'audios': [for (final e in entradas) e.toJson()],
-    });
+/// JSON del manifiesto de [idioma].
+String manifiestoJson(String idioma, List<AudioEntrada> entradas) {
+  final v = kVocesAudio[idioma]!;
+  return const JsonEncoder.withIndent('  ').convert({
+    'idioma': idioma,
+    'languageCode': v.codigoApi,
+    'speakingRate': kAudiosVelocidad,
+    'voces': {kVozMujer: v.mujer, kVozHombre: v.hombre},
+    'audios': [for (final e in entradas) e.toJson()],
+  });
+}
 
 /// Ids del manifiesto, por clave '$voz|$texto'.
 Map<String, String> leerManifiesto(String json) {
@@ -183,59 +228,60 @@ Map<String, String> leerManifiesto(String json) {
 
 /// Decide si [SpeechService.speak] usa un mp3 grabado o la voz de siempre.
 ///
-/// Solo está activo con una lección de 'Mi estudio' en inglés abierta
-/// ([abrirLeccion]); [ejercicioActual] dice qué ejercicio se ve (null fuera
-/// de los ejercicios) para elegir la voz.
+/// Solo está activo con una lección de 'Mi estudio' abierta en un idioma con
+/// audios ([abrirLeccion]); la voz sale de esa lección (Lesson.voz) y de
+/// [ejercicioActual] (null fuera de los ejercicios).
 class AudiosGrabados {
-  Map<String, String>? _ids;
-  bool _activo = false;
+  final Map<String, Map<String, String>> _ids = {};
+  Lesson? _leccion;
   int _turno = 0;
 
-  /// Ejercicio en pantalla (para la voz de los diálogos); null fuera.
+  /// Ejercicio en pantalla (para las líneas de diálogo); null fuera.
   Map<String, dynamic>? ejercicioActual;
 
-  bool get activo => _activo;
+  bool get activo => _leccion != null;
 
-  /// Carga el manifiesto (una vez; si falla, nada cambia).
-  void cargar(String json) {
+  /// Carga el manifiesto de [idioma] (si falla, ese idioma no cambia).
+  void cargar(String idioma, String json) {
     try {
-      _ids = leerManifiesto(json);
+      _ids[idioma] = leerManifiesto(json);
     } catch (_) {
-      _ids = null;
+      _ids.remove(idioma);
     }
   }
 
-  bool get cargado => _ids != null;
+  bool cargado(String idioma) => _ids.containsKey(idioma);
 
-  /// [lab] = la lección es de 'Mi estudio'. Solo entonces, y en inglés, se
-  /// usan los audios.
-  void abrirLeccion({required bool lab, required String idioma}) {
-    _activo = lab && idioma == kAudiosIdioma;
+  /// [lab] = la lección es de 'Mi estudio'. Solo entonces, y en un idioma
+  /// con audios, se usan.
+  void abrirLeccion(Lesson lesson, {required bool lab}) {
+    _leccion = lab && kVocesAudio.containsKey(lesson.idioma) ? lesson : null;
     ejercicioActual = null;
   }
 
   void cerrarLeccion() {
-    _activo = false;
+    _leccion = null;
     ejercicioActual = null;
   }
 
-  /// Ruta del asset (p. ej. `assets/audio/en/<id>.mp3`) de [texto] con la
-  /// voz que toca, o null si no hay audio (o no está activo).
+  /// Ruta del asset (`assets/audio/<idioma>/<id>.mp3`) de [texto] con la
+  /// voz que toca en la lección abierta, o null si no hay audio.
   String? assetPara(String texto, String idioma) {
-    final ids = _ids;
-    if (!_activo || idioma != kAudiosIdioma || ids == null) return null;
-    final id = ids['${vozPara(ejercicioActual, texto)}|$texto'];
-    return id == null ? null : '$kAudiosCarpeta/$id.mp3';
+    final l = _leccion;
+    final ids = _ids[idioma];
+    if (l == null || l.idioma != idioma || ids == null) return null;
+    final id = ids['${vozPara(l.voz, ejercicioActual, texto)}|$texto'];
+    return id == null ? null : '${audiosCarpeta(idioma)}/$id.mp3';
   }
 
-  /// Ids de los audios de [lesson] (para precargarlos).
+  /// Audios de [lesson] (para precargarlos).
   List<String> assetsDeLeccion(Lesson lesson) {
-    final ids = _ids;
+    final ids = _ids[lesson.idioma];
     if (ids == null) return const [];
     final out = <String>{};
     for (final t in textosHablados(lesson)) {
       final id = ids['${t.voz}|${t.texto}'];
-      if (id != null) out.add('$kAudiosCarpeta/$id.mp3');
+      if (id != null) out.add('${audiosCarpeta(lesson.idioma)}/$id.mp3');
     }
     return out.toList();
   }

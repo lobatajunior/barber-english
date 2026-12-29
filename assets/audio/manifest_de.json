@@ -1,0 +1,1005 @@
+{
+  "idioma": "de",
+  "languageCode": "de-DE",
+  "speakingRate": 0.9,
+  "voces": {
+    "mujer": "de-DE-Chirp3-HD-Aoede",
+    "hombre": "de-DE-Chirp3-HD-Charon"
+  },
+  "audios": [
+    {
+      "id": "74d832980b30d309",
+      "texto": "Ich heiße Junior.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich heiße Junior."
+    },
+    {
+      "id": "a69dae95a0a4ac29",
+      "texto": "Ich bin sechsunddreißig Jahre alt.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich bin sechsunddreißig Jahre alt."
+    },
+    {
+      "id": "080bb3da41f51830",
+      "texto": "Ich bin Venezolaner.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich bin Venezolaner."
+    },
+    {
+      "id": "7c5d3aef94aa44f1",
+      "texto": "Ich wohne in Barcelona.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich wohne in Barcelona."
+    },
+    {
+      "id": "3b2482b130d4dae2",
+      "texto": "Ich arbeite als Barbier.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich arbeite als Barbier."
+    },
+    {
+      "id": "f943c1abbeb6d209",
+      "texto": "Ich heiße Junior",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich heiße Junior"
+    },
+    {
+      "id": "a4929f04b554b5d3",
+      "texto": "Ich wohne in Barcelona",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich wohne in Barcelona"
+    },
+    {
+      "id": "0d24ebd8d391bb83",
+      "texto": "Ich arbeite als Barbier",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich arbeite als Barbier"
+    },
+    {
+      "id": "03e2b1e33afded52",
+      "texto": "Ich bin Venezolaner",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich bin Venezolaner"
+    },
+    {
+      "id": "47a61630ce408189",
+      "texto": "Ich bin sechsunddreißig Jahre alt",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich bin sechsunddreißig Jahre alt"
+    },
+    {
+      "id": "e48043ccb1f66904",
+      "texto": "Junior",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Junior"
+    },
+    {
+      "id": "1958b574e46b7765",
+      "texto": "heiße",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "heiße"
+    },
+    {
+      "id": "fc59f76f2a57e2d7",
+      "texto": "Ich",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich"
+    },
+    {
+      "id": "a0cb5ab091f63526",
+      "texto": "alt",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "alt"
+    },
+    {
+      "id": "3b45d8dd5c6b0446",
+      "texto": "Jahre",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Jahre"
+    },
+    {
+      "id": "eeca49d1b66a4fa0",
+      "texto": "sechsunddreißig",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "sechsunddreißig"
+    },
+    {
+      "id": "52c0ed84583d4fed",
+      "texto": "bin",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "bin"
+    },
+    {
+      "id": "ce605523ca1d1e4b",
+      "texto": "Venezolaner",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Venezolaner"
+    },
+    {
+      "id": "e7b96818e4b7cb28",
+      "texto": "Barcelona",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Barcelona"
+    },
+    {
+      "id": "902963a45245d25a",
+      "texto": "in",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "in"
+    },
+    {
+      "id": "174399efa7cb7770",
+      "texto": "wohne",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "wohne"
+    },
+    {
+      "id": "ca1460f35b9cf06f",
+      "texto": "Barbier",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Barbier"
+    },
+    {
+      "id": "ce4e137fcf1fdb93",
+      "texto": "als",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "als"
+    },
+    {
+      "id": "2b6254eaad0984e4",
+      "texto": "arbeite",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "arbeite"
+    },
+    {
+      "id": "f376067afb09fde6",
+      "texto": "Ich heiße Junior und bin sechsunddreißig Jahre alt. Ich bin Venezolaner und wohne in Barcelona.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich heiße Junior und bin sechsunddreißig Jahre alt. Ich bin Venezolaner und wohne in Barcelona."
+    },
+    {
+      "id": "7e2cdfe6965672f1",
+      "texto": "Ich bin Venezolaner und wohne in Barcelona. Ich arbeite als Barbier.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich bin Venezolaner und wohne in Barcelona. Ich arbeite als Barbier."
+    },
+    {
+      "id": "1d1c7517035b3d48",
+      "texto": "Ich tanze gern Salsa und Bachata.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich tanze gern Salsa und Bachata."
+    },
+    {
+      "id": "a7232eb9519b933d",
+      "texto": "Ich lerne gern neue Menschen kennen.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich lerne gern neue Menschen kennen."
+    },
+    {
+      "id": "3dadb65c3327501a",
+      "texto": "Jeden Tag trainiere ich meinen Körper und meinen Geist.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Jeden Tag trainiere ich meinen Körper und meinen Geist."
+    },
+    {
+      "id": "27bcef864d74a924",
+      "texto": "Ich spreche mit Gott.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich spreche mit Gott."
+    },
+    {
+      "id": "842c9303933d406a",
+      "texto": "Ich möchte mich verbessern und anderen helfen.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich möchte mich verbessern und anderen helfen."
+    },
+    {
+      "id": "2759e4ae9f9af7cf",
+      "texto": "Ich liebe gutes Essen und teile gern ein Lächeln.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich liebe gutes Essen und teile gern ein Lächeln."
+    },
+    {
+      "id": "84907dad57218491",
+      "texto": "Bachata",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Bachata"
+    },
+    {
+      "id": "5a9d946450598542",
+      "texto": "und",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "und"
+    },
+    {
+      "id": "ef37e8552b250a38",
+      "texto": "Salsa",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Salsa"
+    },
+    {
+      "id": "c476a69d856533d4",
+      "texto": "gern",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "gern"
+    },
+    {
+      "id": "57dbfd79c3231965",
+      "texto": "tanze",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "tanze"
+    },
+    {
+      "id": "7ef8f39307afe79a",
+      "texto": "Ich tanze gern Salsa und Bachata",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich tanze gern Salsa und Bachata"
+    },
+    {
+      "id": "980df039d58bb424",
+      "texto": "kennen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "kennen"
+    },
+    {
+      "id": "bfe03a3c08e7612d",
+      "texto": "Menschen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Menschen"
+    },
+    {
+      "id": "70051389a9eb1ee8",
+      "texto": "neue",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "neue"
+    },
+    {
+      "id": "0b63d8babf80fb48",
+      "texto": "lerne",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "lerne"
+    },
+    {
+      "id": "55a50e03806bba3c",
+      "texto": "Ich lerne gern neue Menschen kennen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich lerne gern neue Menschen kennen"
+    },
+    {
+      "id": "893fe1b09170c5e8",
+      "texto": "Geist",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Geist"
+    },
+    {
+      "id": "2fb165a921399aa7",
+      "texto": "meinen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "meinen"
+    },
+    {
+      "id": "4f8681f755d765f5",
+      "texto": "Körper",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Körper"
+    },
+    {
+      "id": "f4e9fc055631cc7a",
+      "texto": "ich",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "ich"
+    },
+    {
+      "id": "882d3efc9c366247",
+      "texto": "trainiere",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "trainiere"
+    },
+    {
+      "id": "4f0256423a65a1a6",
+      "texto": "Tag",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Tag"
+    },
+    {
+      "id": "1ce6ce82422c4d15",
+      "texto": "Jeden",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Jeden"
+    },
+    {
+      "id": "006a2497210ea942",
+      "texto": "Jeden Tag trainiere ich meinen Körper und meinen Geist",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Jeden Tag trainiere ich meinen Körper und meinen Geist"
+    },
+    {
+      "id": "2fe9ba2df2c361f9",
+      "texto": "Gott",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Gott"
+    },
+    {
+      "id": "502527a6445a93bc",
+      "texto": "mit",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "mit"
+    },
+    {
+      "id": "1f6f3abf7bc02e49",
+      "texto": "spreche",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "spreche"
+    },
+    {
+      "id": "d24bfdce66c6717b",
+      "texto": "Ich spreche mit Gott",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich spreche mit Gott"
+    },
+    {
+      "id": "c45376833a5ef42d",
+      "texto": "helfen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "helfen"
+    },
+    {
+      "id": "50ad0f0b09d81705",
+      "texto": "anderen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "anderen"
+    },
+    {
+      "id": "4419bfafbc8683dc",
+      "texto": "verbessern",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "verbessern"
+    },
+    {
+      "id": "41fa21985af61576",
+      "texto": "mich",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "mich"
+    },
+    {
+      "id": "92e917b0db741c69",
+      "texto": "möchte",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "möchte"
+    },
+    {
+      "id": "488f5ae718c76298",
+      "texto": "Ich möchte mich verbessern und anderen helfen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich möchte mich verbessern und anderen helfen"
+    },
+    {
+      "id": "74e0cb1357eccde4",
+      "texto": "Lächeln",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Lächeln"
+    },
+    {
+      "id": "26dd30c3f04788e6",
+      "texto": "ein",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "ein"
+    },
+    {
+      "id": "3b9e72e3dbfc00d1",
+      "texto": "teile",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "teile"
+    },
+    {
+      "id": "027b31f576a43d92",
+      "texto": "Essen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Essen"
+    },
+    {
+      "id": "a94a156c01a5f518",
+      "texto": "gutes",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "gutes"
+    },
+    {
+      "id": "39096020d5d8d16b",
+      "texto": "liebe",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "liebe"
+    },
+    {
+      "id": "a6dacc6e7c7a4713",
+      "texto": "Ich liebe gutes Essen und teile gern ein Lächeln",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich liebe gutes Essen und teile gern ein Lächeln"
+    },
+    {
+      "id": "7899672123961a89",
+      "texto": "Ich tanze gern Salsa und Bachata und lerne gern neue Menschen kennen.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich tanze gern Salsa und Bachata und lerne gern neue Menschen kennen."
+    },
+    {
+      "id": "1f0ff8a15154728e",
+      "texto": "Jeden Tag trainiere ich meinen Körper und meinen Geist. Ich spreche mit Gott und möchte mich verbessern und anderen helfen.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Jeden Tag trainiere ich meinen Körper und meinen Geist. Ich spreche mit Gott und möchte mich verbessern und anderen helfen."
+    },
+    {
+      "id": "5307cc2e9f0dca84",
+      "texto": "Ich beginne meinen Tag um Viertel nach acht.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich beginne meinen Tag um Viertel nach acht."
+    },
+    {
+      "id": "f08f690ed89948a8",
+      "texto": "Ich beginne meinen Tag mit Dankbarkeit.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich beginne meinen Tag mit Dankbarkeit."
+    },
+    {
+      "id": "1d4f0cc4559c705f",
+      "texto": "Ich gehe zur Bushaltestelle.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich gehe zur Bushaltestelle."
+    },
+    {
+      "id": "c5d6f1bf60b7c27a",
+      "texto": "Ich genieße die frische Morgenluft.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich genieße die frische Morgenluft."
+    },
+    {
+      "id": "b8ecfa871ff91848",
+      "texto": "Ich spreche mit meinen Kunden Englisch und Spanisch.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich spreche mit meinen Kunden Englisch und Spanisch."
+    },
+    {
+      "id": "9247fe3cb6a76634",
+      "texto": "In meiner Pause meditiere ich und bete.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "In meiner Pause meditiere ich und bete."
+    },
+    {
+      "id": "08db3a971a926e26",
+      "texto": "acht",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "acht"
+    },
+    {
+      "id": "bf5f5acbf3d113f6",
+      "texto": "nach",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "nach"
+    },
+    {
+      "id": "697df6a25b005b7d",
+      "texto": "Viertel",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Viertel"
+    },
+    {
+      "id": "37bdced4638620d5",
+      "texto": "um",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "um"
+    },
+    {
+      "id": "619ddc0ad543f0f5",
+      "texto": "beginne",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "beginne"
+    },
+    {
+      "id": "9d30661160a36759",
+      "texto": "Ich beginne meinen Tag um Viertel nach acht",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich beginne meinen Tag um Viertel nach acht"
+    },
+    {
+      "id": "fb628764d421c549",
+      "texto": "Dankbarkeit",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Dankbarkeit"
+    },
+    {
+      "id": "10f6c9fb97734740",
+      "texto": "Ich beginne meinen Tag mit Dankbarkeit",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich beginne meinen Tag mit Dankbarkeit"
+    },
+    {
+      "id": "24d46dd800fb8fda",
+      "texto": "Bushaltestelle",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Bushaltestelle"
+    },
+    {
+      "id": "b9d847248232cbda",
+      "texto": "zur",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "zur"
+    },
+    {
+      "id": "705078fe2459d793",
+      "texto": "gehe",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "gehe"
+    },
+    {
+      "id": "3042d17b52ec7111",
+      "texto": "Ich gehe zur Bushaltestelle",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich gehe zur Bushaltestelle"
+    },
+    {
+      "id": "e3d2c7919b39a615",
+      "texto": "Morgenluft",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Morgenluft"
+    },
+    {
+      "id": "04c07dd7e55e7687",
+      "texto": "frische",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "frische"
+    },
+    {
+      "id": "e4958cca1ff24662",
+      "texto": "die",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "die"
+    },
+    {
+      "id": "801856124e0b4d17",
+      "texto": "genieße",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "genieße"
+    },
+    {
+      "id": "c3a7cc2554b4481d",
+      "texto": "Ich genieße die frische Morgenluft",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich genieße die frische Morgenluft"
+    },
+    {
+      "id": "715e40a01c14e250",
+      "texto": "Spanisch",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Spanisch"
+    },
+    {
+      "id": "988be0f215432fdd",
+      "texto": "Englisch",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Englisch"
+    },
+    {
+      "id": "78242a6ba5d193c7",
+      "texto": "Kunden",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Kunden"
+    },
+    {
+      "id": "8bbb187d43a0f8ca",
+      "texto": "Ich spreche mit meinen Kunden Englisch und Spanisch",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich spreche mit meinen Kunden Englisch und Spanisch"
+    },
+    {
+      "id": "6c27cc0f2499d8a7",
+      "texto": "bete",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "bete"
+    },
+    {
+      "id": "f9e11d26c72c3be8",
+      "texto": "meditiere",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "meditiere"
+    },
+    {
+      "id": "2acee7309ff5fc06",
+      "texto": "Pause",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Pause"
+    },
+    {
+      "id": "20baeb332af97fe2",
+      "texto": "meiner",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "meiner"
+    },
+    {
+      "id": "d9c2641e5baf4ce9",
+      "texto": "In",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "In"
+    },
+    {
+      "id": "51d9e37975ffe2c3",
+      "texto": "In meiner Pause meditiere ich und bete",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "In meiner Pause meditiere ich und bete"
+    },
+    {
+      "id": "c094f5f9fec6e4e7",
+      "texto": "Ich beginne meinen Tag um Viertel nach acht. Ich beginne meinen Tag mit Dankbarkeit.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich beginne meinen Tag um Viertel nach acht. Ich beginne meinen Tag mit Dankbarkeit."
+    },
+    {
+      "id": "08d31852e1006fcd",
+      "texto": "Ich gehe zur Bushaltestelle. Ich genieße die frische Morgenluft.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich gehe zur Bushaltestelle. Ich genieße die frische Morgenluft."
+    },
+    {
+      "id": "cf0390fa32e20b44",
+      "texto": "Ich spreche mit meinen Kunden Englisch und Spanisch. In meiner Pause meditiere ich und bete.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich spreche mit meinen Kunden Englisch und Spanisch. In meiner Pause meditiere ich und bete."
+    },
+    {
+      "id": "7afcf0d8c8974c58",
+      "texto": "Ich höre gute Musik.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich höre gute Musik."
+    },
+    {
+      "id": "0893a4e63c02c795",
+      "texto": "Ich gehe zum Salsakurs.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich gehe zum Salsakurs."
+    },
+    {
+      "id": "62e9e587d4bc9fab",
+      "texto": "Ich trainiere intensiv Brust und Schultern.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich trainiere intensiv Brust und Schultern."
+    },
+    {
+      "id": "e2ee689c926da681",
+      "texto": "Ich komme nach Hause und trinke einen frischen Saft.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich komme nach Hause und trinke einen frischen Saft."
+    },
+    {
+      "id": "54a870a9cb6f9ea9",
+      "texto": "Ich esse eine leckere Arepa.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich esse eine leckere Arepa."
+    },
+    {
+      "id": "e1573643f53c9e67",
+      "texto": "Danach ruhe ich mich aus.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Danach ruhe ich mich aus."
+    },
+    {
+      "id": "7c427895fa666335",
+      "texto": "Musik",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Musik"
+    },
+    {
+      "id": "500a55b76fd192c7",
+      "texto": "gute",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "gute"
+    },
+    {
+      "id": "a7ab86d5fc6fa961",
+      "texto": "höre",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "höre"
+    },
+    {
+      "id": "de37655fe542258d",
+      "texto": "Ich höre gute Musik",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich höre gute Musik"
+    },
+    {
+      "id": "9da5d34be78443fc",
+      "texto": "Salsakurs",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Salsakurs"
+    },
+    {
+      "id": "50861d1289f916f8",
+      "texto": "zum",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "zum"
+    },
+    {
+      "id": "4cca9ad25e5fed9e",
+      "texto": "Ich gehe zum Salsakurs",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich gehe zum Salsakurs"
+    },
+    {
+      "id": "7117d0de42c41c2e",
+      "texto": "Schultern",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Schultern"
+    },
+    {
+      "id": "b8217f1337fe3013",
+      "texto": "Brust",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Brust"
+    },
+    {
+      "id": "93c0d2812c40083a",
+      "texto": "intensiv",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "intensiv"
+    },
+    {
+      "id": "e361eee789b69d9b",
+      "texto": "Ich trainiere intensiv Brust und Schultern",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich trainiere intensiv Brust und Schultern"
+    },
+    {
+      "id": "75bc088af56b9b0d",
+      "texto": "Saft",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Saft"
+    },
+    {
+      "id": "a3487ba33854fbf7",
+      "texto": "frischen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "frischen"
+    },
+    {
+      "id": "87c650ab07dbd2e1",
+      "texto": "einen",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "einen"
+    },
+    {
+      "id": "8bbf01a38818820a",
+      "texto": "trinke",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "trinke"
+    },
+    {
+      "id": "b70b2c99bff166c3",
+      "texto": "Hause",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Hause"
+    },
+    {
+      "id": "b69399e41f8f4e22",
+      "texto": "komme",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "komme"
+    },
+    {
+      "id": "c6c85ed97e9407b5",
+      "texto": "Ich komme nach Hause und trinke einen frischen Saft",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich komme nach Hause und trinke einen frischen Saft"
+    },
+    {
+      "id": "85fff8e1644ae0ba",
+      "texto": "Arepa",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Arepa"
+    },
+    {
+      "id": "012687fbecedd64b",
+      "texto": "leckere",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "leckere"
+    },
+    {
+      "id": "1fa0a7a22dcebe2c",
+      "texto": "eine",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "eine"
+    },
+    {
+      "id": "e22c59157e151044",
+      "texto": "esse",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "esse"
+    },
+    {
+      "id": "4b758cbea97f5e46",
+      "texto": "Ich esse eine leckere Arepa",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich esse eine leckere Arepa"
+    },
+    {
+      "id": "d0a9b848f255e089",
+      "texto": "aus",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "aus"
+    },
+    {
+      "id": "81930c95c141b0b1",
+      "texto": "ruhe",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "ruhe"
+    },
+    {
+      "id": "6c16808be4a50cec",
+      "texto": "Danach",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Danach"
+    },
+    {
+      "id": "3d581d8f215504e1",
+      "texto": "Danach ruhe ich mich aus",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Danach ruhe ich mich aus"
+    },
+    {
+      "id": "a7f143f3f8621277",
+      "texto": "Ich höre gute Musik. Ich gehe zum Salsakurs.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich höre gute Musik. Ich gehe zum Salsakurs."
+    },
+    {
+      "id": "9d3b633c6e30d092",
+      "texto": "Ich trainiere intensiv Brust und Schultern. Ich komme nach Hause und trinke einen frischen Saft.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich trainiere intensiv Brust und Schultern. Ich komme nach Hause und trinke einen frischen Saft."
+    },
+    {
+      "id": "5c42161eca213d73",
+      "texto": "Ich esse eine leckere Arepa. Danach ruhe ich mich aus.",
+      "voz": "hombre",
+      "vozApi": "de-DE-Chirp3-HD-Charon",
+      "textoVoz": "Ich esse eine leckere Arepa. Danach ruhe ich mich aus."
+    }
+  ]
+}

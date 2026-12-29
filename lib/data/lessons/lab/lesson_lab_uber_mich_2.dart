@@ -19,6 +19,7 @@ import '../../../models/lesson.dart';
 const labLessonUberMich2 = Lesson(
   id: 17,
   title: 'Über mich 2',
+  voz: 'hombre',
   description: 'Cuenta en alemán qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A1,

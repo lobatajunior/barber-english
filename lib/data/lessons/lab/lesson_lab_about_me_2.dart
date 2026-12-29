@@ -18,6 +18,7 @@ import '../../../models/lesson.dart';
 const labLessonAboutMe2 = Lesson(
   id: 9,
   title: 'About me 2',
+  voz: 'hombre',
   description: 'Cuenta qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A2,

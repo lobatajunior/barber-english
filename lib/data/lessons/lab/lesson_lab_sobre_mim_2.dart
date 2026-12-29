@@ -19,6 +19,7 @@ import '../../../models/lesson.dart';
 const labLessonSobreMim2 = Lesson(
   id: 15,
   title: 'Sobre mim 2',
+  voz: 'hombre',
   description: 'Cuenta en portugués qué te gusta y cómo vives',
   emoji: '💬',
   level: Level.A1,

@@ -18,6 +18,7 @@ import '../../../models/lesson.dart';
 const labLessonAProposDeMoi1 = Lesson(
   id: 12,
   title: 'À propos de moi 1',
+  voz: 'hombre',
   description: 'Preséntate en francés: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A1,

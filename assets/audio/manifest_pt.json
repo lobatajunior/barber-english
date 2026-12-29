@@ -1,0 +1,1047 @@
+{
+  "idioma": "pt",
+  "languageCode": "pt-BR",
+  "speakingRate": 0.9,
+  "voces": {
+    "mujer": "pt-BR-Chirp3-HD-Kore",
+    "hombre": "pt-BR-Chirp3-HD-Fenrir"
+  },
+  "audios": [
+    {
+      "id": "0942da2e4705c4c3",
+      "texto": "Meu nome é Junior.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Meu nome é Junior."
+    },
+    {
+      "id": "7423c4b1ec57a68f",
+      "texto": "Tenho trinta e seis anos.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Tenho trinta e seis anos."
+    },
+    {
+      "id": "31f0731624b7bdfc",
+      "texto": "Sou venezuelano.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Sou venezuelano."
+    },
+    {
+      "id": "d354938c5ec2190a",
+      "texto": "Moro em Barcelona.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Moro em Barcelona."
+    },
+    {
+      "id": "8ccc773c5b03a55c",
+      "texto": "Trabalho como barbeiro.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Trabalho como barbeiro."
+    },
+    {
+      "id": "f6d2ab3f1d8b0889",
+      "texto": "Meu nome é Junior",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Meu nome é Junior"
+    },
+    {
+      "id": "565d1b58db9aabd2",
+      "texto": "Moro em Barcelona",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Moro em Barcelona"
+    },
+    {
+      "id": "e3cc7f2506bc60a0",
+      "texto": "Trabalho como barbeiro",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Trabalho como barbeiro"
+    },
+    {
+      "id": "b8a8a03c5a36e9ab",
+      "texto": "Sou venezuelano",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Sou venezuelano"
+    },
+    {
+      "id": "91126e4f6b24046c",
+      "texto": "Tenho trinta e seis anos",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Tenho trinta e seis anos"
+    },
+    {
+      "id": "2d00c025d990e81a",
+      "texto": "Junior",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Junior"
+    },
+    {
+      "id": "99bfd50f49bd2765",
+      "texto": "é",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "é"
+    },
+    {
+      "id": "f1ce5954d9e0aa3b",
+      "texto": "nome",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "nome"
+    },
+    {
+      "id": "6b540e16fd78b2bc",
+      "texto": "Meu",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Meu"
+    },
+    {
+      "id": "dd5bea5e040fd9a0",
+      "texto": "anos",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "anos"
+    },
+    {
+      "id": "9df614005436c5f3",
+      "texto": "seis",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "seis"
+    },
+    {
+      "id": "ab1a97dd49dc75e2",
+      "texto": "e",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "e"
+    },
+    {
+      "id": "3dbe33f2bcc35f0f",
+      "texto": "trinta",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "trinta"
+    },
+    {
+      "id": "9833e0d31b37eae5",
+      "texto": "Tenho",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Tenho"
+    },
+    {
+      "id": "f063b12bba72a28c",
+      "texto": "venezuelano",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "venezuelano"
+    },
+    {
+      "id": "179c7d72c04700f5",
+      "texto": "Sou",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Sou"
+    },
+    {
+      "id": "28ccf5ea36faf12c",
+      "texto": "Barcelona",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Barcelona"
+    },
+    {
+      "id": "284e7799904c398b",
+      "texto": "em",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "em"
+    },
+    {
+      "id": "44fb4b36e58ad01a",
+      "texto": "Moro",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Moro"
+    },
+    {
+      "id": "b32af9d6e40603ac",
+      "texto": "barbeiro",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "barbeiro"
+    },
+    {
+      "id": "6791afac5708122a",
+      "texto": "como",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "como"
+    },
+    {
+      "id": "7de7f3ecd754b7dd",
+      "texto": "Trabalho",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Trabalho"
+    },
+    {
+      "id": "1d944042e8634f5c",
+      "texto": "Meu nome é Junior, tenho trinta e seis anos, sou venezuelano e moro em Barcelona.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Meu nome é Junior, tenho trinta e seis anos, sou venezuelano e moro em Barcelona."
+    },
+    {
+      "id": "97a5de05e463bdfe",
+      "texto": "Sou venezuelano e moro em Barcelona. Trabalho como barbeiro.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Sou venezuelano e moro em Barcelona. Trabalho como barbeiro."
+    },
+    {
+      "id": "e54c4aa41f70383f",
+      "texto": "Amo dançar salsa e bachata.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Amo dançar salsa e bachata."
+    },
+    {
+      "id": "edba9cefde0ce5a4",
+      "texto": "Gosto de conhecer pessoas novas.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Gosto de conhecer pessoas novas."
+    },
+    {
+      "id": "1107eb373c01343a",
+      "texto": "Todos os dias treino meu corpo e mente.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Todos os dias treino meu corpo e mente."
+    },
+    {
+      "id": "514120a4b98dbb57",
+      "texto": "Converso com Deus.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Converso com Deus."
+    },
+    {
+      "id": "92bfa06760099761",
+      "texto": "Busco me superar ajudando os outros.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Busco me superar ajudando os outros."
+    },
+    {
+      "id": "080ae1b08506d10a",
+      "texto": "Amo comer bem e compartilhar sorrisos.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Amo comer bem e compartilhar sorrisos."
+    },
+    {
+      "id": "d100a6900246a3e2",
+      "texto": "bachata",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "bachata"
+    },
+    {
+      "id": "d099b135bc006f4b",
+      "texto": "salsa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "salsa"
+    },
+    {
+      "id": "5992617994257c57",
+      "texto": "dançar",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "dançar"
+    },
+    {
+      "id": "5f80f88533ecdd16",
+      "texto": "Amo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Amo"
+    },
+    {
+      "id": "272f044fef8876ee",
+      "texto": "Amo dançar salsa e bachata",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Amo dançar salsa e bachata"
+    },
+    {
+      "id": "a19729e77fecb188",
+      "texto": "novas",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "novas"
+    },
+    {
+      "id": "163825f3a525cd5c",
+      "texto": "pessoas",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "pessoas"
+    },
+    {
+      "id": "3d651bde08b1a5a6",
+      "texto": "conhecer",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "conhecer"
+    },
+    {
+      "id": "9f76392fbf91b124",
+      "texto": "de",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "de"
+    },
+    {
+      "id": "23811a8a22ac96c0",
+      "texto": "Gosto",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Gosto"
+    },
+    {
+      "id": "e99cea0eae338702",
+      "texto": "Gosto de conhecer pessoas novas",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Gosto de conhecer pessoas novas"
+    },
+    {
+      "id": "905c609a7a74587d",
+      "texto": "mente",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "mente"
+    },
+    {
+      "id": "2f5b465eba3e5322",
+      "texto": "corpo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "corpo"
+    },
+    {
+      "id": "7910c522f103f59a",
+      "texto": "meu",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "meu"
+    },
+    {
+      "id": "32b712731857573a",
+      "texto": "treino",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "treino"
+    },
+    {
+      "id": "d9d772218954bde2",
+      "texto": "dias",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "dias"
+    },
+    {
+      "id": "70788a5bb3c0257e",
+      "texto": "os",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "os"
+    },
+    {
+      "id": "f13cea6dcadee5f8",
+      "texto": "Todos",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Todos"
+    },
+    {
+      "id": "aa7618d0507ddddc",
+      "texto": "Todos os dias treino meu corpo e mente",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Todos os dias treino meu corpo e mente"
+    },
+    {
+      "id": "4a141ffef49ca8ec",
+      "texto": "Deus",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Deus"
+    },
+    {
+      "id": "7342a8962a7ecfa7",
+      "texto": "com",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "com"
+    },
+    {
+      "id": "0e365d70e181d605",
+      "texto": "Converso",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Converso"
+    },
+    {
+      "id": "56c3851a66c6b344",
+      "texto": "Converso com Deus",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Converso com Deus"
+    },
+    {
+      "id": "7b729d9645a227e4",
+      "texto": "outros",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "outros"
+    },
+    {
+      "id": "db379116acf1cf8e",
+      "texto": "ajudando",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "ajudando"
+    },
+    {
+      "id": "385b6b82308796bd",
+      "texto": "superar",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "superar"
+    },
+    {
+      "id": "f077619f173ce88d",
+      "texto": "me",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "me"
+    },
+    {
+      "id": "3dde2b5a62d2c370",
+      "texto": "Busco",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Busco"
+    },
+    {
+      "id": "96543d86d9d8b7e1",
+      "texto": "Busco me superar ajudando os outros",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Busco me superar ajudando os outros"
+    },
+    {
+      "id": "af11fc1ea057187b",
+      "texto": "sorrisos",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "sorrisos"
+    },
+    {
+      "id": "a0f48b36dce96ddc",
+      "texto": "compartilhar",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "compartilhar"
+    },
+    {
+      "id": "b09ea2b7abafcd3a",
+      "texto": "bem",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "bem"
+    },
+    {
+      "id": "ee9a83f6c6305797",
+      "texto": "comer",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "comer"
+    },
+    {
+      "id": "8d50c2e0bf08a16f",
+      "texto": "Amo comer bem e compartilhar sorrisos",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Amo comer bem e compartilhar sorrisos"
+    },
+    {
+      "id": "d1fc46371f71c077",
+      "texto": "Amo dançar salsa e bachata, e gosto de conhecer pessoas novas.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Amo dançar salsa e bachata, e gosto de conhecer pessoas novas."
+    },
+    {
+      "id": "acfa136cfc0def85",
+      "texto": "Todos os dias treino meu corpo e mente, converso com Deus e busco me superar ajudando os outros.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Todos os dias treino meu corpo e mente, converso com Deus e busco me superar ajudando os outros."
+    },
+    {
+      "id": "90c7c7cb2be1693d",
+      "texto": "Começo o dia às oito e quinze.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Começo o dia às oito e quinze."
+    },
+    {
+      "id": "8d40fcf3d8021c23",
+      "texto": "Começo o dia com gratidão.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Começo o dia com gratidão."
+    },
+    {
+      "id": "5d9683f249855a98",
+      "texto": "Caminho até o ponto de ônibus.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Caminho até o ponto de ônibus."
+    },
+    {
+      "id": "19fead401362701e",
+      "texto": "Aproveito a brisa da manhã.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Aproveito a brisa da manhã."
+    },
+    {
+      "id": "5282650ccf162f5b",
+      "texto": "Converso com meus clientes em inglês e espanhol.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Converso com meus clientes em inglês e espanhol."
+    },
+    {
+      "id": "e3593fd107da1076",
+      "texto": "No intervalo eu medito e rezo.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "No intervalo eu medito e rezo."
+    },
+    {
+      "id": "547b302110196f19",
+      "texto": "quinze",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "quinze"
+    },
+    {
+      "id": "6c040218d91e561f",
+      "texto": "oito",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "oito"
+    },
+    {
+      "id": "f0d4d04c4878dfae",
+      "texto": "às",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "às"
+    },
+    {
+      "id": "1616f9cdfe4d5534",
+      "texto": "dia",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "dia"
+    },
+    {
+      "id": "7e7d30bfa1d28bde",
+      "texto": "o",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "o"
+    },
+    {
+      "id": "4282c6d563c13d76",
+      "texto": "Começo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Começo"
+    },
+    {
+      "id": "c1ad519ab3d48312",
+      "texto": "Começo o dia às oito e quinze",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Começo o dia às oito e quinze"
+    },
+    {
+      "id": "af3752368357be6a",
+      "texto": "gratidão",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "gratidão"
+    },
+    {
+      "id": "19ec3cbb289b9506",
+      "texto": "Começo o dia com gratidão",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Começo o dia com gratidão"
+    },
+    {
+      "id": "2ae880cd47611b41",
+      "texto": "ônibus",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "ônibus"
+    },
+    {
+      "id": "544a0b7154948a4a",
+      "texto": "ponto",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "ponto"
+    },
+    {
+      "id": "5c703f7e900d66e3",
+      "texto": "até",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "até"
+    },
+    {
+      "id": "2c29196c93a2fcad",
+      "texto": "Caminho",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Caminho"
+    },
+    {
+      "id": "d7b12891ae7cb432",
+      "texto": "Caminho até o ponto de ônibus",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Caminho até o ponto de ônibus"
+    },
+    {
+      "id": "b4a9a996fc53e2df",
+      "texto": "manhã",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "manhã"
+    },
+    {
+      "id": "dfac4b07b736be6a",
+      "texto": "da",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "da"
+    },
+    {
+      "id": "2a55eb6ce73eec8f",
+      "texto": "brisa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "brisa"
+    },
+    {
+      "id": "01ff1316eb11201c",
+      "texto": "a",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "a"
+    },
+    {
+      "id": "589227bb68b7dce3",
+      "texto": "Aproveito",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Aproveito"
+    },
+    {
+      "id": "2baff8dcf8f6f86b",
+      "texto": "Aproveito a brisa da manhã",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Aproveito a brisa da manhã"
+    },
+    {
+      "id": "e385cd5f47c400d5",
+      "texto": "espanhol",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "espanhol"
+    },
+    {
+      "id": "60ce804c478ec4f9",
+      "texto": "inglês",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "inglês"
+    },
+    {
+      "id": "da2f673aefd0e87a",
+      "texto": "clientes",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "clientes"
+    },
+    {
+      "id": "b98f22f9f48ead6d",
+      "texto": "meus",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "meus"
+    },
+    {
+      "id": "49e62de23424eccb",
+      "texto": "Converso com meus clientes em inglês e espanhol",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Converso com meus clientes em inglês e espanhol"
+    },
+    {
+      "id": "a79bbcab0b6c0e79",
+      "texto": "rezo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "rezo"
+    },
+    {
+      "id": "154929be93dfe368",
+      "texto": "medito",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "medito"
+    },
+    {
+      "id": "b016b8c264bd3557",
+      "texto": "eu",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "eu"
+    },
+    {
+      "id": "5aa7c427b3ecb4a8",
+      "texto": "intervalo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "intervalo"
+    },
+    {
+      "id": "4d44d4e08f96052b",
+      "texto": "No",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "No"
+    },
+    {
+      "id": "8b423430f7b167ed",
+      "texto": "No intervalo eu medito e rezo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "No intervalo eu medito e rezo"
+    },
+    {
+      "id": "abacf672aee4c37b",
+      "texto": "Começo o dia às oito e quinze. Começo o dia com gratidão.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Começo o dia às oito e quinze. Começo o dia com gratidão."
+    },
+    {
+      "id": "9b56e25c2340ce59",
+      "texto": "Caminho até o ponto de ônibus. Aproveito a brisa da manhã.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Caminho até o ponto de ônibus. Aproveito a brisa da manhã."
+    },
+    {
+      "id": "dbdecfdb13389bfb",
+      "texto": "Converso com meus clientes em inglês e espanhol. No intervalo eu medito e rezo.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Converso com meus clientes em inglês e espanhol. No intervalo eu medito e rezo."
+    },
+    {
+      "id": "470be7e66fb33de5",
+      "texto": "Escuto boa música.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Escuto boa música."
+    },
+    {
+      "id": "245650c65af6684e",
+      "texto": "Vou para a aula de salsa.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Vou para a aula de salsa."
+    },
+    {
+      "id": "7c13d76a275ae9ef",
+      "texto": "Faço um treino intenso de peito e ombros.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Faço um treino intenso de peito e ombros."
+    },
+    {
+      "id": "d9ab7202b1238c09",
+      "texto": "Chego em casa e tomo um suco fresco.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Chego em casa e tomo um suco fresco."
+    },
+    {
+      "id": "ea8fa86844279c52",
+      "texto": "Como uma arepa saborosa.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Como uma arepa saborosa."
+    },
+    {
+      "id": "ee92214e55894b5e",
+      "texto": "Depois descanso.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Depois descanso."
+    },
+    {
+      "id": "50a703c413502a60",
+      "texto": "música",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "música"
+    },
+    {
+      "id": "1a25257b74974373",
+      "texto": "boa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "boa"
+    },
+    {
+      "id": "f4018adad97a6734",
+      "texto": "Escuto",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Escuto"
+    },
+    {
+      "id": "1c5dc461d3f0786d",
+      "texto": "Escuto boa música",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Escuto boa música"
+    },
+    {
+      "id": "2f527d6f5a2d4d0e",
+      "texto": "aula",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "aula"
+    },
+    {
+      "id": "3a10fceab914e88a",
+      "texto": "para",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "para"
+    },
+    {
+      "id": "cd5d38f1162b14b3",
+      "texto": "Vou",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Vou"
+    },
+    {
+      "id": "d08d91cc54895a8c",
+      "texto": "Vou para a aula de salsa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Vou para a aula de salsa"
+    },
+    {
+      "id": "7d33881c8c8d777d",
+      "texto": "ombros",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "ombros"
+    },
+    {
+      "id": "a99949dd72795522",
+      "texto": "peito",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "peito"
+    },
+    {
+      "id": "000fad5f5fc626fb",
+      "texto": "intenso",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "intenso"
+    },
+    {
+      "id": "58e118257f7179e6",
+      "texto": "um",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "um"
+    },
+    {
+      "id": "3a661ea3c21fa625",
+      "texto": "Faço",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Faço"
+    },
+    {
+      "id": "268fc7fa87140ad4",
+      "texto": "Faço um treino intenso de peito e ombros",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Faço um treino intenso de peito e ombros"
+    },
+    {
+      "id": "b61ed21b547aa161",
+      "texto": "fresco",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "fresco"
+    },
+    {
+      "id": "5aaa28b4b3f2d41c",
+      "texto": "suco",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "suco"
+    },
+    {
+      "id": "7cb860155f52bd96",
+      "texto": "tomo",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "tomo"
+    },
+    {
+      "id": "accc129615d4c2b7",
+      "texto": "casa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "casa"
+    },
+    {
+      "id": "b92ac911b6afc545",
+      "texto": "Chego",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Chego"
+    },
+    {
+      "id": "a30b3fddec509156",
+      "texto": "Chego em casa e tomo um suco fresco",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Chego em casa e tomo um suco fresco"
+    },
+    {
+      "id": "eeec30dfee9573b1",
+      "texto": "saborosa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "saborosa"
+    },
+    {
+      "id": "7bbf833b7672a593",
+      "texto": "arepa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "arepa"
+    },
+    {
+      "id": "80b982070844db1d",
+      "texto": "uma",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "uma"
+    },
+    {
+      "id": "a8b9ed6102c75dcf",
+      "texto": "Como",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Como"
+    },
+    {
+      "id": "faaffe18e632984a",
+      "texto": "Como uma arepa saborosa",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Como uma arepa saborosa"
+    },
+    {
+      "id": "024a5a20722b78c8",
+      "texto": "descanso",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "descanso"
+    },
+    {
+      "id": "f0f285dc29c4b7ba",
+      "texto": "Depois",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Depois"
+    },
+    {
+      "id": "671ecdf0d1ea9548",
+      "texto": "Depois descanso",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Depois descanso"
+    },
+    {
+      "id": "f89fca78ec57fbf7",
+      "texto": "Escuto boa música. Vou para a aula de salsa.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Escuto boa música. Vou para a aula de salsa."
+    },
+    {
+      "id": "a31226b60e1c4f36",
+      "texto": "Faço um treino intenso de peito e ombros. Chego em casa e tomo um suco fresco.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Faço um treino intenso de peito e ombros. Chego em casa e tomo um suco fresco."
+    },
+    {
+      "id": "856693d799c1845b",
+      "texto": "Como uma arepa saborosa. Depois descanso.",
+      "voz": "hombre",
+      "vozApi": "pt-BR-Chirp3-HD-Fenrir",
+      "textoVoz": "Como uma arepa saborosa. Depois descanso."
+    }
+  ]
+}

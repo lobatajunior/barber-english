@@ -18,6 +18,7 @@ import '../../../models/lesson.dart';
 const labLessonSuDiMe1 = Lesson(
   id: 10,
   title: 'Su di me 1',
+  voz: 'hombre',
   description: 'Preséntate en italiano: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A1,

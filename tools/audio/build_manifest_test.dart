@@ -1,7 +1,8 @@
-// Inventario de los textos hablados de las lecciones de INGLÉS de
-// 'Mi estudio' → assets/audio/manifest_en.json.
+// Inventario de los textos hablados de las lecciones de 'Mi estudio' →
+// assets/audio/manifest_<idioma>.json (en, it, fr, pt, de).
 //
-//   flutter test tools/audio/build_manifest_test.dart
+//   flutter test tools/audio/build_manifest_test.dart                 todos
+//   flutter test tools/audio/build_manifest_test.dart --dart-define=IDIOMA=it
 //
 // (Se ejecuta con `flutter test` porque los datos de las lecciones importan
 // Flutter.) Las reglas (qué suena y con qué voz) están en
@@ -13,15 +14,22 @@ import 'package:barber_english/data/lessons/lab/lab_data.dart';
 import 'package:barber_english/services/audios_grabados.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+const _idioma = String.fromEnvironment('IDIOMA');
+
 void main() {
-  test('genera assets/audio/manifest_en.json', () {
-    final entradas = entradasManifiesto(labLessons);
-    File(kManifestAsset).writeAsStringSync('${manifiestoJson(entradas)}\n');
-    final puck = entradas.where((e) => e.voz == kVozPuck).length;
-    final chars = entradas.fold<int>(0, (n, e) => n + e.textoVoz.length);
-    // ignore: avoid_print
-    print('Manifiesto: ${entradas.length} audios '
-        '(${entradas.length - puck} leda, $puck puck), $chars caracteres');
-    expect(entradas, isNotEmpty);
-  });
+  final idiomas = _idioma.isEmpty ? kVocesAudio.keys.toList() : [_idioma];
+  for (final idioma in idiomas) {
+    test('genera ${manifestAsset(idioma)}', () {
+      expect(kVocesAudio, contains(idioma), reason: 'idioma sin voces');
+      final entradas = entradasManifiesto(labLessons, idioma);
+      File(manifestAsset(idioma))
+          .writeAsStringSync('${manifiestoJson(idioma, entradas)}\n');
+      final hombre = entradas.where((e) => e.voz == kVozHombre).length;
+      final chars = entradas.fold<int>(0, (n, e) => n + e.textoVoz.length);
+      // ignore: avoid_print
+      print('$idioma: ${entradas.length} audios (${entradas.length - hombre} '
+          'mujer, $hombre hombre), $chars caracteres');
+      expect(entradas, isNotEmpty);
+    });
+  }
 }

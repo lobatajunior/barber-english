@@ -78,23 +78,26 @@ class SpeechService {
   Stream<void> get onPlayComplete =>
       kIsWeb ? _webCompleteController.stream : _player.onPlayerComplete;
 
-  /// Audios grabados de 'Mi estudio' en inglés (audios_grabados.dart).
+  /// Audios grabados de 'Mi estudio' (audios_grabados.dart).
   final AudiosGrabados audios = AudiosGrabados();
-  static Future<String>? _manifiesto;
+  static final Map<String, Future<String>> _manifiestos = {};
 
-  /// Al abrir una lección (ExerciseScreen). Solo con [lab] y en inglés se
-  /// usan los mp3 grabados; precarga los de la lección sin bloquear.
+  /// Al abrir una lección (ExerciseScreen). Solo con [lab] y en un idioma con
+  /// audios se usan los mp3 grabados, con la voz de esa lección; precarga
+  /// los de la lección sin bloquear.
   void abrirLeccion(Lesson lesson, {required bool lab}) {
-    audios.abrirLeccion(lab: lab, idioma: lesson.idioma);
+    audios.abrirLeccion(lesson, lab: lab);
     if (!audios.activo) return;
-    final cargar = _manifiesto ??= rootBundle.loadString(kManifestAsset);
+    final idioma = lesson.idioma;
+    final cargar = _manifiestos[idioma] ??=
+        rootBundle.loadString(manifestAsset(idioma));
     cargar.then((json) {
-      if (!audios.cargado) audios.cargar(json);
+      if (!audios.cargado(idioma)) audios.cargar(idioma, json);
       if (kIsWeb && audios.activo) {
         preloadAssetsOnWeb(audios.assetsDeLeccion(lesson));
       }
     }).catchError((Object _) {
-      _manifiesto = null; // sin manifiesto: la voz de siempre
+      _manifiestos.remove(idioma); // sin manifiesto: la voz de siempre
     });
   }
 
@@ -106,7 +109,7 @@ class SpeechService {
 
   Future<void> speak(String text) async {
     if (audios.assetPara(text, idioma) != null) {
-      // Mi estudio en inglés: el mp3 grabado; si falla, la voz de siempre.
+      // Mi estudio: el mp3 grabado; si falla, la voz de siempre.
       // Sin await antes de reproducir (Safari en iPhone).
       audios.decir(text, idioma,
           mp3: kIsWeb ? playAssetOnWeb : _reproducirAssetNativo,

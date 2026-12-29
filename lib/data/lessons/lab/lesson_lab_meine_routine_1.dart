@@ -19,6 +19,7 @@ import '../../../models/lesson.dart';
 const labLessonMeineRoutine1 = Lesson(
   id: 26,
   title: 'Meine Routine 1',
+  voz: 'hombre',
   description: 'Cuenta en alemán cómo empieza tu día',
   emoji: '⏰',
   level: Level.A1,

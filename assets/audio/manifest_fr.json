@@ -1,0 +1,1061 @@
+{
+  "idioma": "fr",
+  "languageCode": "fr-FR",
+  "speakingRate": 0.9,
+  "voces": {
+    "mujer": "fr-FR-Chirp3-HD-Leda",
+    "hombre": "fr-FR-Chirp3-HD-Charon"
+  },
+  "audios": [
+    {
+      "id": "878b91e9ec43efed",
+      "texto": "Je m'appelle Junior.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je m'appelle Junior."
+    },
+    {
+      "id": "796b75f9e8c5663f",
+      "texto": "J'ai trente-six ans.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'ai trente-six ans."
+    },
+    {
+      "id": "071522be04b8b761",
+      "texto": "Je suis vénézuélien.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je suis vénézuélien."
+    },
+    {
+      "id": "fd686f1eedaad736",
+      "texto": "J'habite à Barcelone.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'habite à Barcelone."
+    },
+    {
+      "id": "165638ad83384f95",
+      "texto": "Je travaille comme barbier.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je travaille comme barbier."
+    },
+    {
+      "id": "af5d13995834772c",
+      "texto": "Je m'appelle Junior",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je m'appelle Junior"
+    },
+    {
+      "id": "8cb67d3ab5177bca",
+      "texto": "J'habite à Barcelone",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'habite à Barcelone"
+    },
+    {
+      "id": "946f94b909f6b774",
+      "texto": "Je travaille comme barbier",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je travaille comme barbier"
+    },
+    {
+      "id": "885119503559ca7a",
+      "texto": "Je suis vénézuélien",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je suis vénézuélien"
+    },
+    {
+      "id": "984f9e656a53ecf0",
+      "texto": "J'ai trente-six ans",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'ai trente-six ans"
+    },
+    {
+      "id": "7bedd47ec6af61bd",
+      "texto": "Junior",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Junior"
+    },
+    {
+      "id": "d69f06f0dbfcfb6f",
+      "texto": "m'appelle",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "m'appelle"
+    },
+    {
+      "id": "c339253c7a197b62",
+      "texto": "Je",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je"
+    },
+    {
+      "id": "9db59d1350778e97",
+      "texto": "ans",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "ans"
+    },
+    {
+      "id": "5c762a64d2d3f790",
+      "texto": "trente-six",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "trente-six"
+    },
+    {
+      "id": "785cf842561487a9",
+      "texto": "J'ai",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'ai"
+    },
+    {
+      "id": "893718a4b4dfb0e9",
+      "texto": "vénézuélien",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "vénézuélien"
+    },
+    {
+      "id": "3d146a7b28f96499",
+      "texto": "suis",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "suis"
+    },
+    {
+      "id": "e1283047978aca19",
+      "texto": "Barcelone",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Barcelone"
+    },
+    {
+      "id": "bf623c17d646ad49",
+      "texto": "à",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "à"
+    },
+    {
+      "id": "9735413b3a6cff2b",
+      "texto": "J'habite",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'habite"
+    },
+    {
+      "id": "fea4a133e17f0e96",
+      "texto": "barbier",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "barbier"
+    },
+    {
+      "id": "d058dc4b40e1d399",
+      "texto": "comme",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "comme"
+    },
+    {
+      "id": "6abdfa02ec6b118d",
+      "texto": "travaille",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "travaille"
+    },
+    {
+      "id": "9932cdf29866043d",
+      "texto": "Je m'appelle Junior, j'ai trente-six ans, je suis vénézuélien et j'habite à Barcelone.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je m'appelle Junior, j'ai trente-six ans, je suis vénézuélien et j'habite à Barcelone."
+    },
+    {
+      "id": "efb2aa734f44e42a",
+      "texto": "Je suis vénézuélien et j'habite à Barcelone. Je travaille comme barbier.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je suis vénézuélien et j'habite à Barcelone. Je travaille comme barbier."
+    },
+    {
+      "id": "4d556ae91e329694",
+      "texto": "J'adore danser la salsa et la bachata.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'adore danser la salsa et la bachata."
+    },
+    {
+      "id": "5dfdca62b6950721",
+      "texto": "J'aime rencontrer de nouvelles personnes.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'aime rencontrer de nouvelles personnes."
+    },
+    {
+      "id": "15dbb2553e8ebbf6",
+      "texto": "Chaque jour j'entraîne mon corps et mon esprit.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Chaque jour j'entraîne mon corps et mon esprit."
+    },
+    {
+      "id": "a8c93b31ae5af693",
+      "texto": "Je parle à Dieu.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je parle à Dieu."
+    },
+    {
+      "id": "aaded3af64733a99",
+      "texto": "Je cherche à me surpasser en aidant les autres.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je cherche à me surpasser en aidant les autres."
+    },
+    {
+      "id": "36b52d3033f94235",
+      "texto": "J'adore bien manger et partager des sourires.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'adore bien manger et partager des sourires."
+    },
+    {
+      "id": "6c6b1ede86a0138e",
+      "texto": "bachata",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "bachata"
+    },
+    {
+      "id": "0efb689112639815",
+      "texto": "la",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "la"
+    },
+    {
+      "id": "f0500dbe1d93742c",
+      "texto": "et",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "et"
+    },
+    {
+      "id": "6bcd00254b736db7",
+      "texto": "salsa",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "salsa"
+    },
+    {
+      "id": "c4679c4e2d812a34",
+      "texto": "danser",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "danser"
+    },
+    {
+      "id": "d52bed218d1625c2",
+      "texto": "J'adore",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'adore"
+    },
+    {
+      "id": "56811668a488224b",
+      "texto": "J'adore danser la salsa et la bachata",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'adore danser la salsa et la bachata"
+    },
+    {
+      "id": "e66f46a7d1b52b08",
+      "texto": "personnes",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "personnes"
+    },
+    {
+      "id": "4b3370c908cf621f",
+      "texto": "nouvelles",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "nouvelles"
+    },
+    {
+      "id": "1c64408a44319b41",
+      "texto": "de",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "de"
+    },
+    {
+      "id": "8d341bcc60634321",
+      "texto": "rencontrer",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "rencontrer"
+    },
+    {
+      "id": "1dd51a011fb30c13",
+      "texto": "J'aime",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'aime"
+    },
+    {
+      "id": "83828cd4470ff317",
+      "texto": "J'aime rencontrer de nouvelles personnes",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'aime rencontrer de nouvelles personnes"
+    },
+    {
+      "id": "4f8b198768395da7",
+      "texto": "esprit",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "esprit"
+    },
+    {
+      "id": "bee8921c2792bf19",
+      "texto": "mon",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "mon"
+    },
+    {
+      "id": "74484df76c83b7f7",
+      "texto": "corps",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "corps"
+    },
+    {
+      "id": "c422e3cae97cb5a6",
+      "texto": "j'entraîne",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "j'entraîne"
+    },
+    {
+      "id": "09b0dd3545570e5f",
+      "texto": "jour",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "jour"
+    },
+    {
+      "id": "32351fdda7feccec",
+      "texto": "Chaque",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Chaque"
+    },
+    {
+      "id": "ec3dd0f8fdb6c919",
+      "texto": "Chaque jour j'entraîne mon corps et mon esprit",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Chaque jour j'entraîne mon corps et mon esprit"
+    },
+    {
+      "id": "b2064b8df39eab4a",
+      "texto": "Dieu",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Dieu"
+    },
+    {
+      "id": "5d688737b5b22422",
+      "texto": "parle",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "parle"
+    },
+    {
+      "id": "1d38163f6e3b6024",
+      "texto": "Je parle à Dieu",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je parle à Dieu"
+    },
+    {
+      "id": "f18967ef5bde4995",
+      "texto": "autres",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "autres"
+    },
+    {
+      "id": "0b97c7e84d2f70de",
+      "texto": "les",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "les"
+    },
+    {
+      "id": "5f0a8e10089a037d",
+      "texto": "aidant",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "aidant"
+    },
+    {
+      "id": "f0eb290eafd625eb",
+      "texto": "en",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "en"
+    },
+    {
+      "id": "63c0a7b016af052c",
+      "texto": "surpasser",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "surpasser"
+    },
+    {
+      "id": "838ad8e5128de24c",
+      "texto": "me",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "me"
+    },
+    {
+      "id": "781d11c8c72edc84",
+      "texto": "cherche",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "cherche"
+    },
+    {
+      "id": "45b5e58b6740759f",
+      "texto": "Je cherche à me surpasser en aidant les autres",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je cherche à me surpasser en aidant les autres"
+    },
+    {
+      "id": "1bbb2d3a5c0b7f3f",
+      "texto": "sourires",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "sourires"
+    },
+    {
+      "id": "5ae527497cf0c41f",
+      "texto": "des",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "des"
+    },
+    {
+      "id": "a8b9cf40b9758c9a",
+      "texto": "partager",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "partager"
+    },
+    {
+      "id": "6392b025284e65b8",
+      "texto": "manger",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "manger"
+    },
+    {
+      "id": "70808fba69d48bdc",
+      "texto": "bien",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "bien"
+    },
+    {
+      "id": "6e0adf0dd5adea9a",
+      "texto": "J'adore bien manger et partager des sourires",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'adore bien manger et partager des sourires"
+    },
+    {
+      "id": "79615676a1aefbed",
+      "texto": "J'adore danser la salsa et la bachata, et j'aime rencontrer de nouvelles personnes.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'adore danser la salsa et la bachata, et j'aime rencontrer de nouvelles personnes."
+    },
+    {
+      "id": "06e2e0c22dd7c4a0",
+      "texto": "Chaque jour, j'entraîne mon corps et mon esprit, je parle à Dieu et je cherche à me surpasser en aidant les autres.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Chaque jour, j'entraîne mon corps et mon esprit, je parle à Dieu et je cherche à me surpasser en aidant les autres."
+    },
+    {
+      "id": "7b81ed9db7b6793b",
+      "texto": "Je commence ma journée à huit heures et quart.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je commence ma journée à huit heures et quart."
+    },
+    {
+      "id": "73da517d2b214731",
+      "texto": "Je commence ma journée avec gratitude.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je commence ma journée avec gratitude."
+    },
+    {
+      "id": "fd759b840434f770",
+      "texto": "Je marche jusqu'à l'arrêt de bus.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je marche jusqu'à l'arrêt de bus."
+    },
+    {
+      "id": "c3d8e59914ce7fa8",
+      "texto": "J'apprécie la brise du matin.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'apprécie la brise du matin."
+    },
+    {
+      "id": "81a839ed8d7997a0",
+      "texto": "Je parle avec mes clients en anglais et en espagnol.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je parle avec mes clients en anglais et en espagnol."
+    },
+    {
+      "id": "afd5a19c142b0f5d",
+      "texto": "Pendant ma pause je médite et je prie.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Pendant ma pause je médite et je prie."
+    },
+    {
+      "id": "55f8f8a95c5cb5c5",
+      "texto": "quart",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "quart"
+    },
+    {
+      "id": "f3719e46982ded25",
+      "texto": "heures",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "heures"
+    },
+    {
+      "id": "e032c4c82bdf9188",
+      "texto": "huit",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "huit"
+    },
+    {
+      "id": "079bf0cc54029eea",
+      "texto": "journée",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "journée"
+    },
+    {
+      "id": "87ad461cd5eecbe4",
+      "texto": "ma",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "ma"
+    },
+    {
+      "id": "5b7e4156f82bb2f4",
+      "texto": "commence",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "commence"
+    },
+    {
+      "id": "866e8d50555132ae",
+      "texto": "Je commence ma journée à huit heures et quart",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je commence ma journée à huit heures et quart"
+    },
+    {
+      "id": "45d6274c43fa4a68",
+      "texto": "gratitude",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "gratitude"
+    },
+    {
+      "id": "ba9a39a0efa6bbf8",
+      "texto": "avec",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "avec"
+    },
+    {
+      "id": "6f75d493ec4464d5",
+      "texto": "Je commence ma journée avec gratitude",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je commence ma journée avec gratitude"
+    },
+    {
+      "id": "db7d140e1d575766",
+      "texto": "bus",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "bus"
+    },
+    {
+      "id": "5c8f5aac97e337d3",
+      "texto": "l'arrêt",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "l'arrêt"
+    },
+    {
+      "id": "fe8d877ca66d948c",
+      "texto": "jusqu'à",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "jusqu'à"
+    },
+    {
+      "id": "c11ae8a7d4c9dacf",
+      "texto": "marche",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "marche"
+    },
+    {
+      "id": "85412411eca3f743",
+      "texto": "Je marche jusqu'à l'arrêt de bus",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je marche jusqu'à l'arrêt de bus"
+    },
+    {
+      "id": "767dcd998ee71c29",
+      "texto": "matin",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "matin"
+    },
+    {
+      "id": "76bc3ac4eb63320b",
+      "texto": "du",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "du"
+    },
+    {
+      "id": "5a3577908b676e7c",
+      "texto": "brise",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "brise"
+    },
+    {
+      "id": "bd77fbc25c032f4d",
+      "texto": "J'apprécie",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'apprécie"
+    },
+    {
+      "id": "5e25105fe0f9e5a4",
+      "texto": "J'apprécie la brise du matin",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'apprécie la brise du matin"
+    },
+    {
+      "id": "b94035f71dbb3b39",
+      "texto": "espagnol",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "espagnol"
+    },
+    {
+      "id": "1e9352b7fd3160ef",
+      "texto": "anglais",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "anglais"
+    },
+    {
+      "id": "cb748b91cb5fc7ed",
+      "texto": "clients",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "clients"
+    },
+    {
+      "id": "65a2089315f1a43e",
+      "texto": "mes",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "mes"
+    },
+    {
+      "id": "16f1ce73e600efe6",
+      "texto": "Je parle avec mes clients en anglais et en espagnol",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je parle avec mes clients en anglais et en espagnol"
+    },
+    {
+      "id": "53d03277057e0546",
+      "texto": "prie",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "prie"
+    },
+    {
+      "id": "e53aee75a0f5508a",
+      "texto": "je",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "je"
+    },
+    {
+      "id": "97d7b7f1ab50d107",
+      "texto": "médite",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "médite"
+    },
+    {
+      "id": "4b211d740b9b6cd6",
+      "texto": "pause",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "pause"
+    },
+    {
+      "id": "cf851ba72c504be7",
+      "texto": "Pendant",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Pendant"
+    },
+    {
+      "id": "1156f93dc1fdfe9c",
+      "texto": "Pendant ma pause je médite et je prie",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Pendant ma pause je médite et je prie"
+    },
+    {
+      "id": "bf227690ae6edd94",
+      "texto": "Je commence ma journée à huit heures et quart. Je commence ma journée avec gratitude.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je commence ma journée à huit heures et quart. Je commence ma journée avec gratitude."
+    },
+    {
+      "id": "af266d6651fdfb2f",
+      "texto": "Je marche jusqu'à l'arrêt de bus. J'apprécie la brise du matin.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je marche jusqu'à l'arrêt de bus. J'apprécie la brise du matin."
+    },
+    {
+      "id": "5a14858975c37a50",
+      "texto": "Je parle avec mes clients en anglais et en espagnol. Pendant ma pause je médite et je prie.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je parle avec mes clients en anglais et en espagnol. Pendant ma pause je médite et je prie."
+    },
+    {
+      "id": "d842e72254951d4d",
+      "texto": "J'écoute de la bonne musique.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'écoute de la bonne musique."
+    },
+    {
+      "id": "a7af2f49f82c1ad4",
+      "texto": "Je vais au cours de salsa.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je vais au cours de salsa."
+    },
+    {
+      "id": "f6b2d526edf5e024",
+      "texto": "Je fais un entraînement intense pour la poitrine et les épaules.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je fais un entraînement intense pour la poitrine et les épaules."
+    },
+    {
+      "id": "373e78870ceeff4c",
+      "texto": "Je rentre à la maison et je bois un jus frais.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je rentre à la maison et je bois un jus frais."
+    },
+    {
+      "id": "1fd7344438770032",
+      "texto": "Je mange une arepa délicieuse.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je mange une arepa délicieuse."
+    },
+    {
+      "id": "46b3fac0e43b7e38",
+      "texto": "Ensuite je me repose.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Ensuite je me repose."
+    },
+    {
+      "id": "bbe2ca6391a61600",
+      "texto": "musique",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "musique"
+    },
+    {
+      "id": "3c4b68849ae42496",
+      "texto": "bonne",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "bonne"
+    },
+    {
+      "id": "c17271daedf114e9",
+      "texto": "J'écoute",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'écoute"
+    },
+    {
+      "id": "3abb702befe14be0",
+      "texto": "J'écoute de la bonne musique",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'écoute de la bonne musique"
+    },
+    {
+      "id": "1896d808637e429c",
+      "texto": "cours",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "cours"
+    },
+    {
+      "id": "395f7dedf2c02dde",
+      "texto": "au",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "au"
+    },
+    {
+      "id": "42f5d9981c9f2099",
+      "texto": "vais",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "vais"
+    },
+    {
+      "id": "e3cebfadb66f15d3",
+      "texto": "Je vais au cours de salsa",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je vais au cours de salsa"
+    },
+    {
+      "id": "8d29a0a2a50c8768",
+      "texto": "épaules",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "épaules"
+    },
+    {
+      "id": "a550177ff015c537",
+      "texto": "poitrine",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "poitrine"
+    },
+    {
+      "id": "ab366f4e286e6d9d",
+      "texto": "pour",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "pour"
+    },
+    {
+      "id": "dbf80ab8a2b47c19",
+      "texto": "intense",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "intense"
+    },
+    {
+      "id": "b6c4b5642a7db2c2",
+      "texto": "entraînement",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "entraînement"
+    },
+    {
+      "id": "fd98b7c34b833a84",
+      "texto": "un",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "un"
+    },
+    {
+      "id": "3d74fc3a85ccb3c3",
+      "texto": "fais",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "fais"
+    },
+    {
+      "id": "d503df7889171338",
+      "texto": "Je fais un entraînement intense pour la poitrine et les épaules",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je fais un entraînement intense pour la poitrine et les épaules"
+    },
+    {
+      "id": "a06e24e8f3beebbd",
+      "texto": "frais",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "frais"
+    },
+    {
+      "id": "ffbd69fd7fde104a",
+      "texto": "jus",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "jus"
+    },
+    {
+      "id": "384e513e82d94c6b",
+      "texto": "bois",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "bois"
+    },
+    {
+      "id": "4a9462e1174ac660",
+      "texto": "maison",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "maison"
+    },
+    {
+      "id": "9d38418bd41907d5",
+      "texto": "rentre",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "rentre"
+    },
+    {
+      "id": "4b5f5b4e005bd0aa",
+      "texto": "Je rentre à la maison et je bois un jus frais",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je rentre à la maison et je bois un jus frais"
+    },
+    {
+      "id": "59ac8ca9b1cb7b2b",
+      "texto": "délicieuse",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "délicieuse"
+    },
+    {
+      "id": "42f7cc9db549b205",
+      "texto": "arepa",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "arepa"
+    },
+    {
+      "id": "9c753e1dc797cc01",
+      "texto": "une",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "une"
+    },
+    {
+      "id": "1f9ea69ae2aa1e6c",
+      "texto": "mange",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "mange"
+    },
+    {
+      "id": "ba00363628b391eb",
+      "texto": "Je mange une arepa délicieuse",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je mange une arepa délicieuse"
+    },
+    {
+      "id": "edb87c9fed0ff41d",
+      "texto": "repose",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "repose"
+    },
+    {
+      "id": "f40f170e4785c581",
+      "texto": "Ensuite",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Ensuite"
+    },
+    {
+      "id": "61f820663d7168e9",
+      "texto": "Ensuite je me repose",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Ensuite je me repose"
+    },
+    {
+      "id": "b8a1b6f8914d134b",
+      "texto": "J'écoute de la bonne musique. Je vais au cours de salsa.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "J'écoute de la bonne musique. Je vais au cours de salsa."
+    },
+    {
+      "id": "32e7628faacf6de4",
+      "texto": "Je fais un entraînement intense pour la poitrine et les épaules. Je rentre à la maison et je bois un jus frais.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je fais un entraînement intense pour la poitrine et les épaules. Je rentre à la maison et je bois un jus frais."
+    },
+    {
+      "id": "c7aa992553091fdf",
+      "texto": "Je mange une arepa délicieuse. Ensuite je me repose.",
+      "voz": "hombre",
+      "vozApi": "fr-FR-Chirp3-HD-Charon",
+      "textoVoz": "Je mange une arepa délicieuse. Ensuite je me repose."
+    }
+  ]
+}

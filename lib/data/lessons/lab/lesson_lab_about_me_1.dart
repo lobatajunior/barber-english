@@ -19,6 +19,7 @@ import '../../../models/lesson.dart';
 const labLessonAboutMe1 = Lesson(
   id: 8,
   title: 'About me 1',
+  voz: 'hombre',
   description: 'Preséntate: nombre, edad, origen y trabajo',
   emoji: '🙋',
   level: Level.A2,

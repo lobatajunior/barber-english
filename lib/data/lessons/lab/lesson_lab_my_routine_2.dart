@@ -19,6 +19,7 @@ import '../../../models/lesson.dart';
 const labLessonMyRoutine2 = Lesson(
   id: 19,
   title: 'My routine 2',
+  voz: 'hombre',
   description: 'Cuenta en inglés qué haces al terminar el día',
   emoji: '🌙',
   level: Level.A2,

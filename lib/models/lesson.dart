@@ -49,6 +49,10 @@ class Lesson {
   /// y al terminarla, con sus frases nuevas ([frasesNuevas]). No es un
   /// ejercicio: no cuenta en los ejercicios, ni da XP, ni progreso.
   final bool escuchaPrevia;
+  /// Solo 'Mi estudio': voz de los audios grabados de la lección ('hombre' o
+  /// 'mujer'; vacío = la regla por defecto: mujer, y hombre solo en las
+  /// líneas de diálogo de un personaje masculino). Ver audios_grabados.dart.
+  final String voz;
 
   const Lesson({
     required this.id,
@@ -61,6 +65,7 @@ class Lesson {
     this.motivacionEs,
     this.idioma = 'en',
     this.escuchaPrevia = false,
+    this.voz = '',
   });
 
   bool get isFree => level == Level.A1;

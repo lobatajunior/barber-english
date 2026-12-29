@@ -42,9 +42,13 @@ flutter:
     - assets/pose5.png
     - assets/pose6.png
     - assets/images/google_g.svg
-    # Audios grabados de 'Mi estudio' (inglés), ver tools/audio/README.md
-    - assets/audio/manifest_en.json
+    # Audios grabados de 'Mi estudio' (manifiestos + mp3), ver tools/audio/README.md
+    - assets/audio/
     - assets/audio/en/
+    - assets/audio/it/
+    - assets/audio/fr/
+    - assets/audio/pt/
+    - assets/audio/de/
 
 flutter_launcher_icons:
   android: true

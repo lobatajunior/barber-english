@@ -6,7 +6,9 @@
 //   node tools/voice_test/generate_idiomas.js
 //
 // GOOGLE_TTS_API_KEY must be set; it is only read from the environment and
-// is never printed or written. The mp3s are git-ignored (see .gitignore).
+// is never printed or written. Kept to compare voices again: the page was
+// removed from the site, so delete web/voice-test/ after listening (or
+// git-ignore its mp3s and copy them to build/web/voice-test/ to publish).
 
 const fs = require('fs');
 const path = require('path');
