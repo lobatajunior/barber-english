@@ -42,7 +42,7 @@ flutter:
     - assets/pose5.png
     - assets/pose6.png
     - assets/images/google_g.svg
-    # Audios grabados de 'Mi estudio' (manifiestos + mp3), ver tools/audio/README.md
+    # Audios grabados de las lecciones (manifiestos + mp3), ver tools/audio/README.md
     - assets/audio/
     - assets/audio/en/
     - assets/audio/it/

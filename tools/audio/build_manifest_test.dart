@@ -1,4 +1,5 @@
-// Inventario de los textos hablados de las lecciones de 'Mi estudio' →
+// Inventario de los textos hablados de las lecciones de 'Mi estudio',
+// Barber Zone y Street English →
 // assets/audio/manifest_<idioma>.json (en, it, fr, pt, de).
 //
 //   flutter test tools/audio/build_manifest_test.dart                 todos
@@ -10,6 +11,7 @@
 
 import 'dart:io';
 
+import 'package:barber_english/data/lecciones_curso.dart';
 import 'package:barber_english/data/lessons/lab/lab_data.dart';
 import 'package:barber_english/services/audios_grabados.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -21,7 +23,7 @@ void main() {
   for (final idioma in idiomas) {
     test('genera ${manifestAsset(idioma)}', () {
       expect(kVocesAudio, contains(idioma), reason: 'idioma sin voces');
-      final entradas = entradasManifiesto(labLessons, idioma);
+      final entradas = entradasManifiesto(labLessons, idioma, curso: leccionesCurso);
       File(manifestAsset(idioma))
           .writeAsStringSync('${manifiestoJson(idioma, entradas)}\n');
       final hombre = entradas.where((e) => e.voz == kVozHombre).length;

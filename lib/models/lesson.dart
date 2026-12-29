@@ -51,7 +51,8 @@ class Lesson {
   final bool escuchaPrevia;
   /// Solo 'Mi estudio': voz de los audios grabados de la lección ('hombre' o
   /// 'mujer'; vacío = la regla por defecto: mujer, y hombre solo en las
-  /// líneas de diálogo de un personaje masculino). Ver audios_grabados.dart.
+  /// líneas de diálogo de un personaje masculino). Barber Zone y Street
+  /// English no lo usan (vozCurso). Ver audios_grabados.dart.
   final String voz;
 
   const Lesson({

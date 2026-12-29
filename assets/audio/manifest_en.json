@@ -2211,6 +2211,4423 @@
       "voz": "hombre",
       "vozApi": "en-US-Chirp3-HD-Puck",
       "textoVoz": "No, take a little off."
+    },
+    {
+      "id": "67d9902518271cb5",
+      "texto": "Hello, Welcome, Come in",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello, Welcome, Come in"
+    },
+    {
+      "id": "cc495ccb6adc6129",
+      "texto": "Appointment, Do you have, No problem",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Appointment, Do you have, No problem"
+    },
+    {
+      "id": "66b4900fe7a12835",
+      "texto": "Hello",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello"
+    },
+    {
+      "id": "8b8d58a45a29ec96",
+      "texto": "Come in",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come in"
+    },
+    {
+      "id": "6a2d8707d270eb3a",
+      "texto": "Appointment",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Appointment"
+    },
+    {
+      "id": "20833a931ddce241",
+      "texto": "Please wait, Right now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Please wait, Right now"
+    },
+    {
+      "id": "56bc13c3d31a543b",
+      "texto": "Do you have",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have"
+    },
+    {
+      "id": "f628163d3cba85d7",
+      "texto": "No problem",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem"
+    },
+    {
+      "id": "b8fdf2a18080b888",
+      "texto": "Right now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Right now"
+    },
+    {
+      "id": "b915691da1c85aa7",
+      "texto": "Hello! Welcome. Come in.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello! Welcome. Come in."
+    },
+    {
+      "id": "cb52ed62238fbf6d",
+      "texto": "Do you have an appointment?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have an appointment?"
+    },
+    {
+      "id": "ba4aa57d7fd35697",
+      "texto": "Please wait right now.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Please wait right now."
+    },
+    {
+      "id": "75da7c4dc2a1c5a1",
+      "texto": "Do you have no problem?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have no problem?"
+    },
+    {
+      "id": "9c933c6afa3eaf20",
+      "texto": "Come",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come"
+    },
+    {
+      "id": "afb3f9c25cd44bce",
+      "texto": "Hello Welcome Come in",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello Welcome Come in"
+    },
+    {
+      "id": "0302daec6869b13b",
+      "texto": "No problem! Please wait.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Please wait."
+    },
+    {
+      "id": "9b204d3b4b6d6af3",
+      "texto": "Hello! Come in right now.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello! Come in right now."
+    },
+    {
+      "id": "2afac4fea2ec287f",
+      "texto": "have",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "have"
+    },
+    {
+      "id": "399a5b3c0798b957",
+      "texto": "Do",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do"
+    },
+    {
+      "id": "d65264c45140f8b0",
+      "texto": "appointment",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "appointment"
+    },
+    {
+      "id": "13fbc098c45b68e9",
+      "texto": "you",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "you"
+    },
+    {
+      "id": "a1dd7e0bbf80ec1a",
+      "texto": "Do you have an appointment",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have an appointment"
+    },
+    {
+      "id": "009005b79699aa89",
+      "texto": "Do you have an appointment right now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have an appointment right now?"
+    },
+    {
+      "id": "48d1b13d3b22635a",
+      "texto": "Hello! Come in!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello! Come in!"
+    },
+    {
+      "id": "3aa0fe2c5a9118a4",
+      "texto": "now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "now"
+    },
+    {
+      "id": "3d25b8df6ced1c8e",
+      "texto": "right",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "right"
+    },
+    {
+      "id": "48eeef3ecd951b99",
+      "texto": "wait",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "wait"
+    },
+    {
+      "id": "d580e367a4947b1d",
+      "texto": "Please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Please"
+    },
+    {
+      "id": "3b866d2773dc8102",
+      "texto": "Please wait right now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Please wait right now"
+    },
+    {
+      "id": "c5d3cb04f190cdea",
+      "texto": "Do you have right now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have right now?"
+    },
+    {
+      "id": "708ddefef4590b36",
+      "texto": "Please wait an appointment?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Please wait an appointment?"
+    },
+    {
+      "id": "cc0eae1d725df76b",
+      "texto": "Hello! Do you have an appointment right now? No problem! Please wait.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello! Do you have an appointment right now? No problem! Please wait."
+    },
+    {
+      "id": "aeaba77e19e9d3dd",
+      "texto": "Welcome! Come in.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Welcome! Come in."
+    },
+    {
+      "id": "0835b127b7caeec7",
+      "texto": "Let me check, Minutes, Have a seat",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Let me check, Minutes, Have a seat"
+    },
+    {
+      "id": "1d3e09a0a3a3fdca",
+      "texto": "Would you like, Water, Coffee",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like, Water, Coffee"
+    },
+    {
+      "id": "b7f774c37ef64438",
+      "texto": "Let me check",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Let me check"
+    },
+    {
+      "id": "80ceccddff1f422e",
+      "texto": "Minutes",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Minutes"
+    },
+    {
+      "id": "2c92a25c9265f85a",
+      "texto": "Have a seat",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Have a seat"
+    },
+    {
+      "id": "d3d711ed2cf8b7f1",
+      "texto": "Would you like",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like"
+    },
+    {
+      "id": "174fb8b7626423e9",
+      "texto": "Thank you, Of course",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Thank you, Of course"
+    },
+    {
+      "id": "ed0e31fafbff940d",
+      "texto": "Water",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Water"
+    },
+    {
+      "id": "c90d7bdde9f9abac",
+      "texto": "Coffee",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Coffee"
+    },
+    {
+      "id": "22fe514a39973672",
+      "texto": "Thank you",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Thank you"
+    },
+    {
+      "id": "cee396db7a6de31d",
+      "texto": "Would you like water or coffee?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like water or coffee?"
+    },
+    {
+      "id": "fe8a764c409566c3",
+      "texto": "Hello! Come in.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hello! Come in."
+    },
+    {
+      "id": "02c9afe370d4f9ed",
+      "texto": "Let me check. Please wait.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Let me check. Please wait."
+    },
+    {
+      "id": "e4e4eb7b3a6eed55",
+      "texto": "check",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "check"
+    },
+    {
+      "id": "303e9bb5174ec917",
+      "texto": "Let",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Let"
+    },
+    {
+      "id": "e9bdde17dd5f7b1a",
+      "texto": "me",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "me"
+    },
+    {
+      "id": "9494b4d3e4f0e75d",
+      "texto": "Have a seat. Would you like coffee?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Have a seat. Would you like coffee?"
+    },
+    {
+      "id": "731f8e9c94db464f",
+      "texto": "Have a seat. Would you like water or coffee?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Have a seat. Would you like water or coffee?"
+    },
+    {
+      "id": "f90b044f3acf5f83",
+      "texto": "No problem! Come in right now.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Come in right now."
+    },
+    {
+      "id": "5957fcc708a3c397",
+      "texto": "seat",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "seat"
+    },
+    {
+      "id": "281b293b12f62735",
+      "texto": "Have",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Have"
+    },
+    {
+      "id": "8e930634c539f9ac",
+      "texto": "Thank you! Of course.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Thank you! Of course."
+    },
+    {
+      "id": "1c45e846dcce0503",
+      "texto": "like",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "like"
+    },
+    {
+      "id": "a363fbcd9af5d376",
+      "texto": "Would",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would"
+    },
+    {
+      "id": "b178ca8f4f4b5556",
+      "texto": "coffee",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "coffee"
+    },
+    {
+      "id": "74879e5ec46ede1e",
+      "texto": "Would you like coffee",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like coffee"
+    },
+    {
+      "id": "88bd298543aedca1",
+      "texto": "No problem! Let me check. Please wait. Have a seat.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Let me check. Please wait. Have a seat."
+    },
+    {
+      "id": "bebd5e2a2a8f9921",
+      "texto": "Let me check → Please wait → Have a seat",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Let me check → Please wait → Have a seat"
+    },
+    {
+      "id": "9fbd16c81fcea06c",
+      "texto": "Have a seat → Let me check → Come in",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Have a seat → Let me check → Come in"
+    },
+    {
+      "id": "cf4a0fd1042ed39d",
+      "texto": "Would you like → No problem → Minutes",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like → No problem → Minutes"
+    },
+    {
+      "id": "72a50cbfe936b776",
+      "texto": "water",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "water"
+    },
+    {
+      "id": "b2a59e3992838cbf",
+      "texto": "or",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "or"
+    },
+    {
+      "id": "76d854aaf7dde747",
+      "texto": "Would you like water or coffee",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like water or coffee"
+    },
+    {
+      "id": "773d0abbf215a52b",
+      "texto": "No problem! Let me check. Please wait.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Let me check. Please wait."
+    },
+    {
+      "id": "54c4c8bc1f16079c",
+      "texto": "How, Your haircut, Short",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How, Your haircut, Short"
+    },
+    {
+      "id": "c7790cb2a8b40054",
+      "texto": "Longer, On the sides",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer, On the sides"
+    },
+    {
+      "id": "6e5c02d7d8a748a7",
+      "texto": "How",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How"
+    },
+    {
+      "id": "3a49e9d189203122",
+      "texto": "Your haircut",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Your haircut"
+    },
+    {
+      "id": "3eb0ff9f40c171c4",
+      "texto": "Short",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Short"
+    },
+    {
+      "id": "2e3a657d18f3360f",
+      "texto": "On the sides",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "On the sides"
+    },
+    {
+      "id": "d250bb961ebf72b7",
+      "texto": "Have a seat. How would you like your haircut?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Have a seat. How would you like your haircut?"
+    },
+    {
+      "id": "74c15c5c639c996a",
+      "texto": "How would you like your haircut?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How would you like your haircut?"
+    },
+    {
+      "id": "831e83de92258572",
+      "texto": "haircut",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "haircut"
+    },
+    {
+      "id": "bdb643af09a5f94d",
+      "texto": "would",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "would"
+    },
+    {
+      "id": "6fb3162a4a9aeefa",
+      "texto": "your",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "your"
+    },
+    {
+      "id": "8707bd9117274bc1",
+      "texto": "How would you like your haircut",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How would you like your haircut"
+    },
+    {
+      "id": "2f0d4575771485ca",
+      "texto": "Short, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Short, please."
+    },
+    {
+      "id": "df0cbb2b8f4e6188",
+      "texto": "Longer",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer"
+    },
+    {
+      "id": "f6d71cadbfc3922d",
+      "texto": "Short on the sides, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Short on the sides, please."
+    },
+    {
+      "id": "3f8021380ac08659",
+      "texto": "sides",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "sides"
+    },
+    {
+      "id": "cfe6ac47eb33f010",
+      "texto": "on",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "on"
+    },
+    {
+      "id": "e327875c1a1e33f5",
+      "texto": "please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "please"
+    },
+    {
+      "id": "286a1c1eafac14e7",
+      "texto": "Short on the sides please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Short on the sides please"
+    },
+    {
+      "id": "81f53bd9615397e0",
+      "texto": "Longer, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer, please."
+    },
+    {
+      "id": "9339027924db6069",
+      "texto": "Longer, please, Thank you",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer, please, Thank you"
+    },
+    {
+      "id": "dd837a78066bfc6a",
+      "texto": "Of",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of"
+    },
+    {
+      "id": "ecf2fe0921283bff",
+      "texto": "course",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "course"
+    },
+    {
+      "id": "2e1c070d4b159912",
+      "texto": "Of course Short on the sides",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course Short on the sides"
+    },
+    {
+      "id": "9b2eedece5fdd96c",
+      "texto": "Longer, please, Of course",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer, please, Of course"
+    },
+    {
+      "id": "fc2cc8f3a49be219",
+      "texto": "Water, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Water, please."
+    },
+    {
+      "id": "7275b453eb9e69d5",
+      "texto": "Of course! How would you like your haircut?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course! How would you like your haircut?"
+    },
+    {
+      "id": "2adecacc6e552061",
+      "texto": "Of course!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course!"
+    },
+    {
+      "id": "ae032411cd9cac17",
+      "texto": "On top, Classic, Scissors",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "On top, Classic, Scissors"
+    },
+    {
+      "id": "37d275566a050ccd",
+      "texto": "Not too short, Perfect",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Not too short, Perfect"
+    },
+    {
+      "id": "7a7a3b795f19ac20",
+      "texto": "On top",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "On top"
+    },
+    {
+      "id": "aa012931723c4f6c",
+      "texto": "Classic",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Classic"
+    },
+    {
+      "id": "d7d01970c78cad16",
+      "texto": "Scissors",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors"
+    },
+    {
+      "id": "6f32670747bbc3b2",
+      "texto": "Perfect",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Perfect"
+    },
+    {
+      "id": "94867f464dc99718",
+      "texto": "Classic, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Classic, please."
+    },
+    {
+      "id": "90b63448b93a7819",
+      "texto": "Longer on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer on top, please."
+    },
+    {
+      "id": "036a3d9b6c29cd15",
+      "texto": "top",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "top"
+    },
+    {
+      "id": "32ce376138b571d8",
+      "texto": "Longer on top please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Longer on top please"
+    },
+    {
+      "id": "1604620684d61861",
+      "texto": "Not too short, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Not too short, please."
+    },
+    {
+      "id": "adefdc3c0c564239",
+      "texto": "Not too short on the sides, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Not too short on the sides, please."
+    },
+    {
+      "id": "f7d1a0b5b375aac9",
+      "texto": "short",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "short"
+    },
+    {
+      "id": "cccfd951b4fd98fd",
+      "texto": "Not",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Not"
+    },
+    {
+      "id": "6173f4bc8fd5a998",
+      "texto": "too",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "too"
+    },
+    {
+      "id": "3bdf53846665c829",
+      "texto": "Not too short please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Not too short please"
+    },
+    {
+      "id": "7b1918b25a61c7c5",
+      "texto": "Scissors, please, Of course",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors, please, Of course"
+    },
+    {
+      "id": "cc6870c0aff99bef",
+      "texto": "Scissors, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors, please."
+    },
+    {
+      "id": "8e5d541dcca5d351",
+      "texto": "Of course Perfect",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course Perfect"
+    },
+    {
+      "id": "56be0ca96ef9ec85",
+      "texto": "Of course! Perfect.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course! Perfect."
+    },
+    {
+      "id": "c0d93cb9f85a9905",
+      "texto": "Scissors, please. Longer on top.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors, please. Longer on top."
+    },
+    {
+      "id": "f04332f01144e021",
+      "texto": "Classic, please. Longer on top.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Classic, please. Longer on top."
+    },
+    {
+      "id": "d38bc767b907dcd2",
+      "texto": "Yes, No, Hair wash",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, No, Hair wash"
+    },
+    {
+      "id": "0d9083884e1b4ed5",
+      "texto": "Ready, See you next time",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Ready, See you next time"
+    },
+    {
+      "id": "d52e7077c8ac51d2",
+      "texto": "Yes",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes"
+    },
+    {
+      "id": "7ca6661038d90793",
+      "texto": "See you next time",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "See you next time"
+    },
+    {
+      "id": "b146b2220512eaa4",
+      "texto": "Hair wash",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hair wash"
+    },
+    {
+      "id": "79ab605755857a2a",
+      "texto": "Ready",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Ready"
+    },
+    {
+      "id": "4ba376e1b1f37b0d",
+      "texto": "Yes, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, please."
+    },
+    {
+      "id": "a86d582931708694",
+      "texto": "No",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No"
+    },
+    {
+      "id": "d2798f6f197fe33a",
+      "texto": "Would you like water or coffee? Yes, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like water or coffee? Yes, please."
+    },
+    {
+      "id": "427f882688d5b4e0",
+      "texto": "Yes please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes please"
+    },
+    {
+      "id": "cf3784eeba27dea1",
+      "texto": "Coffee, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Coffee, please."
+    },
+    {
+      "id": "43e01d70a9072f23",
+      "texto": "Hair wash, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hair wash, please."
+    },
+    {
+      "id": "b57d66dd9e9aeb0e",
+      "texto": "See you next time.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "See you next time."
+    },
+    {
+      "id": "61c41ad6ec08cf63",
+      "texto": "Do you have an appointment? No, thank you.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have an appointment? No, thank you."
+    },
+    {
+      "id": "4dda90c13e5e0a05",
+      "texto": "Haircut",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Haircut"
+    },
+    {
+      "id": "57aaa4296f142316",
+      "texto": "Would you like a hair wash? Yes, please. Thank you!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like a hair wash? Yes, please. Thank you!"
+    },
+    {
+      "id": "c416bb1aed098334",
+      "texto": "wash",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "wash"
+    },
+    {
+      "id": "8376d1d883eb6aa3",
+      "texto": "Hair",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hair"
+    },
+    {
+      "id": "0007ecbed80bafa0",
+      "texto": "Hair wash please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Hair wash please"
+    },
+    {
+      "id": "8084f24a4907e412",
+      "texto": "Ready! Perfect.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Ready! Perfect."
+    },
+    {
+      "id": "e49427580c2ed706",
+      "texto": "time",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "time"
+    },
+    {
+      "id": "86ea63db06062e41",
+      "texto": "next",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "next"
+    },
+    {
+      "id": "af05ed7036c00362",
+      "texto": "See",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "See"
+    },
+    {
+      "id": "d1322c50da9a58fd",
+      "texto": "Ready! Perfect. See you next time.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Ready! Perfect. See you next time."
+    },
+    {
+      "id": "09c9867a4d50a94e",
+      "texto": "Yes, please. Thank you!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, please. Thank you!"
+    },
+    {
+      "id": "c7ff6978a3ea995b",
+      "texto": "Good morning, Fade, Low",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning, Fade, Low"
+    },
+    {
+      "id": "285c401e0f8d65bd",
+      "texto": "Razor, Beard",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Razor, Beard"
+    },
+    {
+      "id": "fb5c6b4e52a1d2d4",
+      "texto": "Good morning",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning"
+    },
+    {
+      "id": "e4c1867c2c395a80",
+      "texto": "Fade",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Fade"
+    },
+    {
+      "id": "cd89e606925f19f2",
+      "texto": "Low",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low"
+    },
+    {
+      "id": "2def496179f98a46",
+      "texto": "Razor",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Razor"
+    },
+    {
+      "id": "53fc6d434f3e6c74",
+      "texto": "Good morning! Welcome. Come in.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning! Welcome. Come in."
+    },
+    {
+      "id": "99a43e09c6bf2cd3",
+      "texto": "Good morning! Welcome.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning! Welcome."
+    },
+    {
+      "id": "c508f4180280e50a",
+      "texto": "fade",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "fade"
+    },
+    {
+      "id": "51f3b0a974ae46fb",
+      "texto": "Low fade please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade please"
+    },
+    {
+      "id": "3e9f2eb5ace7bdab",
+      "texto": "Low fade",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade"
+    },
+    {
+      "id": "e24d437dc7926068",
+      "texto": "Classic scissors",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Classic scissors"
+    },
+    {
+      "id": "deb6fde57f62d40b",
+      "texto": "Beard",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Beard"
+    },
+    {
+      "id": "df75ebbcdd90f966",
+      "texto": "Low fade on the sides, longer on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade on the sides, longer on top, please."
+    },
+    {
+      "id": "3844c0f25d678380",
+      "texto": "Low fade, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade, please."
+    },
+    {
+      "id": "1ee10d3395100bb0",
+      "texto": "Low fade on the sides",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade on the sides"
+    },
+    {
+      "id": "0743af6deba8c5db",
+      "texto": "Razor, please. Perfect!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Razor, please. Perfect!"
+    },
+    {
+      "id": "8943e7562ccfa813",
+      "texto": "How would you like your beard? Classic, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How would you like your beard? Classic, please."
+    },
+    {
+      "id": "050ffd35b38d38e1",
+      "texto": "How would you like your beard?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How would you like your beard?"
+    },
+    {
+      "id": "d9aac3006bf76eb6",
+      "texto": "Good morning!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning!"
+    },
+    {
+      "id": "2e7bb40e423c8fc6",
+      "texto": "beard",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "beard"
+    },
+    {
+      "id": "3b16d9cd930d665c",
+      "texto": "How would you like your beard",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How would you like your beard"
+    },
+    {
+      "id": "7e9f73d809eb95fc",
+      "texto": "Good morning! Low fade, please. Thank you!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning! Low fade, please. Thank you!"
+    },
+    {
+      "id": "14f00e5b5b66d885",
+      "texto": "Of course! Have a seat.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course! Have a seat."
+    },
+    {
+      "id": "1d0ca7707a539775",
+      "texto": "Texture, Volume, More",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Texture, Volume, More"
+    },
+    {
+      "id": "20a33c99540d822a",
+      "texto": "Less, Modern, Fresh",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Less, Modern, Fresh"
+    },
+    {
+      "id": "3c0dd117f6e24992",
+      "texto": "Texture",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Texture"
+    },
+    {
+      "id": "b05981088674ed84",
+      "texto": "Volume",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Volume"
+    },
+    {
+      "id": "1c28a057946aa309",
+      "texto": "More",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "More"
+    },
+    {
+      "id": "1f9176f6656305ee",
+      "texto": "Less",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Less"
+    },
+    {
+      "id": "ceb52d0a3cdd16d9",
+      "texto": "More volume on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "More volume on top, please."
+    },
+    {
+      "id": "6217437fc309115d",
+      "texto": "Less on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Less on top, please."
+    },
+    {
+      "id": "f5b8be7372104b19",
+      "texto": "volume",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "volume"
+    },
+    {
+      "id": "ee2b1f95059dfb24",
+      "texto": "More volume on top please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "More volume on top please"
+    },
+    {
+      "id": "75021f12326942ad",
+      "texto": "More volume, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "More volume, please."
+    },
+    {
+      "id": "336687d0b8dda36f",
+      "texto": "Less volume, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Less volume, please."
+    },
+    {
+      "id": "05f67bbd298bd157",
+      "texto": "Modern",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Modern"
+    },
+    {
+      "id": "5739fef589433595",
+      "texto": "Fresh",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Fresh"
+    },
+    {
+      "id": "26f2ea2d39864835",
+      "texto": "Not too short",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Not too short"
+    },
+    {
+      "id": "185aa0fa5a628c72",
+      "texto": "Low fade on the sides, more texture on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade on the sides, more texture on top, please."
+    },
+    {
+      "id": "d3d8eb184e6db72b",
+      "texto": "More texture on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "More texture on top, please."
+    },
+    {
+      "id": "70044ac7e423c64d",
+      "texto": "texture",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "texture"
+    },
+    {
+      "id": "3dbbf0354b062ff0",
+      "texto": "More texture please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "More texture please"
+    },
+    {
+      "id": "0a5bc03aca025807",
+      "texto": "Modern fade on the sides, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Modern fade on the sides, please."
+    },
+    {
+      "id": "288f7216899e10e0",
+      "texto": "Low fade, more texture on top, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade, more texture on top, please."
+    },
+    {
+      "id": "19f197e2d291f76e",
+      "texto": "Fresh! Perfect. Thank you!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Fresh! Perfect. Thank you!"
+    },
+    {
+      "id": "e34a60dfb659b480",
+      "texto": "Perfect! Thank you!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Perfect! Thank you!"
+    },
+    {
+      "id": "542709caf7318b13",
+      "texto": "Sideburns, Combed back, Product",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Sideburns, Combed back, Product"
+    },
+    {
+      "id": "b0bfdd08c2d19916",
+      "texto": "I trust you, Like new",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I trust you, Like new"
+    },
+    {
+      "id": "64de19697bae5223",
+      "texto": "Sideburns",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Sideburns"
+    },
+    {
+      "id": "50259289fd3672bd",
+      "texto": "Combed back",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed back"
+    },
+    {
+      "id": "9c5398b6493cac00",
+      "texto": "Product",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Product"
+    },
+    {
+      "id": "9aece3526cb5bca5",
+      "texto": "I trust you",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I trust you"
+    },
+    {
+      "id": "69c309e6a07b46b9",
+      "texto": "Like new",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Like new"
+    },
+    {
+      "id": "42f98f067140d32b",
+      "texto": "Combed back, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed back, please."
+    },
+    {
+      "id": "4dda0abb887cb15e",
+      "texto": "Would you like product on top?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like product on top?"
+    },
+    {
+      "id": "c57054e7caaa5df2",
+      "texto": "product",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "product"
+    },
+    {
+      "id": "9748ab754341826a",
+      "texto": "Would you like product on top",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like product on top"
+    },
+    {
+      "id": "b9f721988fc7801b",
+      "texto": "Yes, please. Combed back, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, please. Combed back, please."
+    },
+    {
+      "id": "ebbf0223cc6bba58",
+      "texto": "Low fade on the sides, more texture on top. I trust you.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Low fade on the sides, more texture on top. I trust you."
+    },
+    {
+      "id": "492b2ccdd6a2bc5e",
+      "texto": "I trust you.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I trust you."
+    },
+    {
+      "id": "dbfdeeb215b290dd",
+      "texto": "How would you like your beard? Classic or modern?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "How would you like your beard? Classic or modern?"
+    },
+    {
+      "id": "6c0f7a9044a698b8",
+      "texto": "sideburns",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "sideburns"
+    },
+    {
+      "id": "0190157bb34e926e",
+      "texto": "low",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "low"
+    },
+    {
+      "id": "6ff3d8ba86641079",
+      "texto": "Would you like your sideburns low",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like your sideburns low"
+    },
+    {
+      "id": "e4213a19c62957c4",
+      "texto": "Would you like your sideburns low? Yes, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like your sideburns low? Yes, please."
+    },
+    {
+      "id": "d2953c7a3acccaac",
+      "texto": "Would you like your sideburns low?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like your sideburns low?"
+    },
+    {
+      "id": "60f6f70662fb8742",
+      "texto": "Modern, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Modern, please."
+    },
+    {
+      "id": "2327d1282ce4dc25",
+      "texto": "Perfect! Fresh! Like new!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Perfect! Fresh! Like new!"
+    },
+    {
+      "id": "69848ed53d316f2f",
+      "texto": "Thank you! See you next time.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Thank you! See you next time."
+    },
+    {
+      "id": "f6b5bb5b19d9f0fc",
+      "texto": "I have an appointment, For my son, I have a photo",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I have an appointment, For my son, I have a photo"
+    },
+    {
+      "id": "5c2e95730534af31",
+      "texto": "Be patient, Do not move",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Be patient, Do not move"
+    },
+    {
+      "id": "22c7839e3b90cd6c",
+      "texto": "I have an appointment",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I have an appointment"
+    },
+    {
+      "id": "9cf53604ac35770d",
+      "texto": "For my son",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "For my son"
+    },
+    {
+      "id": "2a0cb146ad741bb5",
+      "texto": "I have a photo",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I have a photo"
+    },
+    {
+      "id": "2901e971ca9d56e2",
+      "texto": "Be patient",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Be patient"
+    },
+    {
+      "id": "60a8f457191072c8",
+      "texto": "Do not move",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do not move"
+    },
+    {
+      "id": "65977e57b25fc28c",
+      "texto": "Good morning! I have an appointment for my son.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Good morning! I have an appointment for my son."
+    },
+    {
+      "id": "97c6185ce3f7dfed",
+      "texto": "Let me check. Come in, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Let me check. Come in, please."
+    },
+    {
+      "id": "2dec50460a260a9b",
+      "texto": "appointment",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "appointment"
+    },
+    {
+      "id": "13d73a7d18d2615f",
+      "texto": "have",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "have"
+    },
+    {
+      "id": "cd2c728c484317f8",
+      "texto": "an",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "an"
+    },
+    {
+      "id": "970bb3a2d654e530",
+      "texto": "I have an appointment",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "I have an appointment"
+    },
+    {
+      "id": "e2973ffe5c4776e6",
+      "texto": "No, thank you",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, thank you"
+    },
+    {
+      "id": "5e6b8810d30fbb68",
+      "texto": "I have a photo.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "I have a photo."
+    },
+    {
+      "id": "bbe7dfde2023b86d",
+      "texto": "Modern, please. I have a photo.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Modern, please. I have a photo."
+    },
+    {
+      "id": "ae5e42a766bf8221",
+      "texto": "photo",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "photo"
+    },
+    {
+      "id": "52754119e95a3897",
+      "texto": "I have a photo",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "I have a photo"
+    },
+    {
+      "id": "3a6fe26a4c18e3bf",
+      "texto": "Do not move, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do not move, please."
+    },
+    {
+      "id": "d7c9d74d7d1657f5",
+      "texto": "Be patient, please.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Be patient, please."
+    },
+    {
+      "id": "453f8cad2834f8b9",
+      "texto": "Less volume, please. No problem!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Less volume, please. No problem!"
+    },
+    {
+      "id": "20b87d0102b9aa95",
+      "texto": "Would you like to wait, I do not have an appointment, Scissors only",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like to wait, I do not have an appointment, Scissors only"
+    },
+    {
+      "id": "b002258d061aaa53",
+      "texto": "A little longer, Combed up, Messy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "A little longer, Combed up, Messy"
+    },
+    {
+      "id": "ae715527b665ef01",
+      "texto": "Would you like to wait?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like to wait?"
+    },
+    {
+      "id": "aa14df71661e034d",
+      "texto": "I do not have an appointment",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I do not have an appointment"
+    },
+    {
+      "id": "022a48515490f1b5",
+      "texto": "Scissors only",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors only"
+    },
+    {
+      "id": "b781a5d9f2e54e4a",
+      "texto": "A little longer",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "A little longer"
+    },
+    {
+      "id": "9a9dc4d7eb695456",
+      "texto": "Combed up",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed up"
+    },
+    {
+      "id": "fceebbcc8b6fb575",
+      "texto": "No, I do not have an appointment.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, I do not have an appointment."
+    },
+    {
+      "id": "8323e7b359c5ce9c",
+      "texto": "Scissors only.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors only."
+    },
+    {
+      "id": "a9a321c9a6519f0c",
+      "texto": "No problem! Let me check. Would you like to wait?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Let me check. Would you like to wait?"
+    },
+    {
+      "id": "53494f1345a773c7",
+      "texto": "Would you like to wait",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like to wait"
+    },
+    {
+      "id": "a06b822efd21b711",
+      "texto": "Messy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Messy"
+    },
+    {
+      "id": "019c63808041dfdb",
+      "texto": "Classic, please. Not too short on the sides.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Classic, please. Not too short on the sides."
+    },
+    {
+      "id": "d1f381f85f8cb95b",
+      "texto": "A little longer on top.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "A little longer on top."
+    },
+    {
+      "id": "a0c386db3ecdcc4b",
+      "texto": "Classic, please. Scissors only.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Classic, please. Scissors only."
+    },
+    {
+      "id": "dcd643f8f9902f59",
+      "texto": "A little longer on top. Scissors only.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "A little longer on top. Scissors only."
+    },
+    {
+      "id": "f967e90b6b2c0c90",
+      "texto": "longer",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "longer"
+    },
+    {
+      "id": "9399e4be9dbc205c",
+      "texto": "little",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "little"
+    },
+    {
+      "id": "782191a228d3f9ad",
+      "texto": "A",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "A"
+    },
+    {
+      "id": "50e4997c876161c1",
+      "texto": "A little longer on top",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "A little longer on top"
+    },
+    {
+      "id": "45f9d588e6c21ad8",
+      "texto": "Combed up. Messy, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed up. Messy, please."
+    },
+    {
+      "id": "ed5d0af3bac21d57",
+      "texto": "Combed up.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed up."
+    },
+    {
+      "id": "0672b0c9c34ccf12",
+      "texto": "Fresh! Like new! See you next time.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Fresh! Like new! See you next time."
+    },
+    {
+      "id": "87c55dc6ecf1c8f3",
+      "texto": "What is your name, My name is, You are early",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What is your name, My name is, You are early"
+    },
+    {
+      "id": "11844cb9fecfe903",
+      "texto": "Black coffee, Come to the chair",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Black coffee, Come to the chair"
+    },
+    {
+      "id": "2ab08bca7f75db78",
+      "texto": "What is your name?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What is your name?"
+    },
+    {
+      "id": "82e8861ebae887ef",
+      "texto": "You are early",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "You are early"
+    },
+    {
+      "id": "86bc36827c1a1b68",
+      "texto": "Black coffee",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Black coffee"
+    },
+    {
+      "id": "e629d089cf6735a0",
+      "texto": "Come to the chair",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come to the chair"
+    },
+    {
+      "id": "c5829073c6680a83",
+      "texto": "What is your name? My name is Santiago.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What is your name? My name is Santiago."
+    },
+    {
+      "id": "9463a7ac9b135aba",
+      "texto": "Of course! You are early.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Of course! You are early."
+    },
+    {
+      "id": "c6b32a3a72737ea2",
+      "texto": "early",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "early"
+    },
+    {
+      "id": "e3316f581b2ed3b2",
+      "texto": "are",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "are"
+    },
+    {
+      "id": "643f7f7cbef87794",
+      "texto": "You",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "You"
+    },
+    {
+      "id": "d0f8acb42b8f82c2",
+      "texto": "Black coffee.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Black coffee."
+    },
+    {
+      "id": "f856977a5c43ca30",
+      "texto": "Black coffee, please. Thank you!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Black coffee, please. Thank you!"
+    },
+    {
+      "id": "df87f8a3550942d9",
+      "texto": "Black coffee, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Black coffee, please."
+    },
+    {
+      "id": "3b6dad2f6ba5d177",
+      "texto": "You are early.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "You are early."
+    },
+    {
+      "id": "5c599d50bd1cb25a",
+      "texto": "Come to the chair.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come to the chair."
+    },
+    {
+      "id": "8b7a92dc7e9293aa",
+      "texto": "Come to the chair. What is your name?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come to the chair. What is your name?"
+    },
+    {
+      "id": "997751b715e0329a",
+      "texto": "chair",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "chair"
+    },
+    {
+      "id": "ef14f85d5942ca4f",
+      "texto": "My name is Santiago.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "My name is Santiago."
+    },
+    {
+      "id": "0ecdf5a636fb2423",
+      "texto": "Fresh! Like new!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Fresh! Like new!"
+    },
+    {
+      "id": "147350df48172a4f",
+      "texto": "Good morning! My name is Santiago.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning! My name is Santiago."
+    },
+    {
+      "id": "484d63d314b29af2",
+      "texto": "Good morning! I have an appointment.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning! I have an appointment."
+    },
+    {
+      "id": "2d2e1f6255fed87c",
+      "texto": "Look down, Look to the side, Head up",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look down, Look to the side, Head up"
+    },
+    {
+      "id": "e942be2a618d0ba8",
+      "texto": "Combed to the side, Mom",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed to the side, Mom"
+    },
+    {
+      "id": "a28fdc1dde71e779",
+      "texto": "Look down",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look down"
+    },
+    {
+      "id": "eecc2a3da601037a",
+      "texto": "Look to the side",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look to the side"
+    },
+    {
+      "id": "1d54c1fe8257b3c4",
+      "texto": "Head up",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Head up"
+    },
+    {
+      "id": "9884e3215a608bce",
+      "texto": "Combed to the side",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Combed to the side"
+    },
+    {
+      "id": "6e6a4f0b8890da26",
+      "texto": "Mom",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Mom"
+    },
+    {
+      "id": "75e80515c9ec2a5d",
+      "texto": "Come in, Mom. Have a seat.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come in, Mom. Have a seat."
+    },
+    {
+      "id": "8e192f9401baa05d",
+      "texto": "Look down, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look down, please."
+    },
+    {
+      "id": "c8fd3b2a3012dfd2",
+      "texto": "down",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "down"
+    },
+    {
+      "id": "29cbbc3cdc6c0b47",
+      "texto": "Look",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look"
+    },
+    {
+      "id": "83b72e1317e277e5",
+      "texto": "Look down please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look down please"
+    },
+    {
+      "id": "9ae14935d6a877c0",
+      "texto": "Head up, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Head up, please."
+    },
+    {
+      "id": "a85ed82434fe5ba8",
+      "texto": "Come in, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come in, please."
+    },
+    {
+      "id": "75248ef31eb03776",
+      "texto": "Combed to the side. Low fade, please.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Combed to the side. Low fade, please."
+    },
+    {
+      "id": "0c903a91d362c327",
+      "texto": "Look to the side, please.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look to the side, please."
+    },
+    {
+      "id": "8e478b4f7c7b190c",
+      "texto": "Santi, do not move. Look down.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Santi, do not move. Look down."
+    },
+    {
+      "id": "a96468031b05b702",
+      "texto": "up",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "up"
+    },
+    {
+      "id": "5aefd43080e5b0d7",
+      "texto": "Head",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Head"
+    },
+    {
+      "id": "a206d8bcec55042b",
+      "texto": "Head up please",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Head up please"
+    },
+    {
+      "id": "d156318a7fb4b6f4",
+      "texto": "Head up. Look to the side.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Head up. Look to the side."
+    },
+    {
+      "id": "645cf08ffcdb7d97",
+      "texto": "No problem!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem!"
+    },
+    {
+      "id": "5b810b4fa9c7131d",
+      "texto": "Look down.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Look down."
+    },
+    {
+      "id": "1d2666cbf20c5b9a",
+      "texto": "No problem! Perfect! Like new!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Perfect! Like new!"
+    },
+    {
+      "id": "43c96b06b53187a2",
+      "texto": "Cartoons on the phone, Do you like your haircut?, Like the photo",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Cartoons on the phone, Do you like your haircut?, Like the photo"
+    },
+    {
+      "id": "2d7d0d5660f27a8a",
+      "texto": "Great job, Little boy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Great job, Little boy"
+    },
+    {
+      "id": "1b584351aaa32297",
+      "texto": "Cartoons on the phone",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Cartoons on the phone"
+    },
+    {
+      "id": "21e600de84bafcdd",
+      "texto": "Do you like your haircut?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you like your haircut?"
+    },
+    {
+      "id": "bb35406b9e765ce2",
+      "texto": "Like the photo",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Like the photo"
+    },
+    {
+      "id": "2fbcf7f1f1166569",
+      "texto": "Great job",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Great job"
+    },
+    {
+      "id": "1a3d4c80a42d730e",
+      "texto": "Little boy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Little boy"
+    },
+    {
+      "id": "e1367479f8dd963d",
+      "texto": "Little boy, look down. Head up. Do not move.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Little boy, look down. Head up. Do not move."
+    },
+    {
+      "id": "dfcc6509117285ab",
+      "texto": "No problem! Cartoons on the phone, Mom?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No problem! Cartoons on the phone, Mom?"
+    },
+    {
+      "id": "4d344b3d8a93996c",
+      "texto": "phone",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "phone"
+    },
+    {
+      "id": "2a93f2fe651ed562",
+      "texto": "Cartoons",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Cartoons"
+    },
+    {
+      "id": "cac16e8d3a1b7d9c",
+      "texto": "Yes, please!",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Yes, please!"
+    },
+    {
+      "id": "ec3222483c81c34c",
+      "texto": "Do not move.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do not move."
+    },
+    {
+      "id": "c321d1040030a632",
+      "texto": "I have a photo. Like the photo, please.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "I have a photo. Like the photo, please."
+    },
+    {
+      "id": "41d13189719492be",
+      "texto": "Combed to the side, like the photo.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Combed to the side, like the photo."
+    },
+    {
+      "id": "007b1a67215e4d0b",
+      "texto": "Little boy, do you like your haircut?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Little boy, do you like your haircut?"
+    },
+    {
+      "id": "5c505edd2ee83ea7",
+      "texto": "Do you like your haircut",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you like your haircut"
+    },
+    {
+      "id": "9a5966af25918bbe",
+      "texto": "Would you like product on top? Yes, please. Combed back.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like product on top? Yes, please. Combed back."
+    },
+    {
+      "id": "175581a23c953e3b",
+      "texto": "Yes, please. Scissors only.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, please. Scissors only."
+    },
+    {
+      "id": "18da12a153bd5346",
+      "texto": "Cartoons on the phone.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Cartoons on the phone."
+    },
+    {
+      "id": "6541c926135edb36",
+      "texto": "For my son.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "For my son."
+    },
+    {
+      "id": "6230e74c5953d168",
+      "texto": "Great job! Thank you!",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Great job! Thank you!"
+    },
+    {
+      "id": "e9e1b7c536a898e3",
+      "texto": "Great job! Thank you! See you next time.",
+      "voz": "mujer",
+      "vozApi": "en-US-Chirp3-HD-Leda",
+      "textoVoz": "Great job! Thank you! See you next time."
+    },
+    {
+      "id": "f9f52f8537467db0",
+      "texto": "Would you like to wait?, I do not have an appointment, A little longer",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Would you like to wait?, I do not have an appointment, A little longer"
+    },
+    {
+      "id": "9e3594f763967b80",
+      "texto": "Messy, You are early, Come to the chair",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Messy, You are early, Come to the chair"
+    },
+    {
+      "id": "2a69eb38be60a763",
+      "texto": "Good morning! Do you have an appointment?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Good morning! Do you have an appointment?"
+    },
+    {
+      "id": "afef37173e4ea5b0",
+      "texto": "Great job!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Great job!"
+    },
+    {
+      "id": "95b3cbd3874ad702",
+      "texto": "not",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "not"
+    },
+    {
+      "id": "bec9782b3a447b36",
+      "texto": "What",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What"
+    },
+    {
+      "id": "d573661e50fb4569",
+      "texto": "What is your name",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What is your name"
+    },
+    {
+      "id": "a10b824476221a51",
+      "texto": "Come to the chair. My name is Eduardo.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Come to the chair. My name is Eduardo."
+    },
+    {
+      "id": "5f1160a9b25d438b",
+      "texto": "Scissors only. I trust you.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Scissors only. I trust you."
+    },
+    {
+      "id": "de5f82721b797907",
+      "texto": "Perfect! Like new! Great job!",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Perfect! Like new! Great job!"
+    },
+    {
+      "id": "6fa8bcabf0cb3904",
+      "texto": "Great job! Thank you! See you next time.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Great job! Thank you! See you next time."
+    },
+    {
+      "id": "c3bb00ad7ecf3388",
+      "texto": "I work here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I work here."
+    },
+    {
+      "id": "ed32d26b82141fe2",
+      "texto": "You live here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "You live here."
+    },
+    {
+      "id": "5c0df502aeb80122",
+      "texto": "He likes food.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He likes food."
+    },
+    {
+      "id": "eb0758f0f507de59",
+      "texto": "She works every day.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She works every day."
+    },
+    {
+      "id": "56460650beb4ec74",
+      "texto": "likes",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "likes"
+    },
+    {
+      "id": "ee4763c58acdf4b8",
+      "texto": "He",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He"
+    },
+    {
+      "id": "353c9a5683ec51e1",
+      "texto": "He likes food",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He likes food"
+    },
+    {
+      "id": "e2fc8d1d39f01581",
+      "texto": "They",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They"
+    },
+    {
+      "id": "eff4016b9f248e85",
+      "texto": "here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "here"
+    },
+    {
+      "id": "534291a23146533e",
+      "texto": "They live here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They live here"
+    },
+    {
+      "id": "2669892f0bf5d9cb",
+      "texto": "We want food.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We want food."
+    },
+    {
+      "id": "1a95aeaaa7f77141",
+      "texto": "They live here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They live here."
+    },
+    {
+      "id": "4ee16a9188d481da",
+      "texto": "I like food every day.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I like food every day."
+    },
+    {
+      "id": "0d4ed4895c5ab392",
+      "texto": "She lives here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She lives here."
+    },
+    {
+      "id": "01b31d937584192f",
+      "texto": "wants",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "wants"
+    },
+    {
+      "id": "ad99aa6c887da2b3",
+      "texto": "She",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She"
+    },
+    {
+      "id": "cd08b2759c555908",
+      "texto": "She wants food",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She wants food"
+    },
+    {
+      "id": "94fb864e6b7fc2e9",
+      "texto": "every",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "every"
+    },
+    {
+      "id": "d52947fa5c8cfe9b",
+      "texto": "I work every day",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I work every day"
+    },
+    {
+      "id": "63931264ec53520e",
+      "texto": "I don't have time.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I don't have time."
+    },
+    {
+      "id": "cc01c06567b9e401",
+      "texto": "You don't work here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "You don't work here."
+    },
+    {
+      "id": "23c5c92770541d09",
+      "texto": "He doesn't live here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He doesn't live here."
+    },
+    {
+      "id": "300721940cbc1fc2",
+      "texto": "She doesn't have money.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She doesn't have money."
+    },
+    {
+      "id": "950d46d589c7bec0",
+      "texto": "don't",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "don't"
+    },
+    {
+      "id": "22fab05656b4e538",
+      "texto": "I don't have time",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I don't have time"
+    },
+    {
+      "id": "2b3ab880f9863bf2",
+      "texto": "doesn't",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "doesn't"
+    },
+    {
+      "id": "9fbe28852b98caf4",
+      "texto": "He doesn't live here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He doesn't live here"
+    },
+    {
+      "id": "c36bed988ffff1d8",
+      "texto": "We don't need water.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We don't need water."
+    },
+    {
+      "id": "0f084931bcc73e4f",
+      "texto": "They don't like food here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They don't like food here."
+    },
+    {
+      "id": "e2e1fd43854a16e4",
+      "texto": "I don't want food now.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I don't want food now."
+    },
+    {
+      "id": "a72ffac1155eddbf",
+      "texto": "She doesn't work every day.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She doesn't work every day."
+    },
+    {
+      "id": "32672cbbeb03870a",
+      "texto": "need",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "need"
+    },
+    {
+      "id": "c8ecfa9db26e4a02",
+      "texto": "We",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We"
+    },
+    {
+      "id": "ac70c23b6cd98e0c",
+      "texto": "money",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "money"
+    },
+    {
+      "id": "d9478ca8bfb6ed2c",
+      "texto": "We don't need money",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We don't need money"
+    },
+    {
+      "id": "6ca094414ac696a4",
+      "texto": "She doesn't work every day",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She doesn't work every day"
+    },
+    {
+      "id": "e82efaec2730e670",
+      "texto": "Do you work here?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you work here?"
+    },
+    {
+      "id": "5c52d0ad8ccc16cd",
+      "texto": "Does he live here?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does he live here?"
+    },
+    {
+      "id": "7297628a88fb3740",
+      "texto": "Do they need water?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do they need water?"
+    },
+    {
+      "id": "927c1341b3884b01",
+      "texto": "Does she have money?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she have money?"
+    },
+    {
+      "id": "c73dc3ec029df1b6",
+      "texto": "Do you work here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you work here"
+    },
+    {
+      "id": "9053b7bf516e054c",
+      "texto": "he",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "he"
+    },
+    {
+      "id": "86f9085c6263b30e",
+      "texto": "Does",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does"
+    },
+    {
+      "id": "ea3ec457a382de21",
+      "texto": "Does he live here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does he live here"
+    },
+    {
+      "id": "ac61ef08b197e84f",
+      "texto": "Do we want food now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do we want food now?"
+    },
+    {
+      "id": "586c7620b261cc2d",
+      "texto": "Does he like food?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does he like food?"
+    },
+    {
+      "id": "c236714c89b5fe9b",
+      "texto": "Do you have time?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you have time?"
+    },
+    {
+      "id": "b82db1368f9dc8d0",
+      "texto": "Does she work every day?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she work every day?"
+    },
+    {
+      "id": "24719eefc9000c67",
+      "texto": "she",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "she"
+    },
+    {
+      "id": "52ed59e2ddd5f735",
+      "texto": "Does she have money",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she have money"
+    },
+    {
+      "id": "e909d5d181963800",
+      "texto": "they",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "they"
+    },
+    {
+      "id": "cc4a2b4a63df5eb2",
+      "texto": "Do they need water",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do they need water"
+    },
+    {
+      "id": "cda4069eb8ea9558",
+      "texto": "Do you like food? Yes, I do.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you like food? Yes, I do."
+    },
+    {
+      "id": "91085bf444410c3d",
+      "texto": "Do you like food? No, I don't.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you like food? No, I don't."
+    },
+    {
+      "id": "37f1bf961765391b",
+      "texto": "Does she work here? Yes, she does.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she work here? Yes, she does."
+    },
+    {
+      "id": "74a6a7abbd7fbe05",
+      "texto": "Does she work here? No, she doesn't.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she work here? No, she doesn't."
+    },
+    {
+      "id": "bcb3a006488b8f46",
+      "texto": "Do you like food",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you like food"
+    },
+    {
+      "id": "a929c5b683237987",
+      "texto": "No,",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No,"
+    },
+    {
+      "id": "62dcc9b7323fe59f",
+      "texto": "No, I don't",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, I don't"
+    },
+    {
+      "id": "dca09a6b92fdbdba",
+      "texto": "Do they need water? Yes, they do.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do they need water? Yes, they do."
+    },
+    {
+      "id": "052d008077a3c524",
+      "texto": "Do they need water? No, they don't.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do they need water? No, they don't."
+    },
+    {
+      "id": "1c4e42e32e5bd697",
+      "texto": "Does he have money? Yes, he does.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does he have money? Yes, he does."
+    },
+    {
+      "id": "2776f075d88c186c",
+      "texto": "Does he have money? No, he doesn't.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does he have money? No, he doesn't."
+    },
+    {
+      "id": "4412d7c12c714cfb",
+      "texto": "Does she work here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she work here"
+    },
+    {
+      "id": "a458f36ddc5df082",
+      "texto": "No, she doesn't",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, she doesn't"
+    },
+    {
+      "id": "e1290a80ab661a7f",
+      "texto": "Do you work here every day?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you work here every day?"
+    },
+    {
+      "id": "3925ef50834e1ebe",
+      "texto": "No, I don't work here every day.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, I don't work here every day."
+    },
+    {
+      "id": "f05b4580c76311d1",
+      "texto": "Does she need money now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she need money now?"
+    },
+    {
+      "id": "0286a6dbecf409d6",
+      "texto": "Yes, she needs money now.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, she needs money now."
+    },
+    {
+      "id": "4f2bc045d4c25140",
+      "texto": "Do you work here every day",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do you work here every day"
+    },
+    {
+      "id": "eff592a1169a6647",
+      "texto": "No, I don't work here every day",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, I don't work here every day"
+    },
+    {
+      "id": "48af763c96dc0800",
+      "texto": "Do they live here?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Do they live here?"
+    },
+    {
+      "id": "0afdfea087be71ad",
+      "texto": "No, they don't live here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, they don't live here."
+    },
+    {
+      "id": "da0b742cc7af79e8",
+      "texto": "Does he like food every day?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does he like food every day?"
+    },
+    {
+      "id": "a301354710c337e5",
+      "texto": "Yes, he likes food every day.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, he likes food every day."
+    },
+    {
+      "id": "ce3671c9cd99f5c9",
+      "texto": "Does she need money now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Does she need money now"
+    },
+    {
+      "id": "7f2d6ffaf2bf7ec6",
+      "texto": "Yes,",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes,"
+    },
+    {
+      "id": "1458eeeafb5603fe",
+      "texto": "Yes, he likes food every day",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, he likes food every day"
+    },
+    {
+      "id": "e53e18cd7f5e8717",
+      "texto": "I was tired yesterday.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I was tired yesterday."
+    },
+    {
+      "id": "b875784e3e46b3d3",
+      "texto": "She was happy at work.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She was happy at work."
+    },
+    {
+      "id": "91f228d4ee883efc",
+      "texto": "You were good here yesterday.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "You were good here yesterday."
+    },
+    {
+      "id": "113dbbda7ea06095",
+      "texto": "They were tired last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They were tired last week."
+    },
+    {
+      "id": "935a2d78dd256f62",
+      "texto": "tired",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "tired"
+    },
+    {
+      "id": "68c35042238cc685",
+      "texto": "was",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "was"
+    },
+    {
+      "id": "9c53d54b84c19c12",
+      "texto": "yesterday",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "yesterday"
+    },
+    {
+      "id": "a8400dacfda57ca6",
+      "texto": "I was tired yesterday",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I was tired yesterday"
+    },
+    {
+      "id": "1dbf09b2c564270d",
+      "texto": "happy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "happy"
+    },
+    {
+      "id": "34fd00a6c4d31e27",
+      "texto": "She was happy at work",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She was happy at work"
+    },
+    {
+      "id": "c14c6342f7fd6fb8",
+      "texto": "He was bad at work.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He was bad at work."
+    },
+    {
+      "id": "e25a0a3088d08349",
+      "texto": "We were happy here.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We were happy here."
+    },
+    {
+      "id": "784aab41ae873329",
+      "texto": "She was happy last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She was happy last year."
+    },
+    {
+      "id": "a6059ed4fe0b9946",
+      "texto": "were",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "were"
+    },
+    {
+      "id": "ae87521ae0d40b2d",
+      "texto": "last",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "last"
+    },
+    {
+      "id": "604259345d965bab",
+      "texto": "week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "week"
+    },
+    {
+      "id": "827a447f1529872d",
+      "texto": "They were tired last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They were tired last week"
+    },
+    {
+      "id": "cc18a4e7ce4e706e",
+      "texto": "We were good here yesterday",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We were good here yesterday"
+    },
+    {
+      "id": "4ca42ef6db092dca",
+      "texto": "I worked here last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I worked here last week."
+    },
+    {
+      "id": "6e8b7f2e973d1ed3",
+      "texto": "She lived here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She lived here last year."
+    },
+    {
+      "id": "085d9eda3cadfd9e",
+      "texto": "They liked food last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They liked food last night."
+    },
+    {
+      "id": "fd2bf0f2218a0eb2",
+      "texto": "He worked here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He worked here last year."
+    },
+    {
+      "id": "5a84a84103393de9",
+      "texto": "worked",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "worked"
+    },
+    {
+      "id": "9502a8771b69fd03",
+      "texto": "I worked here last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I worked here last week"
+    },
+    {
+      "id": "e0eebc078903bccf",
+      "texto": "lived",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "lived"
+    },
+    {
+      "id": "18a7c5b8f5349dee",
+      "texto": "year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "year"
+    },
+    {
+      "id": "58ca51f71e01ee70",
+      "texto": "She lived here last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She lived here last year"
+    },
+    {
+      "id": "b2cd11102b808ce9",
+      "texto": "We needed money last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We needed money last week."
+    },
+    {
+      "id": "92f4124b4cf09aa3",
+      "texto": "She wanted water last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She wanted water last night."
+    },
+    {
+      "id": "7cf170915736018a",
+      "texto": "I liked food here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I liked food here last year."
+    },
+    {
+      "id": "6a0fa6ece4be63b1",
+      "texto": "They worked here last month.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They worked here last month."
+    },
+    {
+      "id": "47bf8a5bef2a5860",
+      "texto": "liked",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "liked"
+    },
+    {
+      "id": "0cd0a4f7b47a72ec",
+      "texto": "night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "night"
+    },
+    {
+      "id": "fcad5453e55cc261",
+      "texto": "They liked food last night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They liked food last night"
+    },
+    {
+      "id": "f6702606d6360130",
+      "texto": "needed",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "needed"
+    },
+    {
+      "id": "2ba18d54f8f1ea56",
+      "texto": "We needed money last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We needed money last week"
+    },
+    {
+      "id": "8e437f2b9ecb343e",
+      "texto": "I went to work last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I went to work last week."
+    },
+    {
+      "id": "95beb0c9594cad76",
+      "texto": "She got money last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She got money last night."
+    },
+    {
+      "id": "4053350a5ce7558e",
+      "texto": "They saw food here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They saw food here last year."
+    },
+    {
+      "id": "4db60033d1d8d105",
+      "texto": "He said yes last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He said yes last week."
+    },
+    {
+      "id": "7abc3a206e9bf5cb",
+      "texto": "went",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "went"
+    },
+    {
+      "id": "ba42ae774cd2104f",
+      "texto": "I went to work last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I went to work last week"
+    },
+    {
+      "id": "b113b0823036701c",
+      "texto": "got",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "got"
+    },
+    {
+      "id": "e921440e8d0bd571",
+      "texto": "She got money last night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She got money last night"
+    },
+    {
+      "id": "6f9777a0a5af9a14",
+      "texto": "We came here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We came here last year."
+    },
+    {
+      "id": "2a37f0d1e350fd48",
+      "texto": "I saw her last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I saw her last night."
+    },
+    {
+      "id": "8cd602f16032e069",
+      "texto": "They went home last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They went home last week."
+    },
+    {
+      "id": "264ca0b5ea429e76",
+      "texto": "He came here last month.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He came here last month."
+    },
+    {
+      "id": "b2a3e6a614235fda",
+      "texto": "came",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "came"
+    },
+    {
+      "id": "412ed78a6f08467d",
+      "texto": "We came here last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We came here last year"
+    },
+    {
+      "id": "8830ac37d7ea5ef8",
+      "texto": "They went home last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They went home last week"
+    },
+    {
+      "id": "2e4b5479b284c320",
+      "texto": "I didn't work last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I didn't work last week."
+    },
+    {
+      "id": "6042d99e6375723e",
+      "texto": "She didn't go home last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She didn't go home last night."
+    },
+    {
+      "id": "d942597cb9320f67",
+      "texto": "They didn't see her last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They didn't see her last year."
+    },
+    {
+      "id": "39da28dc85e07156",
+      "texto": "He didn't get money last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He didn't get money last week."
+    },
+    {
+      "id": "6b3bddcf2e17ca7d",
+      "texto": "didn't",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "didn't"
+    },
+    {
+      "id": "6ed6113272fb1605",
+      "texto": "I didn't work last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I didn't work last week"
+    },
+    {
+      "id": "452bb2bc9c9429b8",
+      "texto": "She didn't go home last night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "She didn't go home last night"
+    },
+    {
+      "id": "416f36ceee8e046a",
+      "texto": "We didn't come here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We didn't come here last year."
+    },
+    {
+      "id": "b2edc284b5be319b",
+      "texto": "I didn't say yes last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I didn't say yes last night."
+    },
+    {
+      "id": "7e301359657d457c",
+      "texto": "They didn't work here last month.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They didn't work here last month."
+    },
+    {
+      "id": "e0079729e2ff2cb7",
+      "texto": "He didn't come here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "He didn't come here last year."
+    },
+    {
+      "id": "def2c770b6e47e9d",
+      "texto": "come",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "come"
+    },
+    {
+      "id": "8580f59827f68146",
+      "texto": "We didn't come here last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "We didn't come here last year"
+    },
+    {
+      "id": "daa1624c1909b45c",
+      "texto": "month",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "month"
+    },
+    {
+      "id": "c3b94c45b1d5c910",
+      "texto": "They didn't work here last month",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They didn't work here last month"
+    },
+    {
+      "id": "06237e70113b1cba",
+      "texto": "Did you work here last week?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did you work here last week?"
+    },
+    {
+      "id": "c580f35cabbe23c6",
+      "texto": "Did she go home last night?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did she go home last night?"
+    },
+    {
+      "id": "e61d1d2d9da5a28f",
+      "texto": "Did they see her last year?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did they see her last year?"
+    },
+    {
+      "id": "6c68206e811c4e0d",
+      "texto": "Did he get money last week?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did he get money last week?"
+    },
+    {
+      "id": "14718fcbc882d243",
+      "texto": "Did",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did"
+    },
+    {
+      "id": "e5fb0388fe524299",
+      "texto": "Did you work here last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did you work here last week"
+    },
+    {
+      "id": "072c31ddf4f31647",
+      "texto": "Did she go home last night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did she go home last night"
+    },
+    {
+      "id": "73948130bdb3ccb8",
+      "texto": "Did we come here last year?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did we come here last year?"
+    },
+    {
+      "id": "a3ec4195a55e0ef4",
+      "texto": "Did you say yes last night?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did you say yes last night?"
+    },
+    {
+      "id": "71bef966bd91ced3",
+      "texto": "Did they work here last month?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did they work here last month?"
+    },
+    {
+      "id": "484d770efbc38755",
+      "texto": "Did he come here last year?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did he come here last year?"
+    },
+    {
+      "id": "4032fa462ba9856a",
+      "texto": "we",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "we"
+    },
+    {
+      "id": "fdb1230c8dd50f7e",
+      "texto": "Did we come here last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did we come here last year"
+    },
+    {
+      "id": "79b8f37d4bc5cbd0",
+      "texto": "Did they work here last month",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did they work here last month"
+    },
+    {
+      "id": "898fd66ff3ff7baa",
+      "texto": "Yes, I worked here last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, I worked here last week."
+    },
+    {
+      "id": "cd12b997365e9deb",
+      "texto": "No, I didn't work here last week.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, I didn't work here last week."
+    },
+    {
+      "id": "2e173ff32f6fad07",
+      "texto": "I didn't work here last week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I didn't work here last week"
+    },
+    {
+      "id": "93a547c6476e02e0",
+      "texto": "Yes, she went home last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, she went home last night."
+    },
+    {
+      "id": "4c4541aa29abd9ca",
+      "texto": "No, she didn't go home last night.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "No, she didn't go home last night."
+    },
+    {
+      "id": "a5b9d22008b199aa",
+      "texto": "Were they happy last year?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Were they happy last year?"
+    },
+    {
+      "id": "a4769a2f2cbb238d",
+      "texto": "Yes, they were happy last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Yes, they were happy last year."
+    },
+    {
+      "id": "a49e2ee70f13e3c5",
+      "texto": "Were",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Were"
+    },
+    {
+      "id": "f87a403724497759",
+      "texto": "Were they happy last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Were they happy last year"
+    },
+    {
+      "id": "09d950c8b32e3013",
+      "texto": "weren't",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "weren't"
+    },
+    {
+      "id": "f234859da205cc2d",
+      "texto": "They weren't happy last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They weren't happy last year"
+    },
+    {
+      "id": "e3404bc05ee14a09",
+      "texto": "Where did you work last year?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where did you work last year?"
+    },
+    {
+      "id": "1e28d6d45d284bc0",
+      "texto": "What did she get last night?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What did she get last night?"
+    },
+    {
+      "id": "117cc9b804f1ef5a",
+      "texto": "When did they come here?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "When did they come here?"
+    },
+    {
+      "id": "dec98b39ac5dc6fa",
+      "texto": "Who did you see last week?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who did you see last week?"
+    },
+    {
+      "id": "68534c5444ac175c",
+      "texto": "Where",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where"
+    },
+    {
+      "id": "7fd13f057d77ccb1",
+      "texto": "did",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "did"
+    },
+    {
+      "id": "92329b70ad249f26",
+      "texto": "Where did you work last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where did you work last year"
+    },
+    {
+      "id": "84dff1c1d4a3159f",
+      "texto": "What did she get last night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What did she get last night"
+    },
+    {
+      "id": "8c8047f1a22138dd",
+      "texto": "Where did he go last night?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where did he go last night?"
+    },
+    {
+      "id": "11db61a6af695609",
+      "texto": "What did we need last week?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What did we need last week?"
+    },
+    {
+      "id": "14906d7c069abe25",
+      "texto": "When did you see her last year?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "When did you see her last year?"
+    },
+    {
+      "id": "ee19b947855a8c78",
+      "texto": "Who came here last month?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who came here last month?"
+    },
+    {
+      "id": "36173dd0c9fefffa",
+      "texto": "Where did he go last night",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where did he go last night"
+    },
+    {
+      "id": "b3df03a4123f19ce",
+      "texto": "Who",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who"
+    },
+    {
+      "id": "e57e9b3e570337be",
+      "texto": "Who came here last month",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who came here last month"
+    },
+    {
+      "id": "1c34915e595b6d79",
+      "texto": "Where do you work?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where do you work?"
+    },
+    {
+      "id": "ee9d7814b56f08c5",
+      "texto": "What do you need now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "What do you need now?"
+    },
+    {
+      "id": "d01d30a80cc58a39",
+      "texto": "Where do you work",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where do you work"
+    },
+    {
+      "id": "913b87e5bf964d7a",
+      "texto": "Who works here now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who works here now?"
+    },
+    {
+      "id": "6118958fb8d3d3a0",
+      "texto": "When do you work?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "When do you work?"
+    },
+    {
+      "id": "60a665007c9a3290",
+      "texto": "works",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "works"
+    },
+    {
+      "id": "9b721f5b982282a3",
+      "texto": "Who works here now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who works here now"
+    },
+    {
+      "id": "211e004ca7e8eeb2",
+      "texto": "When",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "When"
+    },
+    {
+      "id": "3286692336c12e2c",
+      "texto": "When did they come here",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "When did they come here"
+    },
+    {
+      "id": "76b76fd9880801a0",
+      "texto": "Where do you work now?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where do you work now?"
+    },
+    {
+      "id": "bb851f52cca315eb",
+      "texto": "I work here now but I lived there last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "I work here now but I lived there last year."
+    },
+    {
+      "id": "02c7f6b40a346a5f",
+      "texto": "Did she come here last night?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Did she come here last night?"
+    },
+    {
+      "id": "6bd0cd767d79f947",
+      "texto": "Where do you work now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Where do you work now"
+    },
+    {
+      "id": "2698062ad29dab5c",
+      "texto": "Who worked here last month?",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "Who worked here last month?"
+    },
+    {
+      "id": "1c1cf151cd60ce25",
+      "texto": "They don't work here now.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They don't work here now."
+    },
+    {
+      "id": "65bf5f8bad4e1b37",
+      "texto": "They didn't work here last year.",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They didn't work here last year."
+    },
+    {
+      "id": "8c28726515ea5129",
+      "texto": "They don't work here now",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They don't work here now"
+    },
+    {
+      "id": "aa3f5432289930b9",
+      "texto": "They didn't work here last year",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "They didn't work here last year"
+    },
+    {
+      "id": "a33ee6d4a9276756",
+      "texto": "work, food, tired, go, happy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "work, food, tired, go, happy"
+    },
+    {
+      "id": "924b0b5f71a0a556",
+      "texto": "money, live, good, water, like",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "money, live, good, water, like"
+    },
+    {
+      "id": "50bda2fc9ec86ba8",
+      "texto": "want",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "want"
+    },
+    {
+      "id": "63914eb286398605",
+      "texto": "bad",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "bad"
+    },
+    {
+      "id": "f3604f3c83d430f3",
+      "texto": "see",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "see"
+    },
+    {
+      "id": "fdaf10eee6eba181",
+      "texto": "want, time, bad, need, home",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "want, time, bad, need, home"
+    },
+    {
+      "id": "5a20129640f3b038",
+      "texto": "new, get, day, old, see",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "new, get, day, old, see"
+    },
+    {
+      "id": "5b6276b425e8a902",
+      "texto": "work, food, want, time, tired",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "work, food, want, time, tired"
+    },
+    {
+      "id": "482a7231124ef8f0",
+      "texto": "bad, go, need, happy, home",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "bad, go, need, happy, home"
+    },
+    {
+      "id": "d0560b9d6364c913",
+      "texto": "say",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "say"
+    },
+    {
+      "id": "843b08ef98b4608c",
+      "texto": "family",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "family"
+    },
+    {
+      "id": "be4c957346f3142c",
+      "texto": "big",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "big"
+    },
+    {
+      "id": "cf3e065235b821b2",
+      "texto": "friend",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "friend"
+    },
+    {
+      "id": "fbeda3664068f404",
+      "texto": "small",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "small"
+    },
+    {
+      "id": "0ff5d8748b57171a",
+      "texto": "easy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "easy"
+    },
+    {
+      "id": "8e8f98f087755710",
+      "texto": "say, family, big, come, friend",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "say, family, big, come, friend"
+    },
+    {
+      "id": "87a03a9ddd85799b",
+      "texto": "small, have, night, easy, people",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "small, have, night, easy, people"
+    },
+    {
+      "id": "c9a3265badb3f770",
+      "texto": "place",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "place"
+    },
+    {
+      "id": "0d0f9d61eca341eb",
+      "texto": "difficult",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "difficult"
+    },
+    {
+      "id": "02308cf4890f3926",
+      "texto": "make",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "make"
+    },
+    {
+      "id": "a8f8a44433287725",
+      "texto": "busy",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "busy"
+    },
+    {
+      "id": "94e1993fc61f9c09",
+      "texto": "take",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "take"
+    },
+    {
+      "id": "ee28808c8fb296b7",
+      "texto": "ready",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "ready"
+    },
+    {
+      "id": "a2f43e472c4401e6",
+      "texto": "give",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "give"
+    },
+    {
+      "id": "0b1b6bdb25085143",
+      "texto": "do, place, difficult, make, week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "do, place, difficult, make, week"
+    },
+    {
+      "id": "d0a0ccfd2c773741",
+      "texto": "busy, take, year, ready, give",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "busy, take, year, ready, give"
+    },
+    {
+      "id": "a73f1344a5fe8bbe",
+      "texto": "say, family, do, place, big",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "say, family, do, place, big"
+    },
+    {
+      "id": "f4c73bc60c919640",
+      "texto": "difficult, come, make, friend, week",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "difficult, come, make, friend, week"
+    },
+    {
+      "id": "5a402074c1d77628",
+      "texto": "know",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "know"
+    },
+    {
+      "id": "ab51140ee5431bdc",
+      "texto": "free",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "free"
+    },
+    {
+      "id": "8cc2c8220ed00377",
+      "texto": "think",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "think"
+    },
+    {
+      "id": "5757778321faf8b5",
+      "texto": "car",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "car"
+    },
+    {
+      "id": "a17c7502e430652f",
+      "texto": "sure",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "sure"
+    },
+    {
+      "id": "29c00a5c6e8ac3d4",
+      "texto": "feel",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "feel"
+    },
+    {
+      "id": "a4610874146e50ac",
+      "texto": "house",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "house"
+    },
+    {
+      "id": "c463e589ae13bb6a",
+      "texto": "important",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "important"
+    },
+    {
+      "id": "45ff3a046899bd0d",
+      "texto": "know, phone, free, think, car",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "know, phone, free, think, car"
+    },
+    {
+      "id": "50fff3ea0beb9a46",
+      "texto": "sure, feel, house, important, try",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "sure, feel, house, important, try"
+    },
+    {
+      "id": "404a6209e9ea2193",
+      "texto": "help",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "help"
+    },
+    {
+      "id": "51cce270e3f2242f",
+      "texto": "different",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "different"
+    },
+    {
+      "id": "a020463cbd0cda73",
+      "texto": "call",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "call"
+    },
+    {
+      "id": "8e2111b12c45a601",
+      "texto": "life",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "life"
+    },
+    {
+      "id": "ebbb06223a0b0288",
+      "texto": "same",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "same"
+    },
+    {
+      "id": "0e37d49b921e115a",
+      "texto": "use",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "use"
+    },
+    {
+      "id": "2830cfa827189615",
+      "texto": "world",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "world"
+    },
+    {
+      "id": "4baf925b1835d6ba",
+      "texto": "find",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "find"
+    },
+    {
+      "id": "d688f303b0b03557",
+      "texto": "help, name, different, call, life",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "help, name, different, call, life"
+    },
+    {
+      "id": "21c41fd17f7817d9",
+      "texto": "same, use, world, right, find",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "same, use, world, right, find"
+    },
+    {
+      "id": "c9c9e9bb075320d1",
+      "texto": "know, phone, help, name, free",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "know, phone, help, name, free"
+    },
+    {
+      "id": "238bba3c34a2ed92",
+      "texto": "different, think, call, car, life",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "different, think, call, car, life"
+    },
+    {
+      "id": "01762aad7597a2ed",
+      "texto": "look",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "look"
+    },
+    {
+      "id": "0ef8deeea9308353",
+      "texto": "job",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "job"
+    },
+    {
+      "id": "7c8625639e137cb6",
+      "texto": "wrong",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "wrong"
+    },
+    {
+      "id": "1d261be0f7614042",
+      "texto": "idea",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "idea"
+    },
+    {
+      "id": "8045924aa056dc92",
+      "texto": "understand",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "understand"
+    },
+    {
+      "id": "431f64439d915260",
+      "texto": "way",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "way"
+    },
+    {
+      "id": "c036beebd526485c",
+      "texto": "late",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "late"
+    },
+    {
+      "id": "797e18309d8819bf",
+      "texto": "look, job, wrong, talk, idea",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "look, job, wrong, talk, idea"
+    },
+    {
+      "id": "e1c9bed84c670794",
+      "texto": "early, understand, way, late, love",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "early, understand, way, late, love"
+    },
+    {
+      "id": "04b95be1f2f0aa5c",
+      "texto": "ask",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "ask"
+    },
+    {
+      "id": "eddebe8d4ffff984",
+      "texto": "number",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "number"
+    },
+    {
+      "id": "0f3bcf9f5247c939",
+      "texto": "possible",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "possible"
+    },
+    {
+      "id": "a52be2954ba830eb",
+      "texto": "tell",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "tell"
+    },
+    {
+      "id": "cdefde29d569b5e3",
+      "texto": "language",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "language"
+    },
+    {
+      "id": "88770351e2779964",
+      "texto": "interesting",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "interesting"
+    },
+    {
+      "id": "26150e6eade88dd8",
+      "texto": "beautiful",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "beautiful"
+    },
+    {
+      "id": "9496109d79060f3b",
+      "texto": "afternoon",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "afternoon"
+    },
+    {
+      "id": "df8a36082e78eac3",
+      "texto": "evening",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "evening"
+    },
+    {
+      "id": "f44f0515008ce4f6",
+      "texto": "ask, number, possible, tell, language",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "ask, number, possible, tell, language"
+    },
+    {
+      "id": "b9f5a2a470aeee28",
+      "texto": "interesting, morning, beautiful, afternoon, evening",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "interesting, morning, beautiful, afternoon, evening"
+    },
+    {
+      "id": "a08a835df9f2e883",
+      "texto": "look, job, ask, number, wrong",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "look, job, ask, number, wrong"
+    },
+    {
+      "id": "0635797604a6d6fc",
+      "texto": "possible, talk, tell, idea, language",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "possible, talk, tell, idea, language"
+    },
+    {
+      "id": "85cdd51ca20ca8d8",
+      "texto": "weekend",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "weekend"
+    },
+    {
+      "id": "cceec4c0274d1d2a",
+      "texto": "sad",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "sad"
+    },
+    {
+      "id": "4b93d31ada16fd49",
+      "texto": "person",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "person"
+    },
+    {
+      "id": "a043cf1071934095",
+      "texto": "hungry",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "hungry"
+    },
+    {
+      "id": "dedf397df1973061",
+      "texto": "question",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "question"
+    },
+    {
+      "id": "8c6113e765e0d8fd",
+      "texto": "hot",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "hot"
+    },
+    {
+      "id": "0b3cc2e2546dc121",
+      "texto": "answer",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "answer"
+    },
+    {
+      "id": "ea2b6dd08b1e7abb",
+      "texto": "cold",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "cold"
+    },
+    {
+      "id": "b44b30632c92340c",
+      "texto": "fast",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "fast"
+    },
+    {
+      "id": "ec85d0cb68abe4ad",
+      "texto": "weekend, sad, person, hungry, question",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "weekend, sad, person, hungry, question"
+    },
+    {
+      "id": "db822768f15b9c69",
+      "texto": "hot, answer, cold, music, fast",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "hot, answer, cold, music, fast"
+    },
+    {
+      "id": "e5cda10ddd10f152",
+      "texto": "party",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "party"
+    },
+    {
+      "id": "6773a4f4c825863f",
+      "texto": "slow",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "slow"
+    },
+    {
+      "id": "ca08f5a12465a92a",
+      "texto": "trip",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "trip"
+    },
+    {
+      "id": "f519096820fc24f7",
+      "texto": "city",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "city"
+    },
+    {
+      "id": "1a3216dd9c1ce1da",
+      "texto": "country",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "country"
+    },
+    {
+      "id": "d575f5b4d456a4d2",
+      "texto": "street",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "street"
+    },
+    {
+      "id": "b515777b6cda33c9",
+      "texto": "party, slow, trip, city, country",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "party, slow, trip, city, country"
+    },
+    {
+      "id": "b29856c268c9ba3d",
+      "texto": "street, phone, name, family, friend",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "street, phone, name, family, friend"
+    },
+    {
+      "id": "c88277c664121c13",
+      "texto": "work, go, food, happy, want",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "work, go, food, happy, want"
+    },
+    {
+      "id": "406533848d0f01ff",
+      "texto": "need, say, come, know, think",
+      "voz": "hombre",
+      "vozApi": "en-US-Chirp3-HD-Puck",
+      "textoVoz": "need, say, come, know, think"
     }
   ]
 }

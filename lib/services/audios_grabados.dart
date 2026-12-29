@@ -1,5 +1,6 @@
 // Audios grabados (Google Cloud TTS, Chirp 3 HD) de las lecciones de
-// 'Mi estudio' en inglés, italiano, francés, portugués (Brasil) y alemán.
+// 'Mi estudio' (inglés, italiano, francés, portugués de Brasil y alemán) y
+// de Barber Zone y Street English (inglés).
 // Se generan una sola vez con tools/audio/ y viven en
 // assets/audio/<idioma>/<id>.mp3; el manifiesto de cada idioma
 // (assets/audio/manifest_<idioma>.json) dice qué texto y qué voz tiene cada
@@ -8,8 +9,8 @@
 // Este archivo es la única fuente de las reglas: qué textos suenan en una
 // lección y con qué voz. Lo usan el script del manifiesto
 // (tools/audio/build_manifest_test.dart) y SpeechService al hablar.
-// Barber Zone y Street English no los usan: su voz sigue siendo
-// ResponsiveVoice como siempre.
+// Si un texto no tiene audio, o falla, suena la voz de siempre
+// (ResponsiveVoice / Web Speech).
 
 import 'dart:convert';
 
@@ -51,6 +52,10 @@ const kVocesAudio = <String, VocesIdioma>{
 const kPersonajesMasculinos = {'Santiago'};
 const kPersonajesFemeninos = {'Ana'};
 
+/// Secciones (sectionId de ExerciseScreen) de Barber Zone y Street English:
+/// usan los audios con la regla de [vozCurso].
+const kSeccionesCurso = {'barber_zone', 'street_english', 'street_english_vocab'};
+
 /// Manifiesto de [idioma] dentro de los assets de la app.
 String manifestAsset(String idioma) => 'assets/audio/manifest_$idioma.json';
 
@@ -87,6 +92,41 @@ String vozPara(String vozLeccion, Map<String, dynamic>? ejercicio, String texto)
     return esLinea && _nombra(quien, kPersonajesFemeninos) ? kVozMujer : kVozHombre;
   }
   return esLinea && _nombra(quien, kPersonajesMasculinos) ? kVozHombre : kVozMujer;
+}
+
+const _mujer = r'(?:la madre|la mamá)';
+final _quienMujer = RegExp('^$_mujer dice', caseSensitive: false);
+final _instruccionMujer = RegExp(
+    '(?:responde|dice|respuesta de|frase de) $_mujer',
+    caseSensitive: false);
+final _contextoMujer = RegExp('^$_mujer ', caseSensitive: false);
+
+/// Los datos de [e] dicen que su frase la dice un personaje femenino: 'La
+/// madre dice', '¿qué responde la mamá?', 'La mamá se despide contenta'…
+/// 'Tú le dices a la mamá' no: ahí habla el barbero.
+bool _hablaMujer(Map<String, dynamic> e) {
+  final quien = e['quien_habla']?.toString() ?? '';
+  if (_quienMujer.hasMatch(quien)) return true;
+  if (quien.startsWith('Tú')) return false;
+  if (e['tipo'] == 'dialogo' && _nombra(quien, kPersonajesFemeninos)) {
+    return true;
+  }
+  return _instruccionMujer.hasMatch(e['instruccion']?.toString() ?? '') ||
+      _contextoMujer.hasMatch(e['contexto_es']?.toString() ?? '');
+}
+
+/// Voz de [texto] en Barber Zone y Street English: habla el barbero, así que
+/// todo va con voz de hombre salvo la frase de un personaje femenino
+/// identificable en los datos. En 'opciones' y 'dialogo' su frase es solo la
+/// respuesta correcta. Si no se sabe quién habla, voz de hombre.
+String vozCurso(Map<String, dynamic>? ejercicio, String texto) {
+  if (ejercicio == null || !_hablaMujer(ejercicio)) return kVozHombre;
+  final tipo = ejercicio['tipo'];
+  if ((tipo == 'opciones' || tipo == 'dialogo') &&
+      ejercicio['respuesta_correcta']?.toString() != texto) {
+    return kVozHombre;
+  }
+  return kVozMujer;
 }
 
 /// Un texto que suena en una lección.
@@ -141,14 +181,24 @@ List<String> textosDeEjercicio(Map<String, dynamic> e) {
   return out;
 }
 
+String _voz(Lesson l, Map<String, dynamic>? e, String t, bool curso) =>
+    curso ? vozCurso(e, t) : vozPara(l.voz, e, t);
+
 /// Todos los textos hablados de [lesson] con su voz (con repetidos).
-List<TextoHablado> textosHablados(Lesson lesson) => [
-      // Escucha previa y final (fuera de los ejercicios).
-      for (final f in lesson.frasesNuevas)
-        (texto: f, voz: vozPara(lesson.voz, null, f)),
+/// [curso] = lección de Barber Zone o Street English ([vozCurso]). Sin
+/// [fichas] se omiten las fichas de 'ordenar'.
+List<TextoHablado> textosHablados(Lesson lesson,
+        {bool curso = false, bool fichas = true}) =>
+    [
+      // Escucha previa y final (fuera de los ejercicios; solo Mi estudio).
+      if (!curso)
+        for (final f in lesson.frasesNuevas)
+          (texto: f, voz: _voz(lesson, null, f, curso)),
       for (final e in lesson.exercises)
-        for (final t in textosDeEjercicio(e))
-          (texto: t, voz: vozPara(lesson.voz, e, t)),
+        for (final t in !fichas && e['tipo'] == 'ordenar'
+            ? [e['respuesta_correcta'].toString()]
+            : textosDeEjercicio(e))
+          (texto: t, voz: _voz(lesson, e, t, curso)),
     ];
 
 /// Una entrada del manifiesto.
@@ -191,16 +241,25 @@ class AudioEntrada {
       };
 }
 
-/// Entradas sin duplicados (mismo texto + voz) de las lecciones de [idioma].
-List<AudioEntrada> entradasManifiesto(Iterable<Lesson> lessons, String idioma) {
+/// Entradas sin duplicados (mismo texto + voz) de las lecciones de [idioma]:
+/// [lessons] de Mi estudio y [curso] de Barber Zone y Street English.
+List<AudioEntrada> entradasManifiesto(Iterable<Lesson> lessons, String idioma,
+    {Iterable<Lesson> curso = const []}) {
   final vistos = <String>{};
   final out = <AudioEntrada>[];
-  for (final l in lessons) {
-    if (l.idioma != idioma) continue;
-    for (final t in textosHablados(l)) {
+  void add(Lesson l, bool curso) {
+    if (l.idioma != idioma) return;
+    for (final t in textosHablados(l, curso: curso)) {
       final e = AudioEntrada.de(t.texto, t.voz, idioma);
       if (vistos.add(e.id)) out.add(e);
     }
+  }
+
+  for (final l in lessons) {
+    add(l, false);
+  }
+  for (final l in curso) {
+    add(l, true);
   }
   return out;
 }
@@ -228,12 +287,13 @@ Map<String, String> leerManifiesto(String json) {
 
 /// Decide si [SpeechService.speak] usa un mp3 grabado o la voz de siempre.
 ///
-/// Solo está activo con una lección de 'Mi estudio' abierta en un idioma con
-/// audios ([abrirLeccion]); la voz sale de esa lección (Lesson.voz) y de
-/// [ejercicioActual] (null fuera de los ejercicios).
+/// Solo está activo con una lección de 'Mi estudio', Barber Zone o Street
+/// English abierta en un idioma con audios ([abrirLeccion]); la voz sale de
+/// esa lección y de [ejercicioActual] (null fuera de los ejercicios).
 class AudiosGrabados {
   final Map<String, Map<String, String>> _ids = {};
   Lesson? _leccion;
+  bool _curso = false;
   int _turno = 0;
 
   /// Ejercicio en pantalla (para las líneas de diálogo); null fuera.
@@ -252,10 +312,11 @@ class AudiosGrabados {
 
   bool cargado(String idioma) => _ids.containsKey(idioma);
 
-  /// [lab] = la lección es de 'Mi estudio'. Solo entonces, y en un idioma
-  /// con audios, se usan.
-  void abrirLeccion(Lesson lesson, {required bool lab}) {
-    _leccion = lab && kVocesAudio.containsKey(lesson.idioma) ? lesson : null;
+  /// [lab] = la lección es de 'Mi estudio'; [curso] = de Barber Zone o
+  /// Street English. Solo entonces, y en un idioma con audios, se usan.
+  void abrirLeccion(Lesson lesson, {required bool lab, bool curso = false}) {
+    _curso = curso && !lab;
+    _leccion = (lab || curso) && kVocesAudio.containsKey(lesson.idioma) ? lesson : null;
     ejercicioActual = null;
   }
 
@@ -270,16 +331,17 @@ class AudiosGrabados {
     final l = _leccion;
     final ids = _ids[idioma];
     if (l == null || l.idioma != idioma || ids == null) return null;
-    final id = ids['${vozPara(l.voz, ejercicioActual, texto)}|$texto'];
+    final id = ids['${_voz(l, ejercicioActual, texto, _curso)}|$texto'];
     return id == null ? null : '${audiosCarpeta(idioma)}/$id.mp3';
   }
 
-  /// Audios de [lesson] (para precargarlos).
+  /// Audios de [lesson], la lección abierta (para precargarlos). Las fichas
+  /// de 'ordenar' solo suenan al tocarlas en Mi estudio.
   List<String> assetsDeLeccion(Lesson lesson) {
     final ids = _ids[lesson.idioma];
     if (ids == null) return const [];
     final out = <String>{};
-    for (final t in textosHablados(lesson)) {
+    for (final t in textosHablados(lesson, curso: _curso, fichas: !_curso)) {
       final id = ids['${t.voz}|${t.texto}'];
       if (id != null) out.add('${audiosCarpeta(lesson.idioma)}/$id.mp3');
     }

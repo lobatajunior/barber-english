@@ -13,6 +13,7 @@ import '../providers/gamification_provider.dart';
 import '../services/account_service.dart';
 import '../services/stats_service.dart';
 import '../services/language_config.dart' show kIdiomaPorDefecto;
+import '../services/audios_grabados.dart' show kSeccionesCurso;
 import '../services/speech_service.dart' show SpeechService;
 import '../services/pronunciation_text.dart' show PronunciationFeedback;
 import 'guest_wall_screen.dart';
@@ -119,8 +120,10 @@ class _ExerciseScreenState extends ConsumerState<ExerciseScreen> {
   void initState() {
     super.initState();
     _speech = ref.read(speechServiceProvider)..idioma = widget.lesson.idioma;
-    // Mi estudio en inglés: audios grabados (audios_grabados.dart).
-    _speech.abrirLeccion(widget.lesson, lab: _esLab);
+    // Audios grabados de Mi estudio, Barber Zone y Street English
+    // (audios_grabados.dart).
+    _speech.abrirLeccion(widget.lesson,
+        lab: _esLab, curso: kSeccionesCurso.contains(widget.sectionId));
   }
 
   @override

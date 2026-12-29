@@ -18,6 +18,12 @@ const path = require('path');
 const SPEAKING_RATE = 0.9;
 // Tope de caracteres por ejecución (precaución de coste).
 const MAX_CHARS = 300000;
+// La API limita las peticiones por minuto (200): dos a la vez, una cada
+// PAUSA_MS como mucho, y tras un 429 se espera antes del reintento.
+const EN_PARALELO = 2;
+const PAUSA_MS = 360;
+const ESPERA_429_MS = 60000;
+const esperar = (ms) => new Promise((ok) => setTimeout(ok, ms));
 
 const AUDIO = path.join(__dirname, '..', '..', 'assets', 'audio');
 const API = 'https://texttospeech.googleapis.com/v1';
@@ -105,29 +111,39 @@ async function generar({ idioma, manifest, dir, missing }) {
   let ok = 0;
   let done = 0;
   const failures = [];
-  for (const a of missing) {
-    const req = {
-      input: { text: a.textoVoz },
-      voice: { languageCode: manifest.languageCode, name: a.vozApi },
-      audioConfig: { audioEncoding: 'MP3', speakingRate: SPEAKING_RATE },
-    };
-    let lastErr;
-    for (let intento = 0; intento < 2; intento++) {
-      try {
-        const data = await api('POST', 'text:synthesize', req);
-        fs.writeFileSync(path.join(dir, `${a.id}.mp3`),
-          Buffer.from(data.audioContent, 'base64'));
-        ok++;
-        lastErr = null;
-        break;
-      } catch (e) {
-        if (e instanceof FatalError) throw e;
-        lastErr = e;
+  let siguiente = 0;
+  let turno = 0;
+  const trabajador = async () => {
+    while (siguiente < missing.length) {
+      const a = missing[siguiente++];
+      const req = {
+        input: { text: a.textoVoz },
+        voice: { languageCode: manifest.languageCode, name: a.vozApi },
+        audioConfig: { audioEncoding: 'MP3', speakingRate: SPEAKING_RATE },
+      };
+      let lastErr;
+      for (let intento = 0; intento < 2; intento++) {
+        try {
+          const ahora = Date.now();
+          turno = Math.max(turno + PAUSA_MS, ahora);
+          await esperar(turno - ahora);
+          const data = await api('POST', 'text:synthesize', req);
+          fs.writeFileSync(path.join(dir, `${a.id}.mp3`),
+            Buffer.from(data.audioContent, 'base64'));
+          ok++;
+          lastErr = null;
+          break;
+        } catch (e) {
+          if (e instanceof FatalError) throw e;
+          lastErr = e;
+          if (intento === 0 && /HTTP 429/.test(e.message)) await esperar(ESPERA_429_MS);
+        }
       }
+      if (lastErr) failures.push(`${idioma} ${a.id} [${a.voz}] "${a.texto}": ${lastErr.message}`);
+      if (++done % 50 === 0) console.log(`  ${idioma}: ${done}/${missing.length}…`);
     }
-    if (lastErr) failures.push(`${idioma} ${a.id} [${a.voz}] "${a.texto}": ${lastErr.message}`);
-    if (++done % 50 === 0) console.log(`  ${idioma}: ${done}/${missing.length}…`);
-  }
+  };
+  await Promise.all(Array.from({ length: EN_PARALELO }, trabajador));
   return { ok, failures };
 }
 

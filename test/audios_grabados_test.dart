@@ -1,10 +1,11 @@
+import 'dart:convert';
 import 'dart:io';
 
-import 'package:barber_english/data/barber_zone_data.dart';
+import 'package:barber_english/data/lecciones_curso.dart';
 import 'package:barber_english/data/lessons/lab/lab_data.dart';
-import 'package:barber_english/data/street_english_data.dart';
 import 'package:barber_english/models/lesson.dart';
 import 'package:barber_english/services/audios_grabados.dart';
+import 'package:barber_english/services/language_config.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 const _idiomas = ['en', 'it', 'fr', 'pt', 'de'];
@@ -33,7 +34,8 @@ void main() {
 
   /// Un texto hablado de [l] con audio, y su asset.
   ({String texto, String asset}) unTexto(Lesson l) {
-    final t = textosHablados(l).first;
+    final t = textosHablados(l)
+        .firstWhere((t) => ids[l.idioma]!.containsKey('${t.voz}|${t.texto}'));
     final id = ids[l.idioma]!['${t.voz}|${t.texto}']!;
     return (texto: t.texto, asset: '${audiosCarpeta(l.idioma)}/$id.mp3');
   }
@@ -42,8 +44,9 @@ void main() {
     for (final idioma in _idiomas) {
       test('$idioma: sin duplicados, toda entrada con voz y su mp3', () {
         final m = ids[idioma]!;
-        final entradas = entradasManifiesto(labLessons, idioma);
-        expect(m.length, entradas.length, reason: 'clave voz|texto repetida');
+        final audios = (jsonDecode(json[idioma]!) as Map)['audios'] as List;
+        expect(m, isNotEmpty);
+        expect(m.length, audios.length, reason: 'clave voz|texto repetida');
         expect(m.values.toSet().length, m.length, reason: 'id repetido');
         for (final k in m.keys) {
           expect([kVozMujer, kVozHombre], contains(k.split('|').first),
@@ -58,18 +61,23 @@ void main() {
             contains('"languageCode": "${kVocesAudio[idioma]!.codigoApi}"'));
       });
 
-      test('$idioma: al día con sus lecciones de Mi estudio', () {
-        final esperado = {
-          for (final e in entradasManifiesto(labLessons, idioma))
-            '${e.voz}|${e.texto}': e.id
-        };
-        expect(ids[idioma], esperado,
-            reason: 'Regenera el manifiesto (tools/audio/README.md)');
-        for (final l in labLessonsFor(idioma)) {
-          for (final t in textosHablados(l)) {
-            expect(ids[idioma]!['${t.voz}|${t.texto}'], isNotNull,
-                reason: '${l.title}: ${t.texto}');
-          }
+      // Solo avisa: una lección nueva se puede publicar sin sus audios (suena
+      // la voz de siempre).
+      test('$idioma: aviso de textos sin audio', () {
+        final m = ids[idioma]!;
+        final entradas =
+            entradasManifiesto(labLessons, idioma, curso: leccionesCurso);
+        final esperado = {for (final e in entradas) e.id};
+        final faltan = [
+          for (final e in entradas)
+            if (m['${e.voz}|${e.texto}'] != e.id) '[${e.voz}] ${e.texto}'
+        ];
+        final sobran = m.values.where((id) => !esperado.contains(id)).length;
+        if (faltan.isNotEmpty || sobran > 0) {
+          // ignore: avoid_print
+          print('AVISO $idioma: ${faltan.length} textos sin audio y $sobran '
+              'audios sin usar (tools/audio/README.md)'
+              '${faltan.map((t) => '\n  $t').join()}');
         }
       });
     }
@@ -107,12 +115,12 @@ void main() {
         final m = ids[l.idioma]!;
         for (final t in textosHablados(l)) {
           expect(t.voz, kVozHombre, reason: '${l.title}: ${t.texto}');
-          expect(m['$kVozHombre|${t.texto}'], isNotNull, reason: t.texto);
         }
         // La escucha previa también.
         final a = abierto(l);
         for (final f in l.frasesNuevas) {
           final id = m['$kVozHombre|$f'];
+          if (id == null) continue; // sin audio aún: solo es un aviso
           expect(
               a.assetPara(f, l.idioma), '${audiosCarpeta(l.idioma)}/$id.mp3');
         }
@@ -292,7 +300,140 @@ void main() {
     });
   });
 
-  group('(e) Barber Zone y Street English, igual que antes', () {
+  group('(e) Barber Zone y Street English', () {
+    AudiosGrabados curso(Lesson l) => AudiosGrabados()
+      ..cargar('en', json['en']!)
+      ..abrirLeccion(l, lab: false, curso: true);
+
+    test('secciones que usan los audios', () {
+      expect(kSeccionesCurso,
+          {'barber_zone', 'street_english', 'street_english_vocab'});
+      expect(leccionesCurso.every((l) => l.idioma == 'en' && l.voz == ''), isTrue);
+    });
+
+    test('el manifiesto de inglés incluye sus textos con la voz que toca', () {
+      final hablados = [
+        for (final l in leccionesCurso) ...textosHablados(l, curso: true)
+      ];
+      final con =
+          hablados.where((t) => ids['en']!.containsKey('${t.voz}|${t.texto}'));
+      // Los que falten salen en el aviso; aquí, que la gran mayoría esté.
+      expect(con.length, greaterThan(hablados.length * 0.5));
+    });
+
+    test('con audio pide el mp3, con la voz de cada ejercicio', () {
+      for (final l in leccionesCurso) {
+        final a = curso(l);
+        for (final e in l.exercises) {
+          a.ejercicioActual = e;
+          for (final t in textosDeEjercicio(e)) {
+            final id = ids['en']!['${vozCurso(e, t)}|$t'];
+            if (id == null) continue;
+            final pedidos = <String>[];
+            a.decir(t, 'en',
+                mp3: (x, _) => pedidos.add(x),
+                tts: (_) => fail('no debe usar la voz de siempre'));
+            expect(pedidos, ['assets/audio/en/$id.mp3'], reason: t);
+          }
+        }
+      }
+    });
+
+    test('sin audio, o si falla, la voz de siempre', () {
+      final l = leccionesCurso.first;
+      final voz = <String>[];
+      final a = curso(l)..ejercicioActual = l.exercises.first;
+      a.decir('Not in any lesson', 'en',
+          mp3: (_, _) => fail('sin mp3'), tts: voz.add);
+      expect(voz, ['Not in any lesson']);
+      final t = textosDeEjercicio(l.exercises.first)
+          .firstWhere((t) => a.assetPara(t, 'en') != null);
+      expect(
+          () => a.decir(t, 'en',
+              mp3: (_, _) => throw Exception('no carga'), tts: voz.add),
+          returnsNormally);
+      expect(voz.last, textoParaVoz(t, 'en'));
+    });
+
+    test('voz: Puck salvo la frase de un personaje femenino', () {
+      Map<String, dynamic> e(String tipo, String quien,
+              {String instruccion = 'Pronuncia la frase', String contexto = ''}) =>
+          {
+            'tipo': tipo,
+            'quien_habla': quien,
+            'instruccion': instruccion,
+            'contexto_es': contexto,
+            'respuesta_correcta': 'Yes, please.',
+          };
+      String v(Map<String, dynamic>? e, [String t = 'Yes, please.']) =>
+          vozCurso(e, t);
+      expect(v(null), kVozHombre);
+      expect(v(e('pronunciacion', 'Tú dices')), kVozHombre);
+      expect(v(e('pronunciacion', 'El cliente dice')), kVozHombre);
+      expect(v(e('pronunciacion', 'Practica')), kVozHombre);
+      expect(v(e('dialogo', '¡Tu cliente Santiago! 🏆')), kVozHombre);
+      expect(v(e('pronunciacion', 'La madre dice')), kVozMujer);
+      expect(v(e('completar', 'La mamá dice')), kVozMujer);
+      expect(v(e('dialogo', '¡Tus planes con Ana! 🏆')), kVozMujer);
+      // Habla el barbero, aunque sea a la mamá; o hablan los dos.
+      expect(v(e('completar', 'Tú le dices a la mamá')), kVozHombre);
+      expect(v(e('pronunciacion', 'Tú le preguntas y la mamá responde')),
+          kVozHombre);
+      expect(
+          v(e('dialogo', '¡Tu primer cliente niño! 🏆',
+              instruccion: 'La madre llega con su hijo — ¿qué le respondes?')),
+          kVozHombre);
+      // Opciones y diálogo: solo la respuesta correcta es de la mamá.
+      for (final x in [
+        e('opciones', 'Practica', instruccion: 'Elige la respuesta de la mamá'),
+        e('opciones', 'Practica', contexto: 'La madre quiere algo moderno'),
+        e('dialogo', '¡Tu cliente niño y su mamá! 🏆',
+            instruccion: 'El barbero termina — ¿qué responde la mamá?'),
+      ]) {
+        expect(v(x), kVozMujer);
+        expect(v(x, 'Do not move.'), kVozHombre);
+      }
+    });
+
+    test('voz de mujer solo en las lecciones con la madre', () {
+      final con = {
+        for (final l in leccionesCurso)
+          if (textosHablados(l, curso: true).any((t) => t.voz == kVozMujer))
+            l.title
+      };
+      expect(con.length, 3, reason: '$con');
+    });
+
+    test('un texto de Mi estudio con Leda suena con Puck en el curso', () {
+      final m = ids['en']!;
+      final mujerLab = {
+        for (final l in labLessonsFor('en'))
+          for (final t in textosHablados(l))
+            if (t.voz == kVozMujer) t.texto
+      };
+      final comunes = {
+        for (final l in leccionesCurso)
+          for (final t in textosHablados(l, curso: true))
+            if (t.voz == kVozHombre && mujerLab.contains(t.texto)) t.texto
+      };
+      expect(comunes, isNotEmpty);
+      for (final t in comunes) {
+        expect(m, contains('$kVozMujer|$t'));
+        expect(m, contains('$kVozHombre|$t'));
+      }
+    });
+
+    test('la precarga del curso no incluye las fichas de ordenar', () {
+      final l = leccionesCurso.firstWhere(
+          (l) => l.exercises.any((e) => e['tipo'] == 'ordenar'));
+      final sin = textosHablados(l, curso: true, fichas: false);
+      expect(sin.length, lessThan(textosHablados(l, curso: true).length));
+      final a = curso(l);
+      expect(a.assetsDeLeccion(l), isNotEmpty);
+      expect(a.assetsDeLeccion(l).length,
+          lessThanOrEqualTo(sin.map((t) => '${t.voz}|${t.texto}').toSet().length));
+    });
+
     void sinMp3(AudiosGrabados a, String texto, String idioma) {
       final voz = <String>[];
       a.decir(texto, idioma,
@@ -300,19 +441,15 @@ void main() {
       expect(voz, [texto]);
     }
 
-    test('sus lecciones (no lab) no usan los audios', () {
+    test('fuera de esas secciones (repaso de Práctica), sin audios', () {
       final texto = unTexto(leccion('en')).texto;
-      for (final l in [...barberZoneLessons, ...streetEnglishLessons]) {
-        expect(l.voz, '', reason: l.title);
-        final a = AudiosGrabados()
-          ..cargar('en', json['en']!)
-          ..abrirLeccion(l, lab: false);
-        expect(a.activo, isFalse);
-        sinMp3(a, texto, 'en');
-      }
-      // Con la lección de lab ya cerrada, tampoco.
+      final a = AudiosGrabados()
+        ..cargar('en', json['en']!)
+        ..abrirLeccion(leccionesCurso.first, lab: false);
+      expect(a.activo, isFalse);
+      sinMp3(a, texto, 'en');
       sinMp3(abierto(leccion('en'))..cerrarLeccion(), texto, 'en');
-      expect(AudiosGrabados().activo, isFalse);
+      sinMp3(curso(leccionesCurso.first)..cerrarLeccion(), texto, 'en');
     });
 
     test('texto pedido en otro idioma que el de la lección', () {

@@ -78,15 +78,15 @@ class SpeechService {
   Stream<void> get onPlayComplete =>
       kIsWeb ? _webCompleteController.stream : _player.onPlayerComplete;
 
-  /// Audios grabados de 'Mi estudio' (audios_grabados.dart).
+  /// Audios grabados de las lecciones (audios_grabados.dart).
   final AudiosGrabados audios = AudiosGrabados();
   static final Map<String, Future<String>> _manifiestos = {};
 
-  /// Al abrir una lección (ExerciseScreen). Solo con [lab] y en un idioma con
-  /// audios se usan los mp3 grabados, con la voz de esa lección; precarga
+  /// Al abrir una lección (ExerciseScreen). Solo con [lab] (Mi estudio) o
+  /// [curso] (Barber Zone y Street English) y en un idioma con audios se usan los mp3 grabados, con la voz de esa lección; precarga
   /// los de la lección sin bloquear.
-  void abrirLeccion(Lesson lesson, {required bool lab}) {
-    audios.abrirLeccion(lesson, lab: lab);
+  void abrirLeccion(Lesson lesson, {required bool lab, bool curso = false}) {
+    audios.abrirLeccion(lesson, lab: lab, curso: curso);
     if (!audios.activo) return;
     final idioma = lesson.idioma;
     final cargar = _manifiestos[idioma] ??=
@@ -109,7 +109,7 @@ class SpeechService {
 
   Future<void> speak(String text) async {
     if (audios.assetPara(text, idioma) != null) {
-      // Mi estudio: el mp3 grabado; si falla, la voz de siempre.
+      // El mp3 grabado; si falla, la voz de siempre.
       // Sin await antes de reproducir (Safari en iPhone).
       audios.decir(text, idioma,
           mp3: kIsWeb ? playAssetOnWeb : _reproducirAssetNativo,
